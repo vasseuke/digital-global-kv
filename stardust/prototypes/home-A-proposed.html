@@ -1,0 +1,709 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- stardust:provenance
+  writtenBy:         stardust:prototype (render delegated to impeccable:craft → new-work, established-world extension)
+  writtenAt:         2026-10-15T10:05:00Z
+  iteratedVia:       impeccable:critique, impeccable:audit, impeccable:adapt (fix batches applied in place)
+  page:              home
+  pageUrl:           https://www.dunkincreamer.com/
+  variant:           A
+  variantRole:       "faithful + improvements — Tomorrow's version of the site you have today"
+  againstDirection:  stardust/direction.md (Active 2026-10-15T08:55:50Z)
+  shapeBrief:        stardust/prototypes/home-A-shape.md
+  readArtifacts:
+    - stardust/current/pages/home.json
+    - stardust/current/_brand-extraction.json
+    - DESIGN-A.md
+    - DESIGN-A.json
+    - PRODUCT.md
+    - stardust/direction.md
+    - stardust/uplift-improvements.md
+  divergenceVersion: v1.0 (stardust v2)
+  mode:              brand-faithful (Mode A)
+  fontDeck:          brand-inherited (DunkinSans-ExtraBold / DunkinSans-Medium / DunkinSerif-Bold, local woff from ../current/assets/fonts/)
+  paletteSource:     inherited (_brand-extraction.json#palette — #c63663 #ef6a00 #3e342f #ffffff #efefef)
+  surprise:          low
+  fidelity:          quick
+  motion:            static (300ms colour transitions only; no motion register)
+  improvementsApplied: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  derivedAssets:
+    - assets/recipe-*-{413,826}.{webp,avif} (re-encoded from the captured 826×430 PNG renditions; no resampling up)
+    - assets/recipe-icon.png (captured #recipe-icon sprite symbol, extracted verbatim)
+  reflexRejectAudit: { bypassed: "Mode A — captured families pinned (DunkinSans-ExtraBold, DunkinSans-Medium, DunkinSerif-Bold)" }
+  variableAxisAudit: { exempt: "all three Dunkin' cuts are static-only woff (one family per weight; no fvar) — friction carve-out #1; expressive/distinctiveness axes not moved for A" }
+  copyCadenceBypass: { rules: [em-dash-overuse], basis: "hero lede 'The way coffee creamer is meant to be— and always worth the run.' is captured-verbatim (voiceClassification)" }
+  unsourcedContent: []
+  assetGaps:
+    - "flavour packshots are 220×330 nav thumbnails rendered at ≤ 220 CSS px (1× at DPR 2) — masters requested from the brand team"
+    - "recipe photos are 826×430 renditions rendered at ≈ 400 CSS px (≈ 2× at DPR 2) — masters needed for anything larger"
+  craftLoop:
+    method: "impeccable new-work (established-world surface, brief-pinned; concept-seed not run — recorded deviation); no image generation; no user channel (autonomous uplift subagent) so the interview step was substituted by direction.md + shape brief"
+    finishReview: { agent: impeccable-finish-reviewer, round1: "5 material fixes (contract FORM note, pink tag on orange, plain seam, flavour baselines, straight apostrophes)", verdict: "5/5 resolved" }
+    documenter: "not run — DESIGN-A.md / DESIGN-A.json are stardust:direct-authored (artifact-map carve-out); canon written by stardust instead"
+  critique:
+    - at: 2026-10-15T09:40:00Z
+      method: "dual-agent (A: design review subagent · B: detector + browser overlay subagent)"
+      score: "25/32 (78%, Good; heuristics 7 & 10 n/a)"
+      findings:
+        - { priority: P1, category: hierarchy/layout, finding: "hero orange CTA band and orange seasonal band read as one 750px orange block", status: fixed (seasonal → Cup White, captured modal ground) }
+        - { priority: P2, category: hierarchy, finding: "'See the flavors' 28px link outweighed the 18px coffee pill", status: fixed (hero pill 56px / 20px) }
+        - { priority: P2, category: interaction, finding: "FLAVORS <details> stayed open on outside click / focus leave", status: fixed }
+        - { priority: P2, category: layout, finding: "flavour size labels detached from names; mega-menu order reversed", status: fixed }
+        - { priority: P2, category: assets, finding: "flavour packshots 1× at DPR 2; no band-end action", status: open (asset gap; no captured copy for a new link) }
+        - { priority: P3, category: copy, finding: "seasonal CTA 'PUMPKIN MUNCHKIN®' is a bare noun", status: open (no direction-authorised label; client question: 'TRY PUMPKIN MUNCHKIN®') }
+        - { priority: P2, category: detector, finding: "tight-leading 1.29 on 28px lines; legal line length 139ch; heading-rhythm on flavour h3; text-occlusion on h1 (false positive: closed <details>)", status: fixed / dismissed }
+    - at: 2026-10-15T09:55:00Z
+      method: "re-score by Assessment A after fix batch"
+      score: "27/32 (84%, Good)"
+      newFindings:
+        - { priority: P2, category: layout, finding: "seasonal and Flavors bands read as one white section (hairline only); Pumpkin Munchkin® shown twice in a row", status: advisory }
+      p0p1Open: 0
+  audit:
+    - at: 2026-10-15T09:50:00Z
+      score: "17/20 (Good) — a11y 3, performance 3, responsive 4, theming 3, integrity 4"
+      contrast: "computed on every rendered text node at 1920/1440/1280/800/414/375/360 — 0 failures (orange text only white/orange ExtraBold ≥ 28px; pink/coffee/white pairs ≥ 5.11:1)"
+      lcp: "hero-lg-e5eb40.webp loading=eager fetchpriority=high"
+      jsHiddenState: "1 regex hit — .ds-nav { opacity: 0 } at ≤ 1020px is the CSS-checkbox menu's closed state (no JS dependency); acknowledged"
+      findings:
+        - { priority: P2, category: a11y, finding: "desktop nav links 20px tall, legal links 14px (WCAG 2.2 2.5.8)", status: fixed (nav 44px, legal 24px; ≤ 640 footer/legal ≈ 40–43px) }
+        - { priority: P2, category: a11y, finding: "global 0.01ms reduced-motion kill removed colour feedback", status: fixed (only movement dropped) }
+        - { priority: P3, category: performance, finding: "fonts are .woff (captured); woff2 would be ~30% smaller", status: open }
+        - { priority: P3, category: theming, finding: "drop-shadow rgba literals on packshots (coffee-derived), inline svg fill #ef6a00", status: open }
+        - { priority: P3, category: integrity, finding: "Cookie Settings href is the captured #cookie_consent_banner_show (inert without the consent manager)", status: open }
+      p0p1Open: 0
+  visionCheck:
+    verdict: pass
+    observations:
+      - "Side by side with current/assets/screenshots/home.png it reads as the same Dunkin' site, fixed: orange two-beat h1, pink serif lede, packshot straddling the white→orange seam, pink recipe band, orange retail band, white footer"
+      - "Signatures preserved: hero packshot seam, cream-drip under recipe cards, flat full-bleed bands"
+      - "Eye lands on the h1, then the packshot, then the coffee WHERE TO BUY pill in the orange band — as the brief intends"
+  adapt:
+    - at: 2026-10-15T10:00:00Z
+      breakpoints: [1020, 767, 640, 480]
+      mediaRules: 5 (4 width + prefers-reduced-motion)
+      viewportsChecked: [1920, 1440, 1280, 800, 414, 375, 360, "844×390 landscape"]
+      overflow: none at any viewport
+      decisions: ["header nav → stock hamburger ≤ 1020 (data-nav-collapse), WHERE TO BUY pill stays visible beside the burger", "lockup label + rule drop ≤ 480", "hero 54/46 split → stacked copy / packshot / orange CTA band ≤ 767 (packshot still straddles the seam)", "seasonal split → stacked ≤ 767", "recipes 3-up → 2-up (third centred) ≤ 1020 → 1-up ≤ 640", "flavours stay one 3-up row at every width (≤ 120px packshots on phones)", "loyalty split → stacked ≤ 1020; QR hidden < 768 (improvement #10)", "footer 5-col → 3-col → 2-col"]
+      mobileNavAudit: "fixtures/mobile-nav-audit.mjs @360 — clean; burger base rule precedes first @media (line order check exit 0)"
+  motionValidation: "skipped — static prototype (no animation-timeline, IntersectionObserver or rAF; no motion register in DESIGN-A.json)"
+  stardustVersion:   0.29.1
+-->
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dunkin’® Creamers</title>
+<link rel="icon" type="image/png" href="data:image/png;base64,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">
+<meta name="description" content="Give you favorite coffee a little extra goodness with Dunkin’® Coffee Creamer. Just swirl it into your cup of coffee and let the flavor make your day.">
+<meta name="theme-color" content="#ef6a00">
+<style>
+:root {
+  /* ── Colour roles (DESIGN-A.md colors, hex as declared) ── */
+  /* Cup White */          --color-bg: #ffffff;
+  /* Coffee */             --color-fg: #3e342f;
+  /* Go Pink */            --color-accent: #c63663;
+  /* Menu-Board Orange */  --color-orange: #ef6a00;
+  /* Saucer Grey */        --color-utility: #efefef;
+  --color-pink: #c63663;
+  --color-coffee: #3e342f;
+  --color-white: #ffffff;
+
+  /* ── Type (each Dunkin' cut is its own family at 400) ── */
+  --heading-font-family: 'DunkinSans-ExtraBold', Arial, sans-serif;
+  --body-font-family:    'DunkinSans-Medium', Arial, sans-serif;
+  --serif-font-family:   'DunkinSerif-Bold', Georgia, serif;
+
+  --heading-xxl: clamp(48px, 5.3vw, 76px);
+  --heading-xl:  56px;
+  --heading-lg:  40px;
+  --heading-md:  28px;
+  --tagline:     28px;
+  --label:       18px;
+  --nav:         16px;
+  --body-lg:     18px;
+  --body:        16px;
+  --body-sm:     14px;
+  --meta:        14px;
+  --legal:       12px;
+
+  --line-height-heading: 1;
+  --line-height-body:    1.5;
+
+  /* ── Spacing (4px base) ── */
+  --spacing-xs:  4px;
+  --spacing-sm:  8px;
+  --spacing-md:  16px;
+  --spacing-lg:  24px;
+  --spacing-xl:  40px;
+  --spacing-2xl: 64px;
+
+  --section-padding: 64px;
+  --max-width:       1300px;
+  --shell-max:       1920px;
+  --gutter:          24px;
+
+  /* ── Shape / depth / state ── */
+  --radius:       40px;
+  --radius-nav:   100px;
+  --radius-none:  0;
+  --shadow-card:  rgba(0, 0, 0, 0.16) 25px 25px 40px 0;
+  --dur-state:    300ms;
+  --ease-state:   ease-in-out;
+}
+
+/* Mobile-nav stock pattern base rules — must precede every @media block (mobile-nav-collapse.md § Source order) */
+.ds-nav-toggle {
+  position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0;
+  overflow: hidden; clip: rect(0 0 0 0); clip-path: inset(50%); white-space: nowrap; border: 0;
+}
+.ds-nav-burger { display: none; }
+
+/* ── Fonts (captured, local) ── */
+@font-face { font-family: 'DunkinSans-ExtraBold'; src: url('../current/assets/fonts/DunkinSans-ExtraBold.woff') format('woff'); font-display: swap; }
+@font-face { font-family: 'DunkinSans-Medium';    src: url('../current/assets/fonts/DunkinSans-Medium.woff') format('woff');    font-display: swap; }
+@font-face { font-family: 'DunkinSerif-Bold';     src: url('../current/assets/fonts/DunkinSerif-Bold.woff') format('woff');     font-display: swap; }
+
+/* ── Base ── */
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; hanging-punctuation: first; }
+body {
+  margin: 0; background: var(--color-bg); color: var(--color-fg);
+  font-family: var(--body-font-family); font-size: var(--body); line-height: var(--line-height-body);
+  font-weight: 400; -webkit-font-smoothing: antialiased;
+}
+h1, h2, h3, p, ul { margin: 0; }
+h1, h2, h3 { font-family: var(--heading-font-family); font-weight: 400; text-wrap: balance; }
+p { text-wrap: pretty; }
+ul { padding: 0; list-style: none; }
+img { display: block; max-width: 100%; height: auto; }
+a { color: inherit; }
+.shell { max-width: var(--shell-max); margin-inline: auto; }
+.wrap { width: 100%; max-width: calc(var(--max-width) + 2 * var(--gutter)); margin-inline: auto; padding-inline: var(--gutter); }
+.visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+.skip-link {
+  position: absolute; left: var(--spacing-md); top: -100px; z-index: 50;
+  padding: 10px 24px; border-radius: var(--radius-nav);
+  background: var(--color-coffee); color: var(--color-white);
+  font-family: var(--heading-font-family); font-size: var(--nav); text-decoration: none; text-transform: uppercase;
+}
+.skip-link:focus { top: var(--spacing-md); outline: 3px solid var(--color-pink); outline-offset: 3px; }
+
+/* ── Compound language: pills, links, tags, headings ── */
+.btn {
+  display: inline-flex; align-items: center; justify-content: center;
+  min-height: 48px; padding: 0 40px; border-radius: var(--radius); border: 0;
+  font-family: var(--heading-font-family); font-size: var(--label); line-height: 24px;
+  text-transform: uppercase; text-decoration: none; white-space: nowrap;
+  transition: background-color var(--dur-state) var(--ease-state), color var(--dur-state) var(--ease-state);
+}
+.btn-primary { background: var(--color-pink); color: var(--color-white); }
+.btn-primary:hover { background: var(--color-coffee); }
+.btn-primary:focus-visible { outline: 3px solid var(--color-coffee); outline-offset: 3px; }
+.btn-on-orange { background: var(--color-coffee); color: var(--color-white); }
+.btn-on-orange:hover { background: var(--color-white); color: var(--color-coffee); }
+.btn-on-orange:focus-visible { outline: 3px solid var(--color-white); outline-offset: 3px; }
+.btn-nav {
+  display: inline-block; padding: 10px 24px; border-radius: var(--radius-nav);
+  background: var(--color-pink); color: var(--color-white);
+  font-family: var(--heading-font-family); font-size: var(--nav); line-height: 20px;
+  text-transform: uppercase; text-decoration: none; white-space: nowrap;
+  transition: background-color var(--dur-state) var(--ease-state);
+}
+.btn-nav:hover { background: var(--color-coffee); }
+.btn-nav:focus-visible { outline: 3px solid var(--color-coffee); outline-offset: 3px; }
+
+.link {
+  color: var(--color-pink); text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 2px;
+  transition: color var(--dur-state) var(--ease-state);
+}
+.link:hover { color: var(--color-coffee); }
+.link:focus-visible { outline: 3px solid var(--color-coffee); outline-offset: 2px; }
+.link-on-orange {
+  color: var(--color-white); font-family: var(--heading-font-family); font-size: var(--heading-md); line-height: 1.3;
+  text-decoration: underline; text-underline-offset: 6px; text-decoration-thickness: 3px;
+  transition: color var(--dur-state) var(--ease-state);
+}
+.link-on-orange:hover { color: var(--color-coffee); }
+.link-on-orange:focus-visible { outline: 3px solid var(--color-white); outline-offset: 4px; }
+
+.tag {
+  display: inline-block; padding: 6px 20px; border-radius: var(--radius);
+  background: var(--color-pink); color: var(--color-white);
+  font-family: var(--heading-font-family); font-size: var(--label); line-height: 24px; text-transform: uppercase;
+}
+
+.h2 { font-size: var(--heading-lg); line-height: 1.1; text-transform: uppercase; }
+.h2-orange { color: var(--color-orange); }
+.h2-white  { color: var(--color-white); }
+.h2-coffee { color: var(--color-coffee); }
+
+/* ── Header (in flow, never sticky) ── */
+.site-header { position: relative; z-index: 20; background: var(--color-white); }
+.hdr { display: flex; align-items: center; gap: 32px; min-height: 74px; }
+.lockup { display: flex; align-items: center; min-height: 44px; gap: 12px; margin-right: auto; text-decoration: none; color: var(--color-coffee); }
+.lockup img { width: 148px; height: auto; }
+.lockup-rule { width: 2px; height: 30px; background: var(--color-pink); }
+.lockup-label { font-family: var(--heading-font-family); font-size: var(--nav); line-height: 1; text-transform: uppercase; letter-spacing: 0.01em; }
+.lockup:focus-visible { outline: 3px solid var(--color-coffee); outline-offset: 4px; }
+
+.ds-nav { display: flex; align-items: center; gap: 40px; }
+.ds-nav > a, .mega > summary {
+  position: relative; padding-block: 12px; color: var(--color-coffee); font-family: var(--heading-font-family); font-size: var(--nav); line-height: 20px;
+  text-transform: uppercase; text-decoration: none; cursor: pointer;
+  transition: color var(--dur-state) var(--ease-state);
+}
+.ds-nav > a::after, .mega > summary::after {
+  content: ""; position: absolute; left: 0; right: 0; bottom: 6px; height: 2px; background: var(--color-pink);
+  transform: scaleX(0); transform-origin: left; transition: transform var(--dur-state) var(--ease-state);
+}
+.ds-nav > a:hover, .mega > summary:hover, .mega[open] > summary { color: var(--color-pink); }
+.ds-nav > a:hover::after, .mega > summary:hover::after, .mega[open] > summary::after { transform: scaleX(1); }
+.ds-nav > a:focus-visible, .mega > summary:focus-visible { outline: 3px solid var(--color-coffee); outline-offset: 4px; }
+
+.mega { position: relative; }
+.mega > summary { display: flex; align-items: center; gap: 8px; list-style: none; }
+.mega > summary::-webkit-details-marker { display: none; }
+.mega > summary svg { transition: transform var(--dur-state) var(--ease-state); }
+.mega[open] > summary svg { transform: rotate(180deg); }
+.mega-panel {
+  position: absolute; top: calc(100% + 14px); left: 50%; translate: -50% 0;
+  display: grid; grid-template-columns: repeat(3, 150px); gap: 24px;
+  padding: 24px 32px 28px; background: var(--color-white); box-shadow: var(--shadow-card);
+}
+.mega-panel a { display: grid; justify-items: center; gap: 4px; text-align: center; text-decoration: none; color: var(--color-coffee); }
+.mega-panel img { width: 88px; height: 132px; object-fit: contain; }
+.mega-size { font-family: var(--serif-font-family); font-size: var(--meta); line-height: 1.3; }
+.mega-name { font-family: var(--heading-font-family); font-size: var(--body-sm); line-height: 1.2; text-transform: uppercase; color: var(--color-pink); transition: color var(--dur-state) var(--ease-state); }
+.mega-panel a:hover .mega-name { color: var(--color-coffee); }
+.mega-panel a:focus-visible { outline: 3px solid var(--color-coffee); outline-offset: 4px; }
+
+/* ── Hero: packshot straddles the white → orange seam ── */
+.hero { position: relative; isolation: isolate; overflow-x: clip; }
+.hero-grid {
+  display: grid; grid-template-columns: 54fr 46fr;
+  grid-template-areas: "copy media" "actions media";
+}
+.hero-copy { grid-area: copy; padding-block: 40px 56px; }
+.hero-h1 { color: var(--color-orange); font-size: var(--heading-xxl); line-height: var(--line-height-heading); text-transform: uppercase; }
+.hero-h1 span { display: block; }
+.hero-lede {
+  margin-top: 20px; max-width: 14em;
+  color: var(--color-pink); font-family: var(--serif-font-family); font-size: var(--tagline); line-height: 1.33;
+}
+.hero-actions .btn { min-height: 56px; padding: 0 44px; font-size: 20px; }
+.hero-actions {
+  grid-area: actions; position: relative;
+  display: flex; flex-wrap: wrap; align-items: center; gap: 24px 40px;
+  min-height: 220px; padding-block: 48px;
+}
+.hero-actions::before { content: ""; position: absolute; inset: 0 -100vmax; background: var(--color-orange); z-index: -1; }
+.hero-media { grid-area: media; align-self: end; justify-self: end; margin-bottom: 36px; width: min(100%, 662px); }
+.hero-media img { width: 100%; filter: drop-shadow(18px 22px 24px rgba(62, 52, 47, 0.28)); }
+
+/* ── Seasonal drop (in page, never a modal) ── */
+/* ground = Cup White, as the captured promo modal (promoModal.background #ffffff); the hero's orange band ends at the CTA row */
+.seasonal { background: var(--color-white); color: var(--color-coffee); padding-block: var(--section-padding); }
+.seasonal-grid { display: grid; grid-template-columns: 5fr 7fr; align-items: center; gap: 40px 64px; }
+.seasonal-media { position: relative; justify-self: center; width: min(100%, 300px); }
+.seasonal-media img { width: 100%; filter: drop-shadow(16px 20px 22px rgba(62, 52, 47, 0.32)); }
+/* live tag sits exactly over the packshot's baked-in promo pill (x 0–262, y 59–118 of 660×778) and replaces it */
+.seasonal-media { container-type: inline-size; }
+.seasonal-media .tag {
+  position: absolute; left: -1%; top: 7%; width: 41.5%; height: 8.6%;
+  display: flex; align-items: center; justify-content: center; padding: 0;
+  background: var(--color-pink); color: var(--color-white); font-size: max(12px, 6cqw); line-height: 1;
+}
+.seasonal-copy { display: grid; justify-items: start; gap: 24px; max-width: 34rem; }
+.seasonal-line { font-family: var(--heading-font-family); font-size: var(--heading-md); line-height: 1.3; }
+
+/* ── Flavour line-up ── */
+.flavors { padding-block: 0 var(--section-padding); text-align: center; }
+.flavors > .wrap { border-top: 1px solid var(--color-utility); padding-top: var(--section-padding); }
+.flavor-row { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 40px; margin-top: 40px; }
+.flavor { display: grid; align-content: start; justify-items: center; gap: 8px; text-decoration: none; color: var(--color-coffee); }
+.flavor img { width: min(100%, 200px); height: auto; aspect-ratio: 220 / 330; object-fit: contain; margin-bottom: 8px; }
+.flavor-name { min-height: 2.3em; color: var(--color-pink); font-size: var(--heading-md); line-height: 1.15; text-transform: uppercase; max-width: 12em; transition: color var(--dur-state) var(--ease-state); }
+.flavor-size { font-family: var(--serif-font-family); font-size: var(--body-lg); line-height: 1.3; }
+.flavor:hover .flavor-name { color: var(--color-coffee); }
+.flavor:focus-visible { outline: 3px solid var(--color-coffee); outline-offset: 6px; }
+
+/* ── Recipes: static 3-up on the pink band ── */
+.recipes { background: var(--color-pink); padding-block: var(--section-padding) calc(var(--section-padding) + 32px); text-align: center; }
+.recipe-row { display: grid; grid-template-columns: repeat(3, minmax(0, 400px)); justify-content: center; gap: 48px 40px; margin-top: 40px; }
+.recipe {
+  position: relative; display: block; height: 100%;
+  background: var(--color-white); box-shadow: var(--shadow-card); text-decoration: none; color: var(--color-coffee);
+}
+.recipe picture, .recipe picture img { display: block; width: 100%; aspect-ratio: 826 / 430; object-fit: cover; }
+.recipe-cap { position: relative; display: grid; justify-items: center; gap: 8px; padding: 44px 32px 32px; }
+.recipe-icon { position: absolute; top: -31px; left: 50%; translate: -50% 0; width: 62px; height: 62px; }
+.recipe-title { color: var(--color-pink); font-size: var(--heading-md); line-height: 1.15; text-transform: uppercase; transition: color var(--dur-state) var(--ease-state); }
+.recipe-meta { font-family: var(--serif-font-family); font-size: var(--meta); line-height: 1.3; font-variant-numeric: tabular-nums; }
+.recipe-meta span[aria-hidden] { margin-inline: 6px; color: var(--color-pink); }
+.recipe-drip { position: absolute; top: calc(100% - 1px); left: 0; width: 100%; max-width: 875px; height: auto; pointer-events: none; }
+.recipe:hover .recipe-title { color: var(--color-coffee); }
+.recipe:focus-visible { outline: 3px solid var(--color-white); outline-offset: 6px; }
+
+/* ── Loyalty: CTA first, logo as the mark ── */
+.loyalty { padding-block: var(--section-padding); }
+.loyalty-grid { display: grid; grid-template-columns: 6fr 6fr; align-items: center; gap: 40px 64px; }
+.loyalty-copy { display: grid; justify-items: start; gap: 32px; }
+.loyalty-copy .h2 { max-width: 13em; }
+.loyalty-mark { display: flex; align-items: center; justify-content: flex-end; gap: 40px; }
+.loyalty-logo { width: min(100%, 360px); }
+.loyalty-qr { width: 150px; flex: none; }
+
+/* ── Retail band ── */
+.retail-band { background: var(--color-orange); padding-block: var(--section-padding); text-align: center; }
+.retail-band .h2 { max-width: 20em; margin-inline: auto; }
+.retail-band .btn { margin-top: 32px; }
+.retail-more { padding-block: 24px; text-align: center; font-size: var(--body-lg); color: var(--color-coffee); border-bottom: 1px solid var(--color-utility); }
+
+/* ── Footer ── */
+.site-footer { padding-block: var(--section-padding) 40px; }
+.ftr { display: grid; grid-template-columns: auto repeat(3, minmax(0, 1fr)) auto; gap: 32px 48px; align-items: start; }
+.ftr-logo { display: inline-block; padding-block: 9px; }
+.ftr-logo img { width: 132px; }
+.ftr-logo:focus-visible { outline: 3px solid var(--color-coffee); outline-offset: 4px; }
+.ftr-head { font-family: var(--heading-font-family); font-size: var(--nav); line-height: 1.2; text-transform: uppercase; margin-bottom: 8px; }
+.ftr-col a, .ftr-solo {
+  display: inline-block; padding-block: 3px; color: var(--color-coffee); text-decoration: none;
+  font-family: var(--heading-font-family); font-size: var(--body-sm); line-height: 1.5;
+  transition: color var(--dur-state) var(--ease-state);
+}
+.ftr-solo { font-size: var(--nav); padding-block: 0; }
+.ftr-col a:hover, .ftr-solo:hover { color: var(--color-pink); }
+.ftr-col a:focus-visible, .ftr-solo:focus-visible { outline: 3px solid var(--color-coffee); outline-offset: 2px; }
+.ftr .btn { min-height: 40px; padding: 0 30px; font-size: var(--nav); }
+.legal p { max-width: 80ch; }
+.legal { margin-top: 56px; display: grid; justify-items: center; gap: 12px; text-align: center; font-size: var(--legal); line-height: 1.7; }
+.legal ul { display: flex; flex-wrap: wrap; justify-content: center; gap: 4px 0; }
+.legal li + li::before { content: "|"; margin-inline: 12px; color: var(--color-coffee); }
+.legal a { display: inline-block; padding-block: 5px; color: var(--color-coffee); text-decoration: none; }
+.legal a:hover { color: var(--color-pink); text-decoration: underline; }
+.legal a:focus-visible { outline: 3px solid var(--color-coffee); outline-offset: 2px; }
+
+/* ── Tablet & hamburger range (captured: 768–1020px) ── */
+@media (max-width: 1020px) {
+  :root { --section-padding: 48px; --heading-lg: 36px; }
+  .hdr { gap: 16px; }
+  .btn-nav { order: 2; }
+  .ds-nav-burger {
+    order: 3; display: inline-flex; align-items: center; gap: 10px; cursor: pointer;
+    min-height: 44px; padding: 8px 16px; border: 2px solid var(--color-coffee); border-radius: var(--radius-nav);
+    color: var(--color-coffee); font-family: var(--heading-font-family); font-size: var(--body-sm); text-transform: uppercase; user-select: none;
+  }
+  .ds-nav-burger-icon { position: relative; width: 18px; height: 12px; border-block: 2px solid currentColor; }
+  .ds-nav-burger-icon::before { content: ""; position: absolute; left: 0; right: 0; top: 3px; height: 2px; background: currentColor; }
+  .ds-nav-burger:focus-visible { outline: 3px solid var(--color-pink); outline-offset: 3px; }
+  .ds-nav {
+    position: absolute; top: 100%; left: 0; right: 0; z-index: 30;
+    flex-direction: column; align-items: stretch; gap: 0;
+    padding: 8px var(--gutter) 24px; background: var(--color-white);
+    border-top: 2px solid var(--color-pink); box-shadow: rgba(0, 0, 0, 0.16) 0 25px 40px 0;
+    opacity: 0; visibility: hidden; transform: translateY(-8px); pointer-events: none;
+    transition: transform var(--dur-state) var(--ease-state), opacity var(--dur-state) var(--ease-state), visibility 0s linear var(--dur-state);
+  }
+  .ds-nav-toggle:checked ~ .ds-nav {
+    opacity: 1; visibility: visible; transform: none; pointer-events: auto;
+    transition: transform var(--dur-state) var(--ease-state), opacity var(--dur-state) var(--ease-state), visibility 0s;
+  }
+  .ds-nav > a, .mega > summary { padding: 16px 0; font-size: var(--body-lg); border-bottom: 1px solid var(--color-utility); }
+  .ds-nav > a::after, .mega > summary::after { display: none; }
+  .mega-panel { position: static; translate: none; box-shadow: none; padding: 16px 0 8px; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+
+  .hero-grid { grid-template-columns: 1fr 1fr; }
+  .hero-lede { font-size: 24px; }
+  .hero-actions .btn { min-height: 56px; padding: 0 44px; font-size: 20px; }
+.hero-actions { min-height: 200px; }
+  .seasonal-grid { grid-template-columns: 1fr 1.4fr; gap: 32px 40px; }
+  .flavor-row { gap: 24px; }
+  .flavor-name { font-size: 22px; }
+  .recipe-row { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .recipe-row li:last-child:nth-child(odd) { grid-column: 1 / -1; justify-self: center; width: calc(50% - 20px); }
+  .loyalty-grid { grid-template-columns: 1fr; }
+  .loyalty-mark { justify-content: flex-start; }
+  .ftr { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .ftr-logo { grid-column: 1 / -1; }
+}
+
+/* ── QR code is a desktop affordance only (improvement #10) ── */
+@media (max-width: 767px) {
+  .loyalty-qr { display: none; }
+  .hero-grid { grid-template-columns: 1fr; grid-template-areas: "copy" "media" "actions"; }
+  .hero-copy { padding-block: 32px 24px; }
+  .hero-media { justify-self: center; width: min(88%, 460px); margin-bottom: -96px; position: relative; z-index: 1; }
+  .hero-actions .btn { min-height: 56px; padding: 0 44px; font-size: 20px; }
+.hero-actions { padding-top: 120px; min-height: 0; padding-bottom: 40px; }
+  .seasonal-grid { grid-template-columns: 1fr; justify-items: center; text-align: center; }
+  .seasonal-copy { justify-items: center; }
+  .seasonal-media { width: min(70%, 240px); }
+}
+
+/* ── Phone ── */
+@media (max-width: 640px) {
+  :root { --section-padding: 32px; --heading-lg: 32px; --gutter: 16px; }
+  .lockup { gap: 8px; }
+  .lockup img { width: 104px; }
+  .lockup-rule { height: 22px; }
+  .lockup-label { font-size: 12px; max-width: 6.5em; line-height: 1.1; }
+  .btn-nav { display: inline-flex; align-items: center; min-height: 44px; padding: 0 14px; font-size: 14px; }
+  .ds-nav-burger { padding: 8px 12px; }
+  .ds-nav-burger-label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .hero-lede { font-size: 22px; }
+  .seasonal-line { font-size: 22px; }
+  .hero-actions .btn { min-height: 56px; padding: 0 44px; font-size: 20px; }
+.hero-actions { flex-direction: column; align-items: flex-start; gap: 20px; }
+  .flavor-row { gap: 12px; margin-top: 24px; }
+  .flavor img { width: min(100%, 120px); }
+  .flavor-name { font-size: 16px; line-height: 1.2; min-height: 3.6em; }
+  .flavor-size { font-size: var(--body-sm); }
+  .recipe-row { grid-template-columns: minmax(0, 400px); margin-top: 32px; gap: 56px; }
+  .recipe-row li:last-child:nth-child(odd) { width: auto; }
+  .recipe-title { font-size: 24px; }
+  .recipe-cap { padding: 40px 20px 24px; }
+  .loyalty-copy .btn { width: 100%; }
+  .loyalty-logo { width: min(100%, 280px); }
+  .retail-band .btn { width: 100%; max-width: 360px; }
+  .ftr { grid-template-columns: 1fr 1fr; gap: 28px 24px; }
+  .ftr-cta { grid-column: 1 / -1; }
+  .legal li + li::before { margin-inline: 8px; }
+  .ftr-col a, .ftr-solo { padding-block: 11px; }
+  .ftr-col li + li a { margin-top: -6px; }
+  .legal a { padding-block: 10px; }
+  .lockup { min-height: 48px; }
+}
+
+@media (max-width: 480px) {
+  .lockup-label, .lockup-rule { display: none; }
+  .hero-h1 { font-size: clamp(34px, 10.4vw, 48px); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  /* keep the colour feedback; drop only the movement (underline sweep, chevron turn, panel slide) */
+  .ds-nav > a::after, .mega > summary::after, .mega > summary svg { transition: none; }
+  .ds-nav, .ds-nav-toggle:checked ~ .ds-nav { transform: none; transition: opacity var(--dur-state) var(--ease-state), visibility 0s; }
+}
+</style>
+</head>
+<body data-template="landing">
+<!--
+  THESIS: The Dunkin' counter menu board, kept and fixed — every flat band carries one shouted message and ends in "find it"; refuses the centred SaaS hero + button pair and the load-time promo modal.
+  OWN-WORLD: Enamel-sign bands of Cup White, Menu-Board Orange and Go Pink; coffee ink; heavy rounded DunkinSans caps; friendly DunkinSerif asides; pink pills on white, coffee pills on orange; square cards with a cream drip; packshots straddling colour seams.
+  STORY: Shopper sees the order (EXTRA CREAMY. EXTRA SWEET.), the bottles, and WHERE TO BUY at once; meets this season's drop in the page; scans the three flavours; picks a recipe; is invited to Extras; ends at a store.
+  FIRST VIEWPORT: Header lockup + FLAVORS/RECIPES + pink WHERE TO BUY pill; 76px orange two-beat h1 and pink serif lede on white (left 54%); packshot (right 46%) straddling the white→orange seam; coffee WHERE TO BUY pill + white "See the flavors" link in the orange band.
+  FORM: Captured IA (uplift Variant A, surprise low) — brief-pinned by stardust/direction.md § Variant A ("Composition: same as captured") and the uplift role contract; concept-seed deliberately not run (new-work § 3: precisely specified surface inside an established world; a user/brief-pinned direction beats the roll) — recorded deviation. Staging: faithful band stack + the ten improvements. Seed key: n/a (brief-pinned).
+  FINISH: unreviewed and undocumented is unfinished; this build ends with the finish review, the verdict, and DESIGN.md
+-->
+<a class="skip-link" href="#main">Skip To Main Content</a>
+<div class="shell">
+
+<header class="site-header" data-section="header" data-intent="navigate" data-layout="contained" data-module="site-header" data-canon data-nav-collapse="hamburger">
+  <div class="wrap hdr">
+    <a class="lockup" href="https://www.dunkincreamer.com" aria-label="Dunkin’ Coffee Creamers home">
+      <img src="../current/assets/media/dunkin-logo-bc7f06.webp" width="221" height="44" alt="">
+      <span class="lockup-rule" aria-hidden="true"></span>
+      <span class="lockup-label" aria-hidden="true">COFFEE CREAMERS</span>
+    </a>
+    <input type="checkbox" id="ds-nav-toggle" class="ds-nav-toggle" tabindex="-1" aria-hidden="true">
+    <label class="ds-nav-burger" for="ds-nav-toggle" role="button" tabindex="0" aria-controls="ds-nav-list" aria-expanded="false">
+      <span class="ds-nav-burger-icon" aria-hidden="true"></span>
+      <span class="ds-nav-burger-label">Menu</span>
+    </label>
+    <nav id="ds-nav-list" class="ds-nav" aria-label="Main">
+      <details class="mega" data-slot="flavors-menu">
+        <summary>FLAVORS
+          <svg xmlns="http://www.w3.org/2000/svg" width="13" height="7" viewBox="0 0 13.215 7.11" aria-hidden="true"><path d="M30.6,43.049a1.271,1.271,0,0,0,.7-.3L36.618,38.2a1.265,1.265,0,1,0-1.644-1.921l-4.49,3.849-4.49-3.849A1.265,1.265,0,1,0,24.351,38.2l5.312,4.553A1.269,1.269,0,0,0,30.6,43.049Z" transform="translate(-23.877 -35.944)" fill="#ef6a00"/></svg>
+        </summary>
+        <ul class="mega-panel">
+          <li><a href="https://www.dunkincreamer.com/coffee-creamer/extra-extra-creamer/"><img src="../current/assets/media/dunkin-extra-extra-creamer-nav-27c159.webp" width="220" height="330" alt="" loading="lazy"><span class="mega-name">EXTRA EXTRA</span><span class="mega-size">32oz &amp; 48oz</span></a></li>
+          <li><a href="https://www.dunkincreamer.com/coffee-creamer/pumpkin-munchkin/"><img src="../current/assets/media/dunkin-pumpkin-mun-creamer-nav-0f4786.webp" width="220" height="330" alt="" loading="lazy"><span class="mega-name">PUMPKIN MUNCHKIN®</span><span class="mega-size">32oz</span></a></li>
+          <li><a href="https://www.dunkincreamer.com/cold-foam-creamer/extra-extra-cold-foam-creamer/"><img src="../current/assets/media/dunkin-extra-extra-cold-foam-creamer-nav-44ef4b.webp" width="220" height="330" alt="" loading="lazy"><span class="mega-name">EXTRA EXTRA COLD FOAM CREAMER</span><span class="mega-size">14oz</span></a></li>
+        </ul>
+      </details>
+      <a href="https://www.dunkincreamer.com/learn-more/coffee-creamer-recipes/">RECIPES</a>
+    </nav>
+    <a class="btn-nav" href="https://www.dunkincreamer.com/where-to-buy-dunkin-creamer/" data-slot="cta">WHERE TO BUY</a>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" data-section="hero" data-intent="product-first hook + primary action" data-layout="split-media" data-media="image" data-module="hero-packshot-seam">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <h1 class="hero-h1" data-slot="headline"><span>EXTRA CREAMY.</span> <span>EXTRA SWEET.</span></h1>
+        <p class="hero-lede" data-slot="lede">The way coffee creamer is meant to be— and always worth the run.</p>
+      </div>
+      <div class="hero-media" data-slot="media">
+        <img src="../current/assets/media/hero-lg-e5eb40.webp" width="900" height="786" alt="Dunkin’ Extra Extra Coffee Creamer bottle beside a can of Dunkin’ Extra Extra Cold Foam Creamer" loading="eager" fetchpriority="high" decoding="async">
+      </div>
+      <div class="hero-actions" data-slot="cta">
+        <a class="btn btn-on-orange" href="https://www.dunkincreamer.com/where-to-buy-dunkin-creamer/">WHERE TO BUY</a>
+        <a class="link-on-orange" href="#flavors">See the flavors</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="seasonal" data-section="seasonal" data-intent="limited-time drop" data-layout="split-media" data-media="image" data-module="seasonal-band" aria-labelledby="seasonal-h">
+    <div class="wrap seasonal-grid">
+      <div class="seasonal-media" data-slot="media">
+        <a href="https://www.dunkincreamer.com/coffee-creamer/pumpkin-munchkin/" tabindex="-1" aria-hidden="true">
+          <img src="../current/assets/media/dunkin-pumpkin-mun-creamer3-0f4244.webp" width="660" height="778" alt="" loading="lazy" decoding="async">
+        </a>
+        <span class="tag" data-slot="tag">IT’S BACK!</span>
+      </div>
+      <div class="seasonal-copy">
+        <h2 id="seasonal-h" class="h2 h2-orange" data-slot="headline">It’s Pumpkin Season!</h2>
+        <p class="seasonal-line" data-slot="body">Try Dunkin’® Pumpkin MUNCHKIN® Creamer for a limited time only</p>
+        <a class="btn btn-primary" href="https://www.dunkincreamer.com/coffee-creamer/pumpkin-munchkin/" data-slot="cta">PUMPKIN MUNCHKIN®</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="flavors" class="flavors" data-section="flavors" data-intent="product line-up" data-layout="grid" data-items="3" data-media="image" data-module="flavour-row" aria-labelledby="flavors-h">
+    <div class="wrap">
+      <h2 id="flavors-h" class="h2 h2-orange" data-slot="headline">FLAVORS</h2>
+      <ul class="flavor-row" data-slot="items">
+        <li><a class="flavor" href="https://www.dunkincreamer.com/coffee-creamer/extra-extra-creamer/">
+          <img src="../current/assets/media/dunkin-extra-extra-creamer-nav-27c159.webp" width="220" height="330" alt="" loading="lazy" decoding="async">
+          <h3 class="flavor-name">EXTRA EXTRA</h3>
+          <span class="flavor-size">32oz &amp; 48oz</span>
+        </a></li>
+        <li><a class="flavor" href="https://www.dunkincreamer.com/coffee-creamer/pumpkin-munchkin/">
+          <img src="../current/assets/media/dunkin-pumpkin-mun-creamer-nav-0f4786.webp" width="220" height="330" alt="" loading="lazy" decoding="async">
+          <h3 class="flavor-name">PUMPKIN MUNCHKIN®</h3>
+          <span class="flavor-size">32oz</span>
+        </a></li>
+        <li><a class="flavor" href="https://www.dunkincreamer.com/cold-foam-creamer/extra-extra-cold-foam-creamer/">
+          <img src="../current/assets/media/dunkin-extra-extra-cold-foam-creamer-nav-44ef4b.webp" width="220" height="330" alt="" loading="lazy" decoding="async">
+          <h3 class="flavor-name">EXTRA EXTRA COLD FOAM CREAMER</h3>
+          <span class="flavor-size">14oz</span>
+        </a></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="recipes" data-section="recipes" data-intent="usage inspiration" data-layout="grid" data-items="3" data-media="image" data-module="recipe-row" data-fragment="recipe-card" data-fragment-role="reuse" data-fragment-source="/learn-more/coffee-creamer-recipes/" aria-labelledby="recipes-h">
+    <div class="wrap">
+      <h2 id="recipes-h" class="h2 h2-white" data-slot="headline">RECIPES</h2>
+      <ul class="recipe-row" data-slot="items">
+        <li><a class="recipe" href="https://www.dunkincreamer.com/learn-more/coffee-creamer-recipes/latte-maximus/">
+          <picture>
+            <source type="image/avif" srcset="assets/recipe-latte-maximus-413.avif 413w, assets/recipe-latte-maximus-826.avif 826w" sizes="(max-width: 640px) calc(100vw - 32px), (max-width: 1020px) calc(50vw - 44px), 400px">
+            <source type="image/webp" srcset="assets/recipe-latte-maximus-413.webp 413w, assets/recipe-latte-maximus-826.webp 826w" sizes="(max-width: 640px) calc(100vw - 32px), (max-width: 1020px) calc(50vw - 44px), 400px">
+            <img src="assets/recipe-latte-maximus-826.webp" width="826" height="430" alt="Latte Maximus in a white mug, topped with whipped cream and a caramel drizzle" loading="lazy" decoding="async">
+          </picture>
+          <div class="recipe-cap">
+            <img class="recipe-icon" src="assets/recipe-icon.png" width="104" height="104" alt="">
+            <h3 class="recipe-title">LATTE MAXIMUS</h3>
+            <p class="recipe-meta">5 Minutes<span aria-hidden="true">|</span>Serves 1</p>
+          </div>
+          <img class="recipe-drip" src="../current/assets/media/cream-border-bottom-recipe-f1c332.png" width="875" height="66" alt="" loading="lazy">
+        </a></li>
+        <li><a class="recipe" href="https://www.dunkincreamer.com/learn-more/coffee-creamer-recipes/easy-tres-leches-cake/">
+          <picture>
+            <source type="image/avif" srcset="assets/recipe-tres-leches-413.avif 413w, assets/recipe-tres-leches-826.avif 826w" sizes="(max-width: 640px) calc(100vw - 32px), (max-width: 1020px) calc(50vw - 44px), 400px">
+            <source type="image/webp" srcset="assets/recipe-tres-leches-413.webp 413w, assets/recipe-tres-leches-826.webp 826w" sizes="(max-width: 640px) calc(100vw - 32px), (max-width: 1020px) calc(50vw - 44px), 400px">
+            <img src="assets/recipe-tres-leches-826.webp" width="826" height="430" alt="Slice of tres leches cake topped with whipped cream and fresh strawberries" loading="lazy" decoding="async">
+          </picture>
+          <div class="recipe-cap">
+            <img class="recipe-icon" src="assets/recipe-icon.png" width="104" height="104" alt="">
+            <h3 class="recipe-title">EASY TRES LECHES CAKE</h3>
+            <p class="recipe-meta">1 Hour<span aria-hidden="true">|</span>Serves 12-16</p>
+          </div>
+          <img class="recipe-drip" src="../current/assets/media/cream-border-bottom-recipe-f1c332.png" width="875" height="66" alt="" loading="lazy">
+        </a></li>
+        <li><a class="recipe" href="https://www.dunkincreamer.com/learn-more/coffee-creamer-recipes/coconut-cream-pie-blender">
+          <picture>
+            <source type="image/avif" srcset="assets/recipe-coconut-cream-pie-413.avif 413w, assets/recipe-coconut-cream-pie-826.avif 826w" sizes="(max-width: 640px) calc(100vw - 32px), (max-width: 1020px) calc(50vw - 44px), 400px">
+            <source type="image/webp" srcset="assets/recipe-coconut-cream-pie-413.webp 413w, assets/recipe-coconut-cream-pie-826.webp 826w" sizes="(max-width: 640px) calc(100vw - 32px), (max-width: 1020px) calc(50vw - 44px), 400px">
+            <img src="assets/recipe-coconut-cream-pie-826.webp" width="826" height="430" alt="Coconut cream pie blender drink topped with whipped cream, toasted coconut and graham crackers, with a striped straw" loading="lazy" decoding="async">
+          </picture>
+          <div class="recipe-cap">
+            <img class="recipe-icon" src="assets/recipe-icon.png" width="104" height="104" alt="">
+            <h3 class="recipe-title">COCONUT CREAM PIE BLENDER</h3>
+            <p class="recipe-meta">10 Minutes<span aria-hidden="true">|</span>Serves 1</p>
+          </div>
+          <img class="recipe-drip" src="../current/assets/media/cream-border-bottom-recipe-f1c332.png" width="875" height="66" alt="" loading="lazy">
+        </a></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="loyalty" data-section="loyalty" data-intent="loyalty funnel" data-layout="split-media" data-media="image" data-module="loyalty-band" aria-labelledby="loyalty-h">
+    <div class="wrap loyalty-grid">
+      <div class="loyalty-copy">
+        <h2 id="loyalty-h" class="h2 h2-coffee" data-slot="headline">Upload receipts, earn points, get more Dunkin’</h2>
+        <a class="btn btn-primary" href="http://www.dunkinextras.com/" data-slot="cta">START EARNING TODAY!</a>
+      </div>
+      <div class="loyalty-mark" data-slot="media">
+        <img class="loyalty-logo" src="../current/assets/media/Dunkin_4741_AHE-7f3a2b.webp" width="453" height="300" alt="Dunkin’ at Home Extras" loading="lazy" decoding="async">
+        <img class="loyalty-qr" src="../current/assets/media/DAHE_Danone_QR-6b9199.webp" width="300" height="360" alt="QR code to join Dunkin’ at Home Extras at www.dunkinextras.com" loading="lazy" decoding="async">
+      </div>
+    </div>
+  </section>
+
+  <section class="retail" data-section="retail" data-intent="drive action: find a store" data-layout="full-bleed" data-module="cta-band" aria-labelledby="retail-h">
+    <div class="retail-band">
+      <div class="wrap">
+        <h2 id="retail-h" class="h2 h2-white" data-slot="headline">FIND DUNKIN’ CREAMERS AT A STORE NEAR YOU</h2>
+        <a class="btn btn-on-orange" href="https://www.dunkincreamer.com/where-to-buy-dunkin-creamer/" data-slot="cta">WHERE TO BUY</a>
+      </div>
+    </div>
+    <div class="retail-more"><p class="wrap" data-slot="body">Looking for other Dunkin’ products? <a class="link" href="https://dunkindonuts.com/">Shop more Dunkin’ products</a></p></div>
+  </section>
+
+</main>
+
+<footer class="site-footer" data-section="footer" data-intent="navigate" data-layout="contained" data-module="site-footer" data-canon>
+  <div class="wrap">
+    <div class="ftr">
+      <a class="ftr-logo" href="https://www.dunkincreamer.com" aria-label="Dunkin’ Coffee Creamers home"><img src="../current/assets/media/dunkin-logo-bc7f06.webp" width="221" height="44" alt="" loading="lazy"></a>
+      <nav class="ftr-col" aria-labelledby="ftr-flavors">
+        <p id="ftr-flavors" class="ftr-head">FLAVORS</p>
+        <ul>
+          <li><a href="https://www.dunkincreamer.com/coffee-creamer/extra-extra-creamer/">Extra Extra</a></li>
+          <li><a href="https://www.dunkincreamer.com/coffee-creamer/pumpkin-munchkin/">Pumpkin Munchkin® Creamer</a></li>
+          <li><a href="https://www.dunkincreamer.com/cold-foam-creamer/extra-extra-cold-foam-creamer/">Extra Extra Cold Foam Creamer</a></li>
+        </ul>
+      </nav>
+      <nav class="ftr-col" aria-labelledby="ftr-more">
+        <p id="ftr-more" class="ftr-head">MORE</p>
+        <ul>
+          <li><a href="https://www.dunkincreamer.com/learn-more/coffee-creamer-recipes">Recipes</a></li>
+          <li><a href="https://www.dunkincreamer.com/learn-more/faqs/">FAQs</a></li>
+          <li><a href="https://www.dunkincreamer.com/learn-more/pressroom/">Pressroom</a></li>
+          <li><a href="https://www.dunkincreamer.com/learn-more/about-dunkins/">About Dunkin’</a></li>
+          <li><a href="https://www.dunkindonuts.com/">More Dunkin’ Products</a></li>
+        </ul>
+      </nav>
+      <div class="ftr-col"><a class="ftr-solo" href="https://www.dunkincreamer.com/where-to-buy-dunkin-creamer/">Where to Buy</a></div>
+      <div class="ftr-cta"><a class="btn btn-primary" href="https://www.dunkincreamer.com/contact-us/">CONTACT US</a></div>
+    </div>
+    <div class="legal" data-slot="legal">
+      <ul>
+        <li>© 2024 Danone North America</li>
+        <li><a href="https://www.danonenorthamerica.com/terms-and-conditions.html">Terms</a></li>
+        <li><a href="https://www.danonenorthamerica.com/privacy-policy.html">Privacy Policy</a></li>
+        <li><a href="#cookie_consent_banner_show">Cookie Settings</a></li>
+      </ul>
+      <p>© 2024. DD IP Holder LLC (as to Dunkin’, Dunkin’ Donuts and all other trademarks, logos and trade dress of DD IP Holder LLC) used under license.</p>
+    </div>
+  </div>
+</footer>
+
+</div>
+<script>
+(() => {
+  const t = document.getElementById('ds-nav-toggle'), b = document.querySelector('.ds-nav-burger');
+  if (!t || !b) return;
+  const sync = () => b.setAttribute('aria-expanded', t.checked);
+  t.addEventListener('change', sync); sync();
+  document.querySelectorAll('details.mega').forEach(d => { d.addEventListener('focusout', e => { if (!d.contains(e.relatedTarget)) d.open = false; }); document.addEventListener('click', e => { if (!d.contains(e.target)) d.open = false; }); });
+  b.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); t.checked = !t.checked; sync(); } });
+  addEventListener('keydown', e => { if (e.key === 'Escape') { document.querySelectorAll('details[open]').forEach(d => d.open = false); if (t.checked) { t.checked = false; sync(); b.focus(); } } });
+})();
+</script>
+</body>
+</html>

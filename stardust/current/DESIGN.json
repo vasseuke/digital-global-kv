@@ -1,0 +1,719 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:extract",
+    "writtenAt": "2026-10-15T08:31:30Z",
+    "readArtifacts": [
+      "stardust/current/_brand-extraction.json",
+      "stardust/current/_computed-styles.json",
+      "stardust/current/pages/home.json",
+      "stardust/current/DESIGN.md"
+    ],
+    "synthesizedInputs": [
+      "tonalRamp values synthesized in OKLCH per impeccable document.md § Tonal ramps"
+    ],
+    "stardustVersion": "0.29.1",
+    "mode": "descriptive (current state)"
+  },
+  "schemaVersion": 2,
+  "generatedAt": "2026-10-15T08:31:30Z",
+  "title": "Design System: Dunkin' Creamers (current state)",
+  "extensions": {
+    "colorMeta": {
+      "dunkin-pink": {
+        "role": "primary",
+        "displayName": "Dunkin' Pink",
+        "canonical": "oklch(56.1% 0.182 6.7)",
+        "tonalRamp": [
+          "#390002",
+          "#5e0015",
+          "#840030",
+          "#aa134c",
+          "#d0406b",
+          "#f7658c",
+          "#ff8cb1",
+          "#ffb7da"
+        ],
+        "hex": "#c63663"
+      },
+      "dunkin-orange": {
+        "role": "secondary",
+        "displayName": "Dunkin' Orange",
+        "canonical": "oklch(67.7% 0.186 47.4)",
+        "tonalRamp": [
+          "#3a0000",
+          "#5f0000",
+          "#840000",
+          "#aa2700",
+          "#d04e00",
+          "#f77115",
+          "#ff994b",
+          "#ffc478"
+        ],
+        "hex": "#ef6a00"
+      },
+      "coffee-brown": {
+        "role": "neutral",
+        "displayName": "Coffee Brown",
+        "canonical": "oklch(33.4% 0.017 48.2)",
+        "tonalRamp": [
+          "#110906",
+          "#2b221d",
+          "#483d38",
+          "#665b56",
+          "#867b75",
+          "#a89c96",
+          "#cec1bb",
+          "#f9ebe5"
+        ],
+        "hex": "#3e342f"
+      },
+      "white": {
+        "role": "neutral",
+        "displayName": "White",
+        "canonical": "oklch(100.0% 0.000 89.9)",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#242424",
+          "#404040",
+          "#5d5d5d",
+          "#7d7d7d",
+          "#9e9e9e",
+          "#c4c4c4",
+          "#eeeeee"
+        ],
+        "hex": "#ffffff"
+      },
+      "dot-grey": {
+        "role": "neutral",
+        "displayName": "Dot Grey",
+        "canonical": "oklch(95.2% 0.000 89.9)",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#242424",
+          "#404040",
+          "#5d5d5d",
+          "#7d7d7d",
+          "#9e9e9e",
+          "#c4c4c4",
+          "#eeeeee"
+        ],
+        "hex": "#efefef"
+      },
+      "icon-grey": {
+        "role": "neutral",
+        "displayName": "Icon Grey",
+        "canonical": "oklch(53.5% 0.000 89.9)",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#242424",
+          "#404040",
+          "#5d5d5d",
+          "#7d7d7d",
+          "#9e9e9e",
+          "#c4c4c4",
+          "#eeeeee"
+        ],
+        "hex": "#6d6d6d"
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Hero h1 only; orange; authored uppercase; fluid ≈5.3vw."
+      },
+      "tagline": {
+        "displayName": "Tagline (serif)",
+        "purpose": "Hero h3 aside in pink."
+      },
+      "title": {
+        "displayName": "Title",
+        "purpose": "Recipe titles (pink, uppercase), zip band title (white on orange), Extras line."
+      },
+      "label": {
+        "displayName": "Label / CTA",
+        "purpose": "Uppercase pill CTAs, footer column heads, brand label."
+      },
+      "nav": {
+        "displayName": "Nav",
+        "purpose": "Header links, uppercase."
+      },
+      "body-lg": {
+        "displayName": "Body large",
+        "purpose": "Zip band sub-line."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Default body and footer links."
+      },
+      "meta": {
+        "displayName": "Meta (serif)",
+        "purpose": "Recipe minutes / serves."
+      },
+      "legal": {
+        "displayName": "Legal",
+        "purpose": "Copyright and legal links."
+      }
+    },
+    "shadows": [
+      {
+        "name": "card-lift",
+        "value": "rgba(0,0,0,0.16) 25px 25px 40px 0px",
+        "purpose": "Recipe cards in the carousel."
+      },
+      {
+        "name": "modal-lift",
+        "value": "25px 25px 99px rgba(0,0,0,.16)",
+        "purpose": "Promo modal frame."
+      }
+    ],
+    "motion": [
+      {
+        "name": "nav-underline",
+        "value": "all .3s ease-in-out",
+        "purpose": "Header nav ::after indicator and hamburger lines (global.min.css, mobile-nav.min.css)."
+      },
+      {
+        "name": "modal-in",
+        "value": "opacity .1s ease-in-out, top .2s ease-in-out",
+        "purpose": "Promo modal entrance (popup.min.css)."
+      }
+    ],
+    "componentStyle": {
+      "buttons": {
+        "primary": {
+          "background": "#c63663",
+          "color": "#ffffff",
+          "borderRadius": "40px",
+          "padding": "0 40px (line-height sets height ≈50px)",
+          "fontFamily": "DunkinSans-ExtraBold",
+          "fontSize": "18px",
+          "textTransform": "uppercase",
+          "fontWeight": 400,
+          "shadow": null,
+          "hoverDelta": "background → #3e342f (coffee brown)",
+          "sourceSelectors": [
+            "section.zipcodefinder a.button.btn-secondary",
+            "section.column-grid a.button",
+            "footer a.button.btn-footer (16px, 10px 30px)"
+          ]
+        },
+        "nav": {
+          "background": "#c63663",
+          "color": "#ffffff",
+          "borderRadius": "100px",
+          "fontFamily": "DunkinSans-ExtraBold",
+          "fontSize": "16px",
+          "textTransform": "uppercase",
+          "sourceSelectors": [
+            "header nav .nav_link a.buy-btn (WHERE TO BUY)"
+          ]
+        },
+        "outline": {
+          "background": "transparent",
+          "border": "2px solid #c63663",
+          "hoverDelta": "border/text → #512d00",
+          "sourceSelectors": [
+            ".recipe > .container figcaption .recipe-button .button (sibling template; not on home)"
+          ]
+        }
+      },
+      "navLinks": {
+        "color": "#3e342f",
+        "hoverColor": "#c63663",
+        "fontFamily": "DunkinSans-ExtraBold",
+        "fontSize": "16px",
+        "textTransform": "uppercase (authored)"
+      },
+      "dualCTAPattern": null,
+      "cards": {
+        "background": "#ffffff",
+        "borderRadius": "0",
+        "padding": "caption ≈32px",
+        "shadow": "rgba(0,0,0,0.16) 25px 25px 40px 0px",
+        "border": null,
+        "imageTreatment": "photo as CSS background, cream-drip edge below",
+        "sourceSelectors": [
+          ".carousel-section .featured-grid"
+        ]
+      },
+      "inputs": null
+    },
+    "motifs": {
+      "borderRadius": {
+        "primary": "40px",
+        "secondary": "100px",
+        "pill": "100px",
+        "circle": "50%",
+        "primarySources": [
+          "home"
+        ],
+        "occurrences": {
+          "40px": 3,
+          "50%": 3,
+          "100px": 1
+        },
+        "notes": "every rounded element is a pill or circle: 40px/100px on ~50px-tall CTAs read as full pills; 50% on carousel dots; cards, images and sections are square-cornered"
+      },
+      "shadows": [
+        {
+          "value": "rgba(0,0,0,0.16) 25px 25px 40px 0px",
+          "uses": "recipe card (.featured-grid) in carousel"
+        },
+        {
+          "value": "25px 25px 99px rgba(0,0,0,.16)",
+          "uses": "promo modal .popup-grid (popup.min.css)"
+        }
+      ],
+      "gradients": [],
+      "patterns": [
+        {
+          "name": "hero-with-product-packshot",
+          "evidence": "home hero: 54% copy column (orange h1 + pink serif h3) / 46% packshot hero-lg.webp (Extra Extra + Cold Foam bottles), product overlapping a white→orange two-band ground (.bottom_bg 250px orange)"
+        },
+        {
+          "name": "two-tone-color-band",
+          "evidence": "page is a stack of flat colour bands: white hero → orange band → pink carousel band → white Extras → orange zip band → white footer"
+        },
+        {
+          "name": "recipe-card-carousel",
+          "evidence": "tiny-slider (tns) carousel of 3 recipe cards (photo as CSS background, 715x412) on pink band, white card with uppercase pink title + serif meta, dot nav"
+        },
+        {
+          "name": "cream-drip-edge",
+          "evidence": "cream-border-bottom-recipe.png (875x66) on figcaption::after — a dripping-cream scalloped edge between card photo and caption; promo modal uses a similar white drip"
+        },
+        {
+          "name": "loyalty-promo-split",
+          "evidence": "Dunkin’ At Home Extras logo + QR code + 'Start earning today!' CTA in a 3-column row"
+        },
+        {
+          "name": "cta-band",
+          "evidence": "section.zipcodefinder: orange band, white uppercase title 'FIND DUNKIN’ CREAMERS AT A STORE NEAR YOU', pink pill CTA, sub-line with 'here' link"
+        },
+        {
+          "name": "nav-mega",
+          "evidence": "FLAVORS flyout (.dmega-menu) with product packshot thumbnails + nav-img.webp"
+        },
+        {
+          "name": "auto-promo-modal",
+          "evidence": "#popup.show-modal auto-opens on load: 'It’s Pumpkin Season!' + 'Try Dunkin’® Pumpkin MUNCHKIN® Creamer for a limited time only', orange ground, 'IT’S BACK!' pink tag, packshot dunkin-pumpkin-mun-creamer3.webp; own palette in popup.min.css"
+        }
+      ]
+    },
+    "voice": {
+      "heroHeadline": "EXTRA CREAMY. EXTRA SWEET.",
+      "heroSubcopy": "The way coffee creamer is meant to be— and always worth the run.",
+      "heroImage": {
+        "url": "https://www.dunkincreamer.com/wp-content/themes/dunkin/assets/images/home/hero-lg.webp",
+        "alt": "hero image",
+        "source": "img",
+        "domPath": "main#ae-skip-to-content > section.home_header.rel > div.hero_banner > div.hero_img > picture > img",
+        "localPath": "stardust/current/assets/media/hero-lg-e5eb40.webp",
+        "rect": {
+          "x": 778,
+          "y": 109,
+          "width": 662,
+          "height": 578
+        },
+        "naturalWidth": 900,
+        "naturalHeight": 786
+      },
+      "heroMedium": null,
+      "primaryCTALabel": "WHERE TO BUY",
+      "ctaSamples": [
+        "WHERE TO BUY",
+        "START EARNING TODAY!",
+        "CONTACT US"
+      ],
+      "navItems": [
+        "COFFEE CREAMERS (brand label)",
+        "FLAVORS ▾ (Extra Extra 32oz & 48oz · Pumpkin Munchkin® 32oz · Extra Extra Cold Foam Creamer 14oz)",
+        "RECIPES",
+        "WHERE TO BUY"
+      ],
+      "footerHeadings": [
+        "FLAVORS",
+        "MORE",
+        "Where to Buy",
+        "CONTACT US"
+      ],
+      "firstParagraph": "Upload receipts, earn points, get more Dunkin’",
+      "linkSamples": [
+        "Extra Extra",
+        "Pumpkin Munchkin® Creamer",
+        "Extra Extra Cold Foam Creamer",
+        "Recipes",
+        "FAQs",
+        "Pressroom",
+        "About Dunkin’",
+        "More Dunkin’ Products",
+        "Terms",
+        "Privacy Policy",
+        "Cookie Settings"
+      ],
+      "promo": {
+        "headline": "It’s Pumpkin Season!",
+        "body": "Try Dunkin'® Pumpkin MUNCHKIN® Creamer for a limited time only",
+        "tag": "IT’S BACK!",
+        "seasonal": true
+      },
+      "tone": {
+        "guess": "playful-bright",
+        "evidence": "short shouted all-caps pairs ('EXTRA CREAMY. EXTRA SWEET.'), em-dash aside riffing on 'America Runs on Dunkin’' ('always worth the run'), exclamation CTAs ('Start earning today!'), heavy ® product naming; very little prose"
+      }
+    },
+    "voiceTable": {
+      "ctaFrequency": [
+        {
+          "label": "WHERE TO BUY",
+          "total": 3,
+          "pageCount": 1,
+          "pages": [
+            "home"
+          ]
+        },
+        {
+          "label": "START EARNING TODAY!",
+          "total": 1,
+          "pageCount": 1,
+          "pages": [
+            "home"
+          ]
+        },
+        {
+          "label": "CONTACT US",
+          "total": 1,
+          "pageCount": 1,
+          "pages": [
+            "home"
+          ]
+        },
+        {
+          "label": "here",
+          "total": 1,
+          "pageCount": 1,
+          "pages": [
+            "home"
+          ]
+        }
+      ],
+      "headingFrequency": [],
+      "toneMetrics": {
+        "headingsTotal": 2,
+        "headingsUppercasePercent": 50,
+        "distinctHeadings": 2,
+        "distinctCtaLabels": 3,
+        "displayTextUppercasePercent": 78,
+        "note": "only 2 semantic headings; counting visible display text (recipe titles, band title, CTAs, nav) ~78% renders uppercase"
+      }
+    },
+    "systemComponents": [],
+    "scaleAudit": {
+      "kind": "ad-hoc",
+      "ratios": [
+        2.444
+      ],
+      "observedSizesPx": [
+        76.34,
+        31.23,
+        28,
+        24,
+        22,
+        18,
+        16,
+        14,
+        10
+      ],
+      "allTextRatios": [
+        2.444,
+        1.115,
+        1.167,
+        1.091,
+        1.222,
+        1.125,
+        1.143,
+        1.4
+      ],
+      "matchedScale": null,
+      "note": "only two semantic headings (h1, h3); h2 absent; most display text is set on divs (.recipe-title, .zipcodetitle)"
+    },
+    "spacingObserved": {
+      "baseUnit": null,
+      "observedPaddingsPx": {
+        "10": 2,
+        "16": 1,
+        "20": 2,
+        "30": 2,
+        "32": 30,
+        "40": 20,
+        "54": 2,
+        "55": 15,
+        "80": 1,
+        "100": 2,
+        "104": 1
+      },
+      "fluidPaddings": [
+        "24.34px",
+        "68.39px",
+        "109.30px",
+        "34.70px",
+        "46.84px",
+        "30.01px (vw-derived)"
+      ],
+      "scale": [],
+      "sectionPadding": "≈100px block on .carousel-section.addpadding; zip band ≈55px",
+      "containerMaxWidth": null,
+      "containerObserved": {
+        "sectionShell": "1920px (header, .home_header, .carousel-section, .zipcodefinder, footer)",
+        "content": "1300px (.dunkin_home)",
+        "footer": "1000px (.container)"
+      },
+      "gridGap": null,
+      "note": "no gap usage (floats/flex with margins); 32/40 modes are 8-multiples but 55/54/30/10 break the grid → treated as no detectable scale"
+    },
+    "photography": {
+      "summary": "Two image families: (1) studio packshots on transparent/white (hero-lg.webp 900x786 — Extra Extra bottle + Cold Foam can; mega-menu thumbs 220x330; promo packshot 660x778) — crisp, on-brand, but under-resolved for the 2x render (hero drawn 662x578 CSS px from a 900px source = 1.36x); (2) recipe food photography (latte, tres leches, coconut cream pie) — warm, overhead/three-quarter, cream-and-caramel props, served as 826x430 PNG AEM 'cq5dam.thumbnail.857.430' renditions (450–610 KB each) stretched to 715x412 CSS px (≈1.15x at DPR 2: visibly soft) and set as CSS backgrounds (no alt). Plus brand graphics: Dunkin’ At Home Extras logo raster 453x300, QR code raster 300x360.",
+      "quality": "mixed — packshots clean but low-res; recipe photos soft (thumbnail renditions), heavy PNGs, no srcset/responsive sources",
+      "srcsetUsed": false,
+      "responsive": "<picture> art-direction only on the hero (hero-sm.webp 440x388 for ≤767px); no density srcset anywhere"
+    },
+    "register": "brand",
+    "fonts": [
+      {
+        "family": "DunkinSans-ExtraBold",
+        "localPath": "stardust/current/assets/fonts/DunkinSans-ExtraBold.woff",
+        "licensingFlag": "private",
+        "thirdParty": null
+      },
+      {
+        "family": "DunkinSerif-Bold",
+        "localPath": "stardust/current/assets/fonts/DunkinSerif-Bold.woff",
+        "licensingFlag": "private",
+        "thirdParty": null
+      },
+      {
+        "family": "DunkinSans-Medium",
+        "localPath": "stardust/current/assets/fonts/DunkinSans-Medium.woff",
+        "licensingFlag": "private",
+        "thirdParty": null
+      },
+      {
+        "family": "Schibsted Grotesk",
+        "localPath": "stardust/current/assets/fonts/Jqz55SSPQuCQF3t8uOwiUL-taUTtap9GayojdSFO.woff2",
+        "licensingFlag": "open",
+        "thirdParty": "audioeye"
+      }
+    ],
+    "responsiveObserved": [
+      {
+        "name": "desktop",
+        "value": "≥1021px (theme media queries 1021–1920px)"
+      },
+      {
+        "name": "mobile",
+        "value": "≤1020px (vw-based sizing, hamburger slide menu)"
+      },
+      {
+        "name": "hero-art-direction",
+        "value": "≤767px → hero-sm.webp"
+      }
+    ],
+    "breakpoints": {
+      "containerMaxWidth": "1920px",
+      "probeWidth": 2560,
+      "shellMaxWidth": "1920px",
+      "caps": [
+        {
+          "kind": "shell",
+          "px": 1920,
+          "via": "max-width",
+          "selector": "#ae-skip-to-content > section.carousel-section.addpadding",
+          "pages": [
+            "https://www.dunkincreamer.com/"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 1920,
+          "via": "max-width",
+          "selector": "#ae-skip-to-content > section.home_header.rel",
+          "pages": [
+            "https://www.dunkincreamer.com/"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 1300,
+          "via": "max-width",
+          "selector": "#ae-skip-to-content > section.column-grid > div.dunkin_home",
+          "pages": [
+            "https://www.dunkincreamer.com/"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 1250,
+          "via": "other",
+          "selector": "#oglwx > div.item.tns-item",
+          "pages": [
+            "https://www.dunkincreamer.com/"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 483,
+          "via": "max-width",
+          "selector": "section.home_header.rel > div.hero_banner > div.hero_text > h3",
+          "pages": [
+            "https://www.dunkincreamer.com/"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 453,
+          "via": "max-width",
+          "selector": "#ae-skip-to-content > section.column-grid > div.dunkin_home > div.home_img",
+          "pages": [
+            "https://www.dunkincreamer.com/"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 337,
+          "via": "max-width",
+          "selector": "#ae-skip-to-content > section.column-grid > div.dunkin_home > div.dunkin_earning",
+          "pages": [
+            "https://www.dunkincreamer.com/"
+          ]
+        },
+        {
+          "kind": "module",
+          "px": 303,
+          "via": "fixed",
+          "selector": "section.column-grid > div.dunkin_home > div.dunkin_earning > p",
+          "pages": [
+            "https://www.dunkincreamer.com/"
+          ]
+        }
+      ],
+      "modules": [
+        {
+          "url": "https://www.dunkincreamer.com/",
+          "section": 0,
+          "selector": "#ae-skip-to-content > section.home_header.rel",
+          "px": 1920
+        },
+        {
+          "url": "https://www.dunkincreamer.com/",
+          "section": 1,
+          "selector": "#ae-skip-to-content > section.carousel-section.addpadding",
+          "px": 1250
+        },
+        {
+          "url": "https://www.dunkincreamer.com/",
+          "section": 2,
+          "selector": "#ae-skip-to-content > section.column-grid",
+          "px": 1300
+        }
+      ],
+      "capRegister": [],
+      "capProvenance": {
+        "writtenBy": "skills/replica/scripts/cap-probe.mjs",
+        "writtenAt": "2026-10-15T08:31:30.612Z",
+        "baseWidth": 1440,
+        "urls": [
+          "https://www.dunkincreamer.com/"
+        ]
+      }
+    }
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Pink uppercase pill CTA (WHERE TO BUY / START EARNING TODAY! / CONTACT US); hover turns coffee-brown.",
+      "html": "<a class=\"ds-btn-primary\" href=\"#\">Where to buy</a>",
+      "css": ".ds-btn-primary{display:inline-flex;align-items:center;justify-content:center;height:46px;padding:0 40px;border-radius:40px;background:#c63663;color:#fff;font-family:DunkinSans-ExtraBold,Arial,sans-serif;font-size:18px;line-height:20px;text-transform:uppercase;text-decoration:none;border:0}.ds-btn-primary:hover{background:#3e342f}.ds-btn-primary:focus-visible{outline:2px solid #3e342f;outline-offset:3px}"
+    },
+    {
+      "name": "Nav CTA",
+      "kind": "button",
+      "refersTo": "button-nav",
+      "description": "Header 'WHERE TO BUY' pill.",
+      "html": "<a class=\"ds-btn-nav\" href=\"#\">WHERE TO BUY</a>",
+      "css": ".ds-btn-nav{display:inline-block;padding:10px 24px;border-radius:100px;background:#c63663;color:#fff;font-family:DunkinSans-ExtraBold,Arial,sans-serif;font-size:16px;text-decoration:none}.ds-btn-nav:hover{background:#3e342f}"
+    },
+    {
+      "name": "Header Navigation",
+      "kind": "nav",
+      "refersTo": "nav-link",
+      "description": "White bar: wordmark | pink rule | COFFEE CREAMERS label; uppercase brown links, pink on hover; pink pill CTA.",
+      "html": "<nav class=\"ds-nav\"><span class=\"ds-nav-brand\"><b>DUNKIN'</b><i></i>COFFEE CREAMERS</span><a href=\"#\">FLAVORS ▾</a><a href=\"#\">RECIPES</a><a class=\"ds-nav-cta\" href=\"#\">WHERE TO BUY</a></nav>",
+      "css": ".ds-nav{display:flex;align-items:center;gap:32px;padding:18px 68px;background:#fff;font-family:DunkinSans-ExtraBold,Arial,sans-serif}.ds-nav-brand{display:flex;align-items:center;gap:12px;margin-right:auto;color:#3e342f;font-size:18px}.ds-nav-brand b{color:#ef6a00;font-size:24px}.ds-nav-brand i{width:2px;height:24px;background:#c63663}.ds-nav a{color:#3e342f;font-size:16px;text-decoration:none}.ds-nav a:hover{color:#c63663}.ds-nav a.ds-nav-cta{background:#c63663;color:#fff;padding:10px 24px;border-radius:100px}.ds-nav a.ds-nav-cta:hover{background:#3e342f}"
+    },
+    {
+      "name": "Recipe Card",
+      "kind": "card",
+      "refersTo": "recipe-card",
+      "description": "Square white card on pink band: photo, cream-drip edge, pink uppercase title, serif meta, offset shadow.",
+      "html": "<div class=\"ds-band-pink\"><a class=\"ds-recipe\" href=\"#\"><div class=\"ds-recipe-img\"></div><div class=\"ds-recipe-cap\"><div class=\"ds-recipe-title\">LATTE MAXIMUS</div><div class=\"ds-recipe-meta\">5 Minutes · Serves 1</div></div></a></div>",
+      "css": ".ds-band-pink{background:#c63663;padding:48px}.ds-recipe{display:block;width:360px;background:#fff;box-shadow:rgba(0,0,0,.16) 25px 25px 40px 0;text-decoration:none}.ds-recipe-img{height:200px;background:#e9d9c9}.ds-recipe-cap{padding:24px;text-align:center}.ds-recipe-title{font-family:DunkinSans-ExtraBold,Arial,sans-serif;font-size:28px;line-height:36px;color:#c63663;text-transform:uppercase}.ds-recipe-meta{font-family:DunkinSerif-Bold,Georgia,serif;font-size:14px;color:#3e342f;margin-top:8px}.ds-recipe:hover .ds-recipe-title{color:#3e342f}"
+    },
+    {
+      "name": "Retail CTA Band",
+      "kind": "custom",
+      "refersTo": "button-primary",
+      "description": "Orange full-bleed band: white uppercase title, pink pill CTA, sub-line.",
+      "html": "<section class=\"ds-zip\"><div class=\"ds-zip-t\">FIND DUNKIN' CREAMERS AT A STORE NEAR YOU</div><a class=\"ds-zip-btn\" href=\"#\">WHERE TO BUY</a><div class=\"ds-zip-s\">Looking for other Dunkin' products? Click <a href=\"#\">here</a></div></section>",
+      "css": ".ds-zip{background:#ef6a00;color:#fff;text-align:center;padding:55px 20px}.ds-zip-t{font-family:DunkinSans-ExtraBold,Arial,sans-serif;font-size:28px;line-height:36px;text-transform:uppercase}.ds-zip-btn{display:inline-flex;align-items:center;height:46px;padding:0 40px;margin:20px 0;border-radius:40px;background:#c63663;color:#fff;font-family:DunkinSans-ExtraBold,Arial,sans-serif;font-size:18px;text-decoration:none;text-transform:uppercase}.ds-zip-btn:hover{background:#3e342f}.ds-zip-s{font-family:DunkinSans-Medium,Arial,sans-serif;font-size:24px}.ds-zip-s a{color:#fff;text-decoration:underline}"
+    },
+    {
+      "name": "Hero (packshot split)",
+      "kind": "custom",
+      "refersTo": "display",
+      "description": "54/46 split: orange display h1 + pink serif tagline; packshot over a white→orange two-band ground.",
+      "html": "<section class=\"ds-hero\"><div class=\"ds-hero-copy\"><h1>EXTRA CREAMY.<br>EXTRA SWEET.</h1><h3>The way coffee creamer is meant to be— and always worth the run.</h3></div><div class=\"ds-hero-pack\"></div></section>",
+      "css": ".ds-hero{position:relative;display:flex;background:linear-gradient(#fff 0 60%,#ef6a00 60%);padding:40px 68px}.ds-hero-copy{width:54%}.ds-hero h1{font-family:DunkinSans-ExtraBold,Arial,sans-serif;font-size:56px;line-height:1;color:#ef6a00;margin:0}.ds-hero h3{font-family:DunkinSerif-Bold,Georgia,serif;font-size:24px;line-height:1.33;color:#c63663;max-width:320px}.ds-hero-pack{width:46%;min-height:260px;background:#f4e6dc}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Donut-Shop Menu Board",
+    "overview": "The site looks like a Dunkin' counter rendered in flat colour. Full-width bands of saturated Dunkin' pink and Dunkin' orange alternate with plain white, and each band carries one shouted message in heavy, rounded, all-caps Dunkin' Sans. A friendly bold serif is used for the aside. Density is low. Every band holds one idea: the product hero, a recipe carousel, the loyalty programme and the retail locator. Prose is almost absent, and photography and packshots carry the appetite.\n\nThe visual system is flat and graphic. There are no gradients, almost no shadows, square-cornered surfaces and pill-shaped buttons. The only ornament is the \"cream-drip\" scalloped edge under the recipe photos. Colour does the structural work that type hierarchy and whitespace would do elsewhere.",
+    "keyCharacteristics": [
+      "Two signature brand hues (pink `dunkin-pink`, orange `dunkin-orange`) used as full-bleed section grounds, not just accents.",
+      "One heavy display face (DunkinSans-ExtraBold) for all headlines, labels, nav and CTAs. A bold serif (DunkinSerif-Bold) for taglines and recipe metadata. DunkinSans-Medium for small body copy.",
+      "Uppercase as the default voice for display text: the h1 is authored in caps, and recipe titles, CTAs and band titles are uppercased by CSS.",
+      "Pill CTAs in pink that turn coffee-brown on hover.",
+      "Product packshots on white that break out of a white-over-orange two-band hero."
+    ],
+    "rules": [
+      {
+        "name": "The Band Rule",
+        "body": "Pink and orange appear as full-width section grounds, never as small tints. Each band carries one message.",
+        "section": "colors"
+      },
+      {
+        "name": "The Pink-Means-Go Rule",
+        "body": "Every clickable call to action is a pink pill, and nothing else on the page is pink-filled except the recipe band.",
+        "section": "colors"
+      },
+      {
+        "name": "The Shout Rule",
+        "body": "Display and label text is uppercase. Mixed case is reserved for the serif tagline and for small body text.",
+        "section": "typography"
+      }
+    ],
+    "dos": [
+      "**Do** set every headline and CTA in DunkinSans-ExtraBold, uppercase.",
+      "**Do** use Dunkin' Pink for every call to action, as a pill (40px radius), with a Coffee Brown hover.",
+      "**Do** ground sections in full-width pink, orange or white bands, one message per band.",
+      "**Do** let packshots overlap band seams. That is how the hero creates depth."
+    ],
+    "donts": [
+      "**Don't** round cards or photos. Only interactive elements are rounded.",
+      "**Don't** introduce gradients. None exist in the incumbent system.",
+      "**Don't** set body-size text in orange on white. It measures 3.12:1 and only passes for large text."
+    ]
+  }
+}

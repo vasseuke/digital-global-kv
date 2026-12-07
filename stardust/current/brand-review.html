@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en">
+<head>
+<!-- stardust:provenance
+  writtenBy:        stardust:extract
+  writtenAt:        2026-10-15T08:34:28Z
+  readArtifacts:
+    - stardust/current/PRODUCT.md
+    - stardust/current/DESIGN.md
+    - stardust/current/DESIGN.json
+    - stardust/current/_brand-extraction.json
+    - stardust/current/_computed-styles.json
+    - stardust/current/pages/home.json
+    - stardust/current/_crawl-log.json
+  synthesizedInputs: [--primary-dark derived (pink darkened ~30%)]
+  stardustVersion:  0.29.1
+-->
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dunkin' Creamers · Current-state brand review</title>
+<link rel="icon" href="assets/favicon.png">
+<style>
+@font-face{font-family:"DunkinSans-ExtraBold";src:url("assets/fonts/DunkinSans-ExtraBold.woff") format("woff")}
+@font-face{font-family:"DunkinSans-Medium";src:url("assets/fonts/DunkinSans-Medium.woff") format("woff")}
+@font-face{font-family:"DunkinSerif-Bold";src:url("assets/fonts/DunkinSerif-Bold.woff") format("woff")}
+:root{--primary:#c63663;--primary-dark:#8b2646;--accent:#ef6a00;--secondary:#ef6a00;--text:#3e342f;--text-muted:#6d6d6d;--surface:#ffffff;--surface-alt:#efefef;--border:#efefef;
+--display:"DunkinSans-ExtraBold",-apple-system,BlinkMacSystemFont,"Segoe UI","Helvetica Neue",Arial,sans-serif;
+--body:"DunkinSans-Medium",-apple-system,BlinkMacSystemFont,"Segoe UI","Helvetica Neue",Arial,sans-serif;
+--serif:"DunkinSerif-Bold",Georgia,"Times New Roman",serif}
+*{box-sizing:border-box}
+body{margin:0;background:var(--surface);color:var(--text);font-family:var(--body);font-size:16px;line-height:1.5}
+h1,h2,h3,h4{font-family:var(--display);font-weight:400;text-transform:uppercase;margin:0 0 .4em}
+h2{font-size:32px;color:var(--primary)} h4{font-size:18px}
+code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12px;color:var(--text-muted)}
+nav.top{position:sticky;top:0;z-index:10;background:var(--primary-dark);color:#fff;display:flex;flex-wrap:wrap;align-items:center;gap:4px 6px;padding:10px 24px;font-family:var(--display);text-transform:uppercase;letter-spacing:1.5px;font-size:12px}
+nav.top strong{margin-right:16px;font-weight:400;font-size:13px}
+nav.top a{color:#fff;text-decoration:none;padding:6px 10px;border-radius:150px} nav.top a:hover{background:rgba(255,255,255,.18)}
+section{padding:56px 6vw;border-bottom:1px solid var(--border)}
+.band-orange{background:var(--accent);color:#fff} .band-orange h2{color:#fff}
+.masthead{display:flex;gap:40px;align-items:center;background:linear-gradient(var(--surface) 0 88%,var(--accent) 88%)}
+.masthead img{width:120px;height:auto}
+.masthead .site{font-family:var(--display);text-transform:uppercase;font-size:20px;color:var(--text)}
+p.hero-line{font-family:var(--display);color:var(--accent);font-size:64px;line-height:1;margin:.1em 0}
+.tagline{font-family:var(--serif);color:var(--primary);font-size:22px;max-width:720px}
+.stats{display:flex;flex-wrap:wrap;gap:16px} .stat{flex:1;min-width:220px;background:var(--surface-alt);padding:20px 24px}
+.stat b{display:block;font-family:var(--display);font-size:34px;color:var(--primary);text-transform:uppercase}
+.badge{display:inline-block;font-family:var(--display);text-transform:uppercase;font-size:10px;letter-spacing:1px;padding:3px 8px;border-radius:40px;margin-left:8px;vertical-align:middle;color:#fff;background:var(--text)}
+.b-observed,.b-cross-page{background:var(--primary)} .b-home-only{background:var(--accent)} .b-inferred{background:var(--text-muted)} .b-synthesized{background:var(--primary-dark)}
+.grid4{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:20px}
+.thumb img{width:100%;aspect-ratio:16/10;object-fit:cover;object-position:top;border:1px solid var(--border)}
+.swatch{min-height:200px;padding:14px;border:1px solid var(--border)} .chip{width:96px;height:96px;margin-bottom:10px}
+.role{font-family:var(--display);text-transform:uppercase;font-size:14px} .meta{font-size:12px;color:var(--text-muted)}
+.pill{display:inline-block;font-family:var(--display);text-transform:uppercase;border-radius:40px;padding:6px 16px;background:var(--primary);color:#fff;font-size:13px}
+.pill.sm{font-size:10px;padding:2px 8px;margin:4px 4px 0 0;background:var(--surface-alt);color:var(--text)}
+.spec{padding:14px 0;border-bottom:1px dashed var(--border)}
+.voice{background:var(--surface-alt);padding:22px;margin:12px 0} .voice small{font-family:var(--display);text-transform:uppercase;color:var(--primary)}
+table{border-collapse:collapse;width:100%;max-width:900px} th{font-family:var(--display);text-transform:uppercase;font-weight:400;text-align:left;font-size:12px;color:var(--text-muted)} td,th{padding:8px 10px;border-bottom:1px solid var(--border)}
+.tensions{display:grid;grid-template-columns:1fr;gap:18px} @media(min-width:720px){.tensions{grid-template-columns:1fr 1fr}}
+.tension{border-left:4px solid var(--accent);background:var(--surface);padding:16px 20px;box-shadow:rgba(0,0,0,.08) 6px 6px 16px}
+.tension .tag{font-family:var(--display);text-transform:uppercase;color:var(--accent);font-size:13px} .tension h4{margin:.4em 0} .tension p{margin:0 0 .6em;font-size:14px} .tension footer{font-size:11px;color:var(--text-muted)}
+.rcards{display:flex;flex-wrap:wrap;gap:20px} .rcard{width:200px} .rdemo{width:160px;height:64px;background:var(--primary)}
+.shadowdemo{width:260px;height:120px;background:var(--surface);box-shadow:rgba(0,0,0,0.16) 25px 25px 40px 0;display:flex;align-items:center;justify-content:center;font-family:var(--display);color:var(--primary);text-transform:uppercase}
+ul.lb{list-style:none;padding:0} ul.lb li{border-left:3px solid var(--primary);padding:6px 14px;margin:8px 0}
+.logo-row{display:flex;gap:40px;align-items:flex-start;flex-wrap:wrap} .logo-row .imgs img{display:block;max-width:280px;margin-bottom:16px;border:1px solid var(--border);padding:12px}
+dl{display:grid;grid-template-columns:200px 1fr;gap:8px 16px;margin:0} dt{font-family:var(--display);text-transform:uppercase;font-size:12px;color:var(--text-muted)} dd{margin:0}
+.bars{display:flex;align-items:flex-end;gap:14px;flex-wrap:wrap} .bar{display:flex;flex-direction:column;align-items:center;gap:4px} .bar div{width:28px;background:var(--primary)}
+.media figure{margin:0} .media img{width:100%;aspect-ratio:16/10;object-fit:contain;background:var(--surface-alt)} .media figcaption{font-size:12px;color:var(--text-muted)}
+.callout{border-left:4px solid var(--primary);background:var(--surface-alt);padding:12px 18px;margin:16px 0;font-size:14px}
+footer.page{padding:40px 6vw;background:var(--primary);color:#fff} footer.page code{color:#fff} footer.page a{color:#fff}
+@media print{nav.top{position:static} section{break-inside:avoid}}
+</style>
+</head>
+<body>
+<nav class="top"><strong>Dunkin’® Creamers · Current state</strong>
+<a href="#coverage">Coverage</a><a href="#pages">Pages</a><a href="#palette">Palette</a><a href="#type">Typography</a><a href="#voice">Voice</a><a href="#tensions">Tensions</a><a href="#motifs">Motifs</a><a href="#components">Components</a><a href="#photography">Photography</a><a href="#logo">Logo</a><a href="#spacing">Spacing &amp; shape</a></nav>
+
+<section class="masthead">
+<img src="assets/logo.png" alt="DNKN monogram (apple-touch-icon)">
+<div><div class="site">Dunkin’® Creamers — <code>https://www.dunkincreamer.com</code></div>
+<p class="hero-line">EXTRA CREAMY. EXTRA SWEET.</p>
+<p class="tagline">Give you favorite coffee a little extra goodness with Dunkin’® Coffee Creamer. Just swirl it into your cup of coffee and let the flavor make your day.</p></div>
+</section>
+
+<section id="coverage"><h2>Coverage <span class="badge b-synthesized">synthesized</span></h2>
+<div class="stats">
+<div class="stat"><b>1 / 16</b>pages extracted (--single; sitemap.xml lists 16). Failures: none.</div>
+<div class="stat"><b>medium · 6607 ms</b>wait strategy (domcontentloaded + 2 s grace + scroll pass). Vision check: <b style="display:inline;font-size:inherit;color:var(--accent)">recaptured</b> — promo modal + consent bar covered the hero on first capture.</div>
+<div class="stat"><b>6 · 3 · 0</b>palette colours · type families · system components (needs ≥3 pages)</div>
+</div>
+<p class="callout">Single-page scope: every "cross-page" field below is effectively <b>home-only</b>. Not rendered (no data): repeated-heading list, cross-promo reproduction, system components, embed-dominated pages.</p>
+</section>
+
+<section id="pages"><h2>Pages <span class="badge b-home-only">home-only</span></h2>
+<div class="grid4">
+<div class="thumb"><img src="assets/screenshots/home-viewport.png" alt="Home, first viewport"><div><b>Dunkin’® Creamers</b> <code>/</code> (home, promo dismissed)</div></div>
+<div class="thumb"><img src="assets/screenshots/home-first-load.png" alt="Home as first loaded, promo modal and consent bar open"><div><b>First load</b> <code>/</code> (promo modal + consent bar)</div></div>
+<div class="thumb"><img src="assets/screenshots/home.png" alt="Home, full page" style="object-position:top"><div><b>Full page</b> <code>assets/screenshots/home.png</code></div></div>
+</div></section>
+
+<section id="palette"><h2>Color palette <span class="badge b-home-only">home-only</span></h2>
+<div class="grid4"><div class="swatch"><div class="chip" style="background:#ffffff;outline:1px solid #ddd"></div>
+<div class="role">background</div><code>#ffffff</code>
+<div class="meta">6,918,796 px² area</div>
+<div class="chips"><span class="pill sm">background</span><span class="pill sm">text</span></div>
+<div class="meta">header#header, footer.page-footer, section.home_header (upper band)</div><div class="meta">pages: home</div></div><div class="swatch"><div class="chip" style="background:#c63663"></div>
+<div class="role">primary · Dunkin’ pink</div><code>#c63663</code>
+<div class="meta">1,223,520 px² area</div>
+<div class="chips"><span class="pill sm">background</span><span class="pill sm">text</span></div>
+<div class="meta">section.carousel-section (band), a.buy-btn / a.button.btn-secondary / a.btn-footer (CTA fill), h3 hero tagline</div><div class="meta">pages: home</div></div><div class="swatch"><div class="chip" style="background:#ef6a00"></div>
+<div class="role">secondary · Dunkin’ orange</div><code>#ef6a00</code>
+<div class="meta">654,998 px² area</div>
+<div class="chips"><span class="pill sm">background</span><span class="pill sm">text</span></div>
+<div class="meta">section.home_header h1, div.bottom_bg (hero lower band), section.zipcodefinder (where-to-buy band)</div><div class="meta">pages: home</div></div><div class="swatch"><div class="chip" style="background:#3e342f"></div>
+<div class="role">text-primary · coffee brown</div><code>#3e342f</code>
+<div class="meta">51 uses</div>
+<div class="chips"><span class="pill sm">text</span><span class="pill sm">background(hover)</span></div>
+<div class="meta">nav span.navlabel, footer links, span.recipe-minute_serves</div><div class="meta">pages: home</div></div><div class="swatch"><div class="chip" style="background:#efefef;outline:1px solid #ddd"></div>
+<div class="role">surface-alt</div><code>#efefef</code>
+<div class="meta">266 uses</div>
+<div class="chips"><span class="pill sm">background</span></div>
+<div class="meta">.carousel-section .custom-nav button (inactive carousel dots)</div><div class="meta">pages: home</div></div><div class="swatch"><div class="chip" style="background:#6d6d6d"></div>
+<div class="role">accent-1</div><code>#6d6d6d</code>
+<div class="meta">30 uses</div>
+<div class="chips"><span class="pill sm">fill</span></div>
+<div class="meta">svg.icon (use-sprite icons: menu/close/arrow glyphs)</div><div class="meta">pages: home</div></div></div>
+<p class="meta">Source: _brand-extraction.json § palette · _computed-styles.json § aggregate.colors. #413732 clustered into #3e342f. Modal-only colours (#ff9e1b, #F02290, #F20C90) excluded — see Tensions.</p></section>
+
+<section id="type"><h2>Typography <span class="badge b-home-only">home-only</span> <span class="badge b-synthesized">No modular scale</span></h2>
+<div class="spec"><code>H1 · Display · DunkinSans-ExtraBold 400 (computed 300) / 76.34px / 1.0</code>
+<div style="font-family:var(--display);font-size:76.34px;line-height:1.0;color:#ef6a00;text-transform:none;max-width:1100px">EXTRA CREAMY. EXTRA SWEET.</div></div><div class="spec"><code>H3 · Tagline · DunkinSerif-Bold 400 / 31.23px / 1.33</code>
+<div style="font-family:var(--serif);font-size:31.23px;line-height:1.33;color:#c63663;text-transform:none;max-width:1100px">The way coffee creamer is meant to be— and always worth the run.</div></div><div class="spec"><code>Title (div.recipe-title) · DunkinSans-ExtraBold 400 / 28px / 1.29</code>
+<div style="font-family:var(--display);font-size:28px;line-height:1.29;color:#c63663;text-transform:uppercase;max-width:1100px">Latte Maximus</div></div><div class="spec"><code>Label / CTA · DunkinSans-ExtraBold 400 / 18px / 1.33</code>
+<div style="font-family:var(--display);font-size:18px;line-height:1.33;color:#3e342f;text-transform:uppercase;max-width:1100px">Where to buy</div></div><div class="spec"><code>Nav · DunkinSans-ExtraBold 400 / 16px / 1.2</code>
+<div style="font-family:var(--display);font-size:16px;line-height:1.2;color:#3e342f;text-transform:none;max-width:1100px">FLAVORS · RECIPES</div></div><div class="spec"><code>Body large · DunkinSans-Medium 400 / 24px / 1.33</code>
+<div style="font-family:var(--body);font-size:24px;line-height:1.33;color:#3e342f;text-transform:none;max-width:1100px">Looking for other Dunkin&#x27; products? Click here</div></div><div class="spec"><code>Meta (serif) · DunkinSerif-Bold 400 / 14px / 1.0</code>
+<div style="font-family:var(--serif);font-size:14px;line-height:1.0;color:#3e342f;text-transform:none;max-width:1100px">5 Minutes · Serves 1</div></div><div class="spec"><code>Legal · DunkinSans-Medium 400 / 10px / 2.0</code>
+<div style="font-family:var(--body);font-size:10px;line-height:2.0;color:#3e342f;text-transform:none;max-width:1100px">© 2024 Danone North America · Terms · Privacy Policy · Cookie Settings</div></div>
+<div class="voice"><small>Body specimen (first paragraph, DunkinSans-ExtraBold 28px as rendered)</small><div style="font-family:var(--display);font-size:28px;line-height:1.2;color:#413732">Upload receipts, earn points, get more Dunkin’</div></div>
+<p class="meta">Source: _brand-extraction.json § type. Each Dunkin' cut is its own family at weight 400 (no weight axis). Files: assets/fonts/*.woff — licensingFlag: private. Schibsted Grotesk on the page belongs to the AudioEye overlay.</p></section>
+
+<section id="voice"><h2>Voice <span class="badge b-home-only">home-only</span> <span class="badge b-inferred">tone: playful-bright</span></h2>
+<div class="voice"><small>Hero headline</small><div style="font-family:var(--display);font-size:40px;color:var(--accent);line-height:1">EXTRA CREAMY. EXTRA SWEET.</div></div>
+<div class="voice"><small>Tagline</small><div style="font-family:var(--serif);font-size:24px;color:var(--primary)">The way coffee creamer is meant to be— and always worth the run.</div></div>
+<div class="voice"><small>First paragraph</small><div>Upload receipts, earn points, get more Dunkin’</div></div>
+<div class="voice"><small>Promo modal (seasonal)</small><div style="font-family:var(--display);font-size:28px;text-transform:uppercase;color:var(--accent)">It’s Pumpkin Season!</div><div>Try Dunkin&#x27;® Pumpkin MUNCHKIN® Creamer for a limited time only — tag “IT’S BACK!”</div></div>
+<h4>CTA frequency</h4>
+<table><tr><th>Label</th><th>Total</th><th>Pages</th><th>Where</th></tr><tr><td><span class="pill cta">WHERE TO BUY</span></td><td>3</td><td>1</td><td><code>home</code></td></tr><tr><td><span class="pill cta">START EARNING TODAY!</span></td><td>1</td><td>1</td><td><code>home</code></td></tr><tr><td><span class="pill cta">CONTACT US</span></td><td>1</td><td>1</td><td><code>home</code></td></tr><tr><td><span class="pill cta">here</span></td><td>1</td><td>1</td><td><code>home</code></td></tr></table>
+<h4 style="margin-top:24px">Tone metrics</h4>
+<div class="stats"><div class="stat"><b>50%</b>headings uppercase (2 semantic headings; ≈78% of display text renders uppercase)</div><div class="stat"><b>2</b>distinct headings</div><div class="stat"><b>3</b>distinct CTA labels</div></div>
+<p class="meta">Source: _brand-extraction.json § voice, voiceTable. Repeated-heading list omitted (requires ≥3 pages).</p></section>
+
+<section id="tensions"><h2>Tensions <span class="badge b-synthesized">synthesized</span></h2>
+<p class="meta">Mechanical detectors run: T-scale, T-radius-vocab, T-cta-vocab, T-link-content-free, T-logo-variants, T-color-imbalance, T-no-tokens, T-tokens-unused, T-img-alt-generic, T-embed-dominance, T-img-alt-empty, T-nav-conflict, T-temporal-mark, T-contrast — 5 fired. 4 agent-added tensions are badged <i>inferred</i>.</p>
+<div class="tensions"><article class="tension"><div><span class="tag">T-scale</span><span class="badge b-observed">observed</span></div><h4>Type scale is ad-hoc</h4><p>Type scale is ad-hoc (76.34 → 31.23 → 28 → 24 → 22 → 18 → 16 → 14 → 10 px; h1→h3 jump 2.44×, no consistent ratio). Direct will need to decide whether the target adopts a modular scale.</p><footer>Source: _brand-extraction.json § type.scaleAudit</footer></article><article class="tension"><div><span class="tag">T-link-content-free</span><span class="badge b-home-only">home-only</span></div><h4>Content-free link label in use</h4><p>Content-free link label found: &quot;here&quot; ×1 (home, retail band: &quot;Looking for other Dunkin&#x27; products? Click here&quot; → dunkindonuts.com). Screen readers and crawlers cannot tell where it goes.</p><footer>Source: pages/home.json § links.external</footer></article><article class="tension"><div><span class="tag">T-logo-variants</span><span class="badge b-home-only">home-only</span></div><h4>Only one logo variant captured</h4><p>Only one logo variant captured by the chain (apple-touch-icon &quot;DNKN&quot; monogram, 180×180 PNG); the header wordmark is a 221×44 raster webp and no SVG exists. The redesign will need a vector wordmark / inverted / mono set; direct should plan that.</p><footer>Source: _brand-extraction.json § logo</footer></article><article class="tension"><div><span class="tag">T-color-imbalance</span><span class="badge b-home-only">home-only</span></div><h4>Dot Grey used as background only</h4><p>Color #efefef (surface-alt) appears as background only (inactive carousel dots) — never as text, border or fill. Direct will need to decide: drop, expand, or keep as a utility neutral.</p><footer>Source: _brand-extraction.json § palette[].usedAs</footer></article><article class="tension"><div><span class="tag">T-tokens-unused</span><span class="badge b-home-only">home-only</span></div><h4>Design tokens defined but unapplied</h4><p>Design tokens defined but unused: --wp--preset--color--primary ships as #000000 and --wp--preset--color--accent as #cd2653 (WordPress Twenty Twenty parent-theme defaults) while the brand&#x27;s actual primary is #c63663; 66 of 70 :root properties are WP presets, the only brand tokens are 4 font-family vars. The migration target will need a real token layer.</p><footer>Source: pages/home.json § cssCustomProperties</footer></article><article class="tension"><div><span class="tag">T-seasonal-modal</span><span class="badge b-inferred">inferred</span></div><h4>Seasonal campaign lives in an auto-open modal</h4><p>An &quot;It&#x27;s Pumpkin Season!&quot; modal (#popup.show-modal) opens on every load over the hero, with its own palette (#ff9e1b, #F02290 in popup.min.css) and declared-but-unloaded faces (DunkinSans-Display/Book). Direct must decide: keep the interrupt, fold the seasonal drop into the page, or retire it.</p><footer>Source: pages/home.json § promoModal · assets/screenshots/home-first-load.png</footer></article><article class="tension"><div><span class="tag">T-orange-contrast</span><span class="badge b-inferred">inferred</span></div><h4>Brand orange is a large-text-only colour</h4><p>Dunkin&#x27; Orange #ef6a00 vs white measures 3.12:1 — passes AA for large text only, yet carries the h1 and the white-on-orange retail band copy (24px sub-line at the threshold). Direct must decide how orange may carry text.</p><footer>Source: _brand-extraction.json § palette · WCAG 2.x contrast</footer></article><article class="tension"><div><span class="tag">T-photo-resolution</span><span class="badge b-inferred">inferred</span></div><h4>Imagery under-resolved for 2× displays</h4><p>Recipe photos are 826×430 PNG AEM thumbnail renditions (450–610 KB each) drawn at 715×412 CSS px (≈1.15× at DPR 2 — soft); the hero packshot is 900 px wide for 662 CSS px; no density srcset. Direct must decide whether to source higher-res masters or re-crop.</p><footer>Source: pages/home.json § media · assets/media/</footer></article><article class="tension"><div><span class="tag">T-heading-semantics</span><span class="badge b-inferred">inferred</span></div><h4>Display text is mostly not headings</h4><p>Only two semantic headings exist (h1, h3; no h2). Recipe titles, the retail-band title and the Extras line are styled divs/p, and recipe photos are CSS backgrounds with no alt; image alts are filenames or generic (&quot;Dunkin_4741_AHE&quot;, &quot;DAHE_Danone_QR&quot;, &quot;hero image&quot;, &quot;Nav image&quot;). Direct should decide the target outline.</p><footer>Source: pages/home.json § headings, media.images[].alt</footer></article></div></section>
+
+<section id="motifs"><h2>Motifs <span class="badge b-home-only">home-only</span></h2>
+<div class="rcards"><div class="rcard"><div class="rdemo" style="border-radius:40px"></div><code>40px</code><div class="meta">3 occurrences · CTA pills (.btn-wrapper .button, footer CTA, Extras CTA)</div></div><div class="rcard"><div class="rdemo" style="border-radius:50%;width:60px;height:60px"></div><code>50%</code><div class="meta">3 occurrences · carousel dots</div></div><div class="rcard"><div class="rdemo" style="border-radius:100px"></div><code>100px</code><div class="meta">1 occurrences · nav WHERE TO BUY pill</div></div><div class="rcard"><div class="rdemo" style="border-radius:0"></div><code>0</code><div class="meta">cards, photos, bands (square)</div></div></div>
+<h4 style="margin-top:28px">Shadow</h4><div class="shadowdemo">card lift</div><p><code>rgba(0,0,0,0.16) 25px 25px 40px 0px</code> — recipe cards · modal: <code>25px 25px 99px rgba(0,0,0,.16)</code></p>
+<p class="meta">No gradients. Signature ornament: cream-drip scalloped edge (cream-border-bottom-recipe.png 875×66) under recipe photos.</p>
+<img src="assets/media/cream-border-bottom-recipe-f1c332.png" alt="cream-drip edge motif" style="max-width:600px;background:var(--primary);padding:10px">
+<p class="meta">Source: _brand-extraction.json § motifs · _computed-styles.json § aggregate.motifs</p></section>
+
+<section id="components"><h2>Components <span class="badge b-home-only">home-only</span></h2>
+<ul class="lb"><li><b>carousels</b> — 3 on home · recipe-card carousel (tiny-slider) <code>main#ae-skip-to-content &gt; section.carousel-section.addpadding</code></li><li><b>cards</b> — 1 on home · recipe cards (incl. tns clones) <code>div#fkzx-item0</code></li><li><b>modals</b> — 1 on home · auto-open promo modal <code>#popup.popup-wrapper</code></li><li><b>ctaBand</b> — 1 on home · retail CTA band <code>html.js &gt; body.homepage &gt; section.zipcodefinder</code></li><li><b>grids</b> — 4 on home · rows / column grid <code>main#ae-skip-to-content &gt; section.carousel-section.addpadding &gt; div.row</code></li><li><b>iframes</b> — 1 on home · tracking iframe (0×0) <code>iframe[src*=&quot;8529955.fls.doubleclick.net&quot;]</code></li><li><b>qr-code</b> — 1 on home <code>.dannon_qr</code></li><li><b>mega-menu-flyout</b> — 1 on home <code>nav.main-nav .nav_link</code></li></ul>
+<h4>Patterns</h4><ul class="lb"><li><b>hero-with-product-packshot</b> — home hero: 54% copy column (orange h1 + pink serif h3) / 46% packshot hero-lg.webp (Extra Extra + Cold Foam bottles), product overlapping a white→orange two-band ground (.bottom_bg 250px orange)</li><li><b>two-tone-color-band</b> — page is a stack of flat colour bands: white hero → orange band → pink carousel band → white Extras → orange zip band → white footer</li><li><b>recipe-card-carousel</b> — tiny-slider (tns) carousel of 3 recipe cards (photo as CSS background, 715x412) on pink band, white card with uppercase pink title + serif meta, dot nav</li><li><b>cream-drip-edge</b> — cream-border-bottom-recipe.png (875x66) on figcaption::after — a dripping-cream scalloped edge between card photo and caption; promo modal uses a similar white drip</li><li><b>loyalty-promo-split</b> — Dunkin’ At Home Extras logo + QR code + &#x27;Start earning today!&#x27; CTA in a 3-column row</li><li><b>cta-band</b> — section.zipcodefinder: orange band, white uppercase title &#x27;FIND DUNKIN’ CREAMERS AT A STORE NEAR YOU&#x27;, pink pill CTA, sub-line with &#x27;here&#x27; link</li><li><b>nav-mega</b> — FLAVORS flyout (.dmega-menu) with product packshot thumbnails + nav-img.webp</li><li><b>auto-promo-modal</b> — #popup.show-modal auto-opens on load: &#x27;It’s Pumpkin Season!&#x27; + &#x27;Try Dunkin’® Pumpkin MUNCHKIN® Creamer for a limited time only&#x27;, orange ground, &#x27;IT’S BACK!&#x27; pink tag, packshot dunkin-pumpkin-mun-creamer3.webp; own palette in popup.min.css</li></ul>
+<p class="meta">Source: pages/home.json § components · _brand-extraction.json § motifs.patterns</p></section>
+
+<section id="photography"><h2>Photography &amp; imagery <span class="badge b-inferred">inferred</span></h2>
+<p>Two image families: (1) studio packshots on transparent/white (hero-lg.webp 900x786 — Extra Extra bottle + Cold Foam can; mega-menu thumbs 220x330; promo packshot 660x778) — crisp, on-brand, but under-resolved for the 2x render (hero drawn 662x578 CSS px from a 900px source = 1.36x); (2) recipe food photography (latte, tres leches, coconut cream pie) — warm, overhead/three-quarter, cream-and-caramel props, served as 826x430 PNG AEM &#x27;cq5dam.thumbnail.857.430&#x27; renditions (450–610 KB each) stretched to 715x412 CSS px (≈1.15x at DPR 2: visibly soft) and set as CSS backgrounds (no alt). Plus brand graphics: Dunkin’ At Home Extras logo raster 453x300, QR code raster 300x360.</p><p class="callout"><b>Quality:</b> mixed — packshots clean but low-res; recipe photos soft (thumbnail renditions), heavy PNGs, no srcset/responsive sources. &lt;picture&gt; art-direction only on the hero (hero-sm.webp 440x388 for ≤767px); no density srcset anywhere.</p>
+<div class="grid4 media"><figure><img src="assets/media/hero-lg-e5eb40.webp" alt="Hero packshot · hero-lg.webp 900×786 → 662×578 CSS"><figcaption>Hero packshot · hero-lg.webp 900×786 → 662×578 CSS</figcaption></figure><figure><img src="assets/media/latte-maximus-thumb-car-207fee.png" alt="Recipe · Latte Maximus 826×430 PNG → 715×412"><figcaption>Recipe · Latte Maximus 826×430 PNG → 715×412</figcaption></figure><figure><img src="assets/media/cq5dam.thumbnail.857.430-d5666c.png" alt="Recipe · AEM cq5dam thumbnail rendition 826×430"><figcaption>Recipe · AEM cq5dam thumbnail rendition 826×430</figcaption></figure><figure><img src="assets/media/cq5dam.thumbnail.857.430-1fb57f.png" alt="Recipe · AEM cq5dam thumbnail rendition 826×430"><figcaption>Recipe · AEM cq5dam thumbnail rendition 826×430</figcaption></figure><figure><img src="assets/media/Dunkin_4741_AHE-7f3a2b.webp" alt="Dunkin&#x27; At Home Extras logo 453×300 (alt = filename)"><figcaption>Dunkin&#x27; At Home Extras logo 453×300 (alt = filename)</figcaption></figure><figure><img src="assets/media/dunkin-pumpkin-mun-creamer3-0f4244.webp" alt="Promo-modal packshot 660×778"><figcaption>Promo-modal packshot 660×778</figcaption></figure></div>
+<p class="meta">Source: _brand-extraction.json § photography · pages/home.json § media</p></section>
+
+<section id="logo"><h2>Logo &amp; favicons <span class="badge b-home-only">home-only</span></h2>
+<div class="logo-row"><div class="imgs"><img src="assets/logo.png" alt="DNKN monogram"><img src="assets/logo-wordmark.webp" alt="Dunkin' wordmark"><img src="assets/favicon.png" alt="favicon" style="max-width:96px"></div>
+<dl><dt>Source</dt><dd>apple-touch-icon (chain step 3) — header &lt;img&gt; wordmark failed step-2 gates (30 px tall, aspect 4.9)</dd>
+<dt>File</dt><dd>assets/logo.png — PNG 180×180 · alt: assets/logo-wordmark.webp — WebP 221×44 (raster)</dd>
+<dt>Variants captured</dt><dd>DNKN monogram (app icon), DUNKIN' wordmark (raster, header + footer), favicon 192×192 PNG (+ .ico 16×16, 32/96 PNG on site)</dd>
+<dt>Variants not captured</dt><dd>vector (SVG) wordmark, inverted/white, mono, "COFFEE CREAMERS" lockup as one asset (it is wordmark + CSS rule + text)</dd></dl></div>
+<p class="meta">Source: _brand-extraction.json § logo, favicon</p></section>
+
+<section id="spacing"><h2>Spacing &amp; shape <span class="badge b-home-only">home-only</span></h2>
+<p>Base unit: <b>none detected</b> (32/40 modes are 8-multiples; 55/54/30/10 break the grid; hero paddings are vw-derived). Section shell max-width <b>1920px</b>; content 1300px (loyalty row), footer 1000px.</p>
+<div class="bars"><div class="bar"><div style="height:14.0px"></div><code>10px</code><span class="meta">×2</span></div><div class="bar"><div style="height:22.4px"></div><code>16px</code><span class="meta">×1</span></div><div class="bar"><div style="height:28.0px"></div><code>20px</code><span class="meta">×2</span></div><div class="bar"><div style="height:42.0px"></div><code>30px</code><span class="meta">×2</span></div><div class="bar"><div style="height:44.8px"></div><code>32px</code><span class="meta">×30</span></div><div class="bar"><div style="height:56.0px"></div><code>40px</code><span class="meta">×20</span></div><div class="bar"><div style="height:75.6px"></div><code>54px</code><span class="meta">×2</span></div><div class="bar"><div style="height:77.0px"></div><code>55px</code><span class="meta">×15</span></div><div class="bar"><div style="height:112.0px"></div><code>80px</code><span class="meta">×1</span></div><div class="bar"><div style="height:140.0px"></div><code>100px</code><span class="meta">×2</span></div><div class="bar"><div style="height:145.6px"></div><code>104px</code><span class="meta">×1</span></div></div>
+<h4 style="margin-top:24px">Radii revisited</h4>
+<div><span class="pill" style="border-radius:0">0 · cards/photos</span> <span class="pill" style="border-radius:40px">40px · CTA</span> <span class="pill" style="border-radius:100px">100px · nav CTA</span> <span class="pill" style="border-radius:50%;padding:6px 12px">50%</span></div>
+<p class="meta">Source: _brand-extraction.json § spacing, motifs.borderRadius · DESIGN.json § extensions.breakpoints (cap-probe)</p></section>
+
+<footer class="page"><p><b>Provenance.</b> This review read PRODUCT.md, DESIGN.md, DESIGN.json, _brand-extraction.json, _computed-styles.json, pages/home.json and _crawl-log.json under <code>stardust/current/</code>, from a live Playwright render of https://www.dunkincreamer.com/ on 2026-10-15T08:23:07.384Z. Nothing was synthesized except <code>--primary-dark</code> (pink darkened ~30%).</p>
+<p><b>What's next:</b> <code>$stardust direct</code> — resolve a redesign direction (the tensions above are its agenda).</p>
+<p>Badges: <span class="badge b-observed">observed</span> ≥3 pages · <span class="badge b-home-only">home-only</span> single page · <span class="badge b-cross-page">cross-page</span> all pages · <span class="badge b-inferred">inferred</span> agent judgement · <span class="badge b-synthesized">synthesized</span> higher-level claim</p></footer>
+</body></html>

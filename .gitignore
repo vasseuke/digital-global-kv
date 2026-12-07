@@ -8,6 +8,11 @@ helix-importer-ui
 *.bak
 .idea
 
+# >>> stardust
+.env
+.env.*
+# <<< stardust
+
 # Ensure these files are tracked
 !CLAUDE.md
 !AGENTS.md

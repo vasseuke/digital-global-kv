@@ -1,0 +1,736 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:extract",
+    "writtenAt": "2026-10-15T08:28:13Z",
+    "readArtifacts": [
+      "https://www.dunkincreamer.com/",
+      "stardust/current/pages/home.json",
+      "stardust/current/_computed-styles.json",
+      "stardust/.work/tokens.json (supplementary live token census, same session)",
+      "theme CSS: wp-content/themes/dunkin/assets/css/{clientlib-base,global,index-page_update,popup}.min.css"
+    ],
+    "synthesizedInputs": [],
+    "stardustVersion": "0.29.1",
+    "notes": [
+      "Single-page extract (--single): every cross-page field is home-only in practice; badges in brand-review say home-only.",
+      "systemComponents: detection requires >= 3 pages; crawl too small — emitted []. Header/footer are described in voice.navItems / voice.footerHeadings instead.",
+      "Palette clustered: #413732 (dunkin_earning p) merged into #3e342f (ΔE<5).",
+      "Promo-modal-only colours declared in popup.min.css (#ff9e1b orange, #F02290/#F20C90 hot pink, #512d00/#814c0f browns) are NOT in the palette: the modal was dismissed before the census; recorded under motifs.patterns[auto-promo-modal].",
+      "Recipe-detail button hover #512d00 (clientlib-base.min.css) is a sibling-template rule not exercised on home.",
+      "Schibsted Grotesk (fonts.gstatic.com) and the launcher_icons_v2 / site-menu_icons icon fonts belong to the AudioEye accessibility widget, not the brand — excluded from type families and iconFont.",
+      "Logo chain: header <img> dunkin-logo.webp (221x44 natural, 148x30 rendered, aspect 4.9) fails the step-2 gates (height < 32 px, aspect > 3.0) — fell through to apple-touch-icon (180x180 'DNKN' monogram). The wordmark is saved alongside as assets/logo-wordmark.webp; verify which one downstream should treat as primary.",
+      "h1 computes font-weight 300 on 'DunkinSans-ExtraBold' — the theme registers each cut as its own family at weight 400 (no weight axis); the numeric weight is meaningless, the family name carries the weight."
+    ]
+  },
+  "site": {
+    "name": "Dunkin’® Creamers",
+    "tagline": "EXTRA CREAMY. EXTRA SWEET.",
+    "originUrl": "https://www.dunkincreamer.com",
+    "owner": "Danone North America (licensed Dunkin’ at-home creamer line; © DD IP Holder LLC)",
+    "platform": "WordPress (custom 'dunkin' theme on a Twenty Twenty parent; markup ported from an AEM clientlib — cq5dam rendition URLs, clientlib-base.min.css)"
+  },
+  "origins": [
+    {
+      "origin": "https://www.dunkincreamer.com",
+      "role": "primary",
+      "pagesCaptured": 1,
+      "contributedSignals": []
+    }
+  ],
+  "logo": {
+    "source": "apple-touch-icon",
+    "sourceSelector": "link[rel=apple-touch-icon][sizes=180x180] → /wp-content/themes/dunkin/assets/images/apple-icon-180x180.png",
+    "localPath": "stardust/current/assets/logo.png",
+    "format": "png",
+    "intrinsicWidth": 180,
+    "intrinsicHeight": 180,
+    "synthesized": false,
+    "synthesizedBasis": null,
+    "alternates": [
+      {
+        "kind": "wordmark",
+        "sourceSelector": "header#header nav.main-nav > div.barnd-logo > a > div.brand-img > picture > img",
+        "url": "https://www.dunkincreamer.com/wp-content/themes/dunkin/assets/images/global/dunkin-logo.webp",
+        "localPath": "stardust/current/assets/logo-wordmark.webp",
+        "format": "webp (raster)",
+        "intrinsicWidth": 221,
+        "intrinsicHeight": 44,
+        "renderedWidth": 148,
+        "renderedHeight": 30,
+        "lockup": "wordmark + vertical rule + 'COFFEE CREAMERS' text label (span.brand-text, DunkinSans-ExtraBold 18px #3e342f)",
+        "alsoUsedIn": "footer .footerlogo (132x26, alt 'Footer Logo')"
+      }
+    ],
+    "_provenance": {
+      "notes": "Header wordmark failed size/aspect gates (30 px tall, 4.9:1) — chain fell to apple-touch-icon. No SVG logo exists on the page."
+    }
+  },
+  "favicon": {
+    "source": "link[rel=icon][sizes=192x192]",
+    "url": "https://www.dunkincreamer.com/wp-content/themes/dunkin/assets/images/android-icon-192x192.png",
+    "file": "stardust/current/assets/favicon.png",
+    "format": "png",
+    "intrinsicWidth": 192,
+    "intrinsicHeight": 192,
+    "alternates": [
+      "favicon.ico (16x16)",
+      "favicon-16/32/96 png",
+      "apple-icon-57…180 png"
+    ]
+  },
+  "palette": [
+    {
+      "role": "background",
+      "value": "#ffffff",
+      "occurrences": 6918796,
+      "sourceSelectors": [
+        "header#header",
+        "footer.page-footer",
+        "section.home_header (upper band)",
+        "div.featured-grid (recipe cards)"
+      ],
+      "sources": [
+        "home"
+      ],
+      "usedAs": [
+        "background",
+        "text"
+      ]
+    },
+    {
+      "role": "primary",
+      "value": "#c63663",
+      "name": "Dunkin’ pink",
+      "occurrences": 1223520,
+      "sourceSelectors": [
+        "section.carousel-section (band)",
+        "a.buy-btn / a.button.btn-secondary / a.btn-footer (CTA fill)",
+        "h3 hero tagline",
+        "div.recipe-title",
+        "span.hline (logo rule)",
+        "nav link :hover colour"
+      ],
+      "sources": [
+        "home"
+      ],
+      "usedAs": [
+        "background",
+        "text"
+      ]
+    },
+    {
+      "role": "secondary",
+      "value": "#ef6a00",
+      "name": "Dunkin’ orange",
+      "occurrences": 654998,
+      "sourceSelectors": [
+        "section.home_header h1",
+        "div.bottom_bg (hero lower band)",
+        "section.zipcodefinder (where-to-buy band)"
+      ],
+      "sources": [
+        "home"
+      ],
+      "usedAs": [
+        "background",
+        "text"
+      ]
+    },
+    {
+      "role": "text-primary",
+      "value": "#3e342f",
+      "name": "coffee brown",
+      "occurrences": 51,
+      "sourceSelectors": [
+        "nav span.navlabel",
+        "footer links",
+        "span.recipe-minute_serves",
+        "div.dunkin_earning p (#413732 cluster)"
+      ],
+      "sources": [
+        "home"
+      ],
+      "usedAs": [
+        "text",
+        "background(hover)"
+      ],
+      "note": "also the :hover fill of .btn-secondary (pink → brown)"
+    },
+    {
+      "role": "surface-alt",
+      "value": "#efefef",
+      "occurrences": 266,
+      "sourceSelectors": [
+        ".carousel-section .custom-nav button (inactive carousel dots)"
+      ],
+      "sources": [
+        "home"
+      ],
+      "usedAs": [
+        "background"
+      ]
+    },
+    {
+      "role": "accent-1",
+      "value": "#6d6d6d",
+      "occurrences": 30,
+      "sourceSelectors": [
+        "svg.icon (use-sprite icons: menu/close/arrow glyphs)"
+      ],
+      "sources": [
+        "home"
+      ],
+      "usedAs": [
+        "fill"
+      ],
+      "note": "equals Twenty Twenty's --wp--preset--color--secondary; inherited icon fill, not a brand choice"
+    }
+  ],
+  "type": {
+    "headingFamily": {
+      "name": "DunkinSans-ExtraBold",
+      "stack": "DunkinSans-ExtraBold",
+      "weights": [
+        400
+      ],
+      "computedWeightsSeen": [
+        300,
+        400
+      ],
+      "sizes": [
+        "76.34px (h1, fluid ≈5.3vw at 1440)",
+        "28px (recipe titles, zip band title, Extras copy)",
+        "22px (Extras CTA)",
+        "18px (CTAs, brand label, footer col heads)",
+        "16px (nav, footer CTA)"
+      ],
+      "lineHeights": [
+        "1.0 (h1)",
+        "1.29 (28/36)",
+        "1.33 (18/24)"
+      ],
+      "letterSpacing": [
+        "normal"
+      ],
+      "textTransform": "uppercase on recipe titles, CTAs, zip band title (CSS); h1 authored in caps",
+      "sourceSelectors": [
+        ".home_header .hero_text h1",
+        ".recipe-title",
+        ".zipcodetitle",
+        "a.button",
+        "nav span.navlabel"
+      ]
+    },
+    "accentFamily": {
+      "name": "DunkinSerif-Bold",
+      "stack": "DunkinSerif-Bold",
+      "role": "secondary display / tagline + metadata",
+      "weights": [
+        400
+      ],
+      "sizes": [
+        "31.23px (h3 hero tagline, fluid ≈2.17vw)",
+        "14px (recipe minutes/serves)"
+      ],
+      "lineHeights": [
+        "1.33 (h3)",
+        "1.0 (meta)"
+      ],
+      "letterSpacing": [
+        "normal"
+      ],
+      "sourceSelectors": [
+        ".home_header .hero_text h3",
+        ".recipe-minute_serves"
+      ]
+    },
+    "bodyFamily": {
+      "name": "DunkinSans-Medium",
+      "stack": "DunkinSans-Medium",
+      "weights": [
+        400
+      ],
+      "sizes": [
+        "24px (zip band subtitle)",
+        "16px (body default)",
+        "14px (footer links)",
+        "10px (legal)"
+      ],
+      "lineHeights": [
+        "1.33 (24/32)",
+        "1.71 (14/24)",
+        "2.0 (10/20)"
+      ],
+      "letterSpacing": [
+        "normal"
+      ],
+      "sourceSelectors": [
+        "body",
+        ".zipcodesubtitle",
+        "footer .footer-list li a",
+        "footer .copyrighttext .icptext"
+      ]
+    },
+    "monoFamily": null,
+    "declaredButUnloaded": [
+      "DunkinSans-Display",
+      "DunkinSans-Book (popup.min.css; no @font-face — falls back to arial)"
+    ],
+    "cssCustomProperties": [
+      "--font-family-Dunkin-Serif-Bold",
+      "--font-family-Dunkin-Sans-ExtraBold",
+      "--font-family-Dunkin-Sans-Medium",
+      "--font-family-sans-serif"
+    ],
+    "headingLevels": {
+      "h1": {
+        "fontSize": "76.34px",
+        "fontWeight": 300,
+        "family": "DunkinSans-ExtraBold",
+        "color": "#ef6a00",
+        "score": 57.26
+      },
+      "h3": {
+        "fontSize": "31.23px",
+        "fontWeight": 400,
+        "family": "DunkinSerif-Bold",
+        "color": "#c63663",
+        "score": 31.23
+      }
+    },
+    "scaleRatio": null,
+    "scaleAudit": {
+      "kind": "ad-hoc",
+      "ratios": [
+        2.444
+      ],
+      "observedSizesPx": [
+        76.34,
+        31.23,
+        28,
+        24,
+        22,
+        18,
+        16,
+        14,
+        10
+      ],
+      "allTextRatios": [
+        2.444,
+        1.115,
+        1.167,
+        1.091,
+        1.222,
+        1.125,
+        1.143,
+        1.4
+      ],
+      "matchedScale": null,
+      "note": "only two semantic headings (h1, h3); h2 absent; most display text is set on divs (.recipe-title, .zipcodetitle)"
+    },
+    "loadStrategy": "font-display unset (browser default 'auto' ≈ block); woff listed before woff2 in src so browsers fetch the .woff",
+    "files": [
+      {
+        "url": "https://www.dunkincreamer.com/wp-content/themes/dunkin/assets/fonts/DunkinSans-ExtraBold.woff",
+        "family": "DunkinSans-ExtraBold",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": null,
+        "localPath": "stardust/current/assets/fonts/DunkinSans-ExtraBold.woff",
+        "sourceCssRule": "@font-face { font-family: DunkinSans-ExtraBold; src: url(\"../fonts/DunkinSans-ExtraBold.woff\") format(\"woff\"), url(\"../fonts/DunkinSans-ExtraBold.woff2\") format(\"woff2\"); }",
+        "licensingFlag": "private",
+        "thirdParty": null
+      },
+      {
+        "url": "https://www.dunkincreamer.com/wp-content/themes/dunkin/assets/fonts/DunkinSerif-Bold.woff",
+        "family": "DunkinSerif-Bold",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": null,
+        "localPath": "stardust/current/assets/fonts/DunkinSerif-Bold.woff",
+        "sourceCssRule": "@font-face { font-family: DunkinSerif-Bold; src: url(\"../fonts/DunkinSerif-Bold.woff\") format(\"woff\"), url(\"../fonts/DunkinSerif-Bold.woff2\") format(\"woff2\"); }",
+        "licensingFlag": "private",
+        "thirdParty": null
+      },
+      {
+        "url": "https://www.dunkincreamer.com/wp-content/themes/dunkin/assets/fonts/DunkinSans-Medium.woff",
+        "family": "DunkinSans-Medium",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": null,
+        "localPath": "stardust/current/assets/fonts/DunkinSans-Medium.woff",
+        "sourceCssRule": "@font-face { font-family: DunkinSans-Medium; src: url(\"../fonts/DunkinSans-Medium.woff\") format(\"woff\"), url(\"../fonts/DunkinSans-Medium.woff2\") format(\"woff2\"); }",
+        "licensingFlag": "private",
+        "thirdParty": null
+      },
+      {
+        "url": "https://fonts.gstatic.com/s/schibstedgrotesk/v7/Jqz55SSPQuCQF3t8uOwiUL-taUTtap9GayojdSFO.woff2",
+        "family": "Schibsted Grotesk",
+        "weight": 400,
+        "style": "normal",
+        "unicodeRange": null,
+        "localPath": "stardust/current/assets/fonts/Jqz55SSPQuCQF3t8uOwiUL-taUTtap9GayojdSFO.woff2",
+        "sourceCssRule": "@font-face Schibsted Grotesk via fonts.googleapis.com — requested by AudioEye accessibility widget CSS (wsv3cdn.audioeye.com), not the brand",
+        "licensingFlag": "open",
+        "thirdParty": "audioeye"
+      }
+    ]
+  },
+  "spacing": {
+    "baseUnit": null,
+    "observedPaddingsPx": {
+      "32": 30,
+      "40": 20,
+      "55": 15,
+      "100": 2,
+      "54": 2,
+      "30": 2,
+      "20": 2,
+      "10": 2,
+      "16": 1,
+      "80": 1,
+      "104": 1
+    },
+    "fluidPaddings": [
+      "24.34px",
+      "68.39px",
+      "109.30px",
+      "34.70px",
+      "46.84px",
+      "30.01px (vw-derived)"
+    ],
+    "scale": [],
+    "sectionPadding": "≈100px block on .carousel-section.addpadding; zip band ≈55px",
+    "containerMaxWidth": "1920px",
+    "containerObserved": {
+      "sectionShell": "1920px (header, .home_header, .carousel-section, .zipcodefinder, footer)",
+      "content": "1300px (.dunkin_home)",
+      "footer": "1000px (.container)"
+    },
+    "gridGap": null,
+    "note": "no gap usage (floats/flex with margins); 32/40 modes are 8-multiples but 55/54/30/10 break the grid → treated as no detectable scale",
+    "containerSource": "cap-probe.mjs → DESIGN.json#extensions.breakpoints (shell 1920px; modules 1920/1300/1250)"
+  },
+  "motifs": {
+    "borderRadius": {
+      "primary": "40px",
+      "secondary": "100px",
+      "pill": "100px",
+      "circle": "50%",
+      "primarySources": [
+        "home"
+      ],
+      "occurrences": {
+        "40px": 3,
+        "50%": 3,
+        "100px": 1
+      },
+      "notes": "every rounded element is a pill or circle: 40px/100px on ~50px-tall CTAs read as full pills; 50% on carousel dots; cards, images and sections are square-cornered"
+    },
+    "shadows": [
+      {
+        "value": "rgba(0,0,0,0.16) 25px 25px 40px 0px",
+        "uses": "recipe card (.featured-grid) in carousel"
+      },
+      {
+        "value": "25px 25px 99px rgba(0,0,0,.16)",
+        "uses": "promo modal .popup-grid (popup.min.css)"
+      }
+    ],
+    "gradients": [],
+    "patterns": [
+      {
+        "name": "hero-with-product-packshot",
+        "evidence": "home hero: 54% copy column (orange h1 + pink serif h3) / 46% packshot hero-lg.webp (Extra Extra + Cold Foam bottles), product overlapping a white→orange two-band ground (.bottom_bg 250px orange)"
+      },
+      {
+        "name": "two-tone-color-band",
+        "evidence": "page is a stack of flat colour bands: white hero → orange band → pink carousel band → white Extras → orange zip band → white footer"
+      },
+      {
+        "name": "recipe-card-carousel",
+        "evidence": "tiny-slider (tns) carousel of 3 recipe cards (photo as CSS background, 715x412) on pink band, white card with uppercase pink title + serif meta, dot nav"
+      },
+      {
+        "name": "cream-drip-edge",
+        "evidence": "cream-border-bottom-recipe.png (875x66) on figcaption::after — a dripping-cream scalloped edge between card photo and caption; promo modal uses a similar white drip"
+      },
+      {
+        "name": "loyalty-promo-split",
+        "evidence": "Dunkin’ At Home Extras logo + QR code + 'Start earning today!' CTA in a 3-column row"
+      },
+      {
+        "name": "cta-band",
+        "evidence": "section.zipcodefinder: orange band, white uppercase title 'FIND DUNKIN’ CREAMERS AT A STORE NEAR YOU', pink pill CTA, sub-line with 'here' link"
+      },
+      {
+        "name": "nav-mega",
+        "evidence": "FLAVORS flyout (.dmega-menu) with product packshot thumbnails + nav-img.webp"
+      },
+      {
+        "name": "auto-promo-modal",
+        "evidence": "#popup.show-modal auto-opens on load: 'It’s Pumpkin Season!' + 'Try Dunkin’® Pumpkin MUNCHKIN® Creamer for a limited time only', orange ground, 'IT’S BACK!' pink tag, packshot dunkin-pumpkin-mun-creamer3.webp; own palette in popup.min.css"
+      }
+    ]
+  },
+  "componentStyle": {
+    "buttons": {
+      "primary": {
+        "background": "#c63663",
+        "color": "#ffffff",
+        "borderRadius": "40px",
+        "padding": "0 40px (line-height sets height ≈50px)",
+        "fontFamily": "DunkinSans-ExtraBold",
+        "fontSize": "18px",
+        "textTransform": "uppercase",
+        "fontWeight": 400,
+        "shadow": null,
+        "hoverDelta": "background → #3e342f (coffee brown)",
+        "sourceSelectors": [
+          "section.zipcodefinder a.button.btn-secondary",
+          "section.column-grid a.button",
+          "footer a.button.btn-footer (16px, 10px 30px)"
+        ]
+      },
+      "nav": {
+        "background": "#c63663",
+        "color": "#ffffff",
+        "borderRadius": "100px",
+        "fontFamily": "DunkinSans-ExtraBold",
+        "fontSize": "16px",
+        "textTransform": "uppercase",
+        "sourceSelectors": [
+          "header nav .nav_link a.buy-btn (WHERE TO BUY)"
+        ]
+      },
+      "outline": {
+        "background": "transparent",
+        "border": "2px solid #c63663",
+        "hoverDelta": "border/text → #512d00",
+        "sourceSelectors": [
+          ".recipe > .container figcaption .recipe-button .button (sibling template; not on home)"
+        ]
+      }
+    },
+    "navLinks": {
+      "color": "#3e342f",
+      "hoverColor": "#c63663",
+      "fontFamily": "DunkinSans-ExtraBold",
+      "fontSize": "16px",
+      "textTransform": "uppercase (authored)"
+    },
+    "dualCTAPattern": null,
+    "cards": {
+      "background": "#ffffff",
+      "borderRadius": "0",
+      "padding": "caption ≈32px",
+      "shadow": "rgba(0,0,0,0.16) 25px 25px 40px 0px",
+      "border": null,
+      "imageTreatment": "photo as CSS background, cream-drip edge below",
+      "sourceSelectors": [
+        ".carousel-section .featured-grid"
+      ]
+    },
+    "inputs": null
+  },
+  "systemComponents": [],
+  "iconFont": null,
+  "voice": {
+    "heroHeadline": "EXTRA CREAMY. EXTRA SWEET.",
+    "heroSubcopy": "The way coffee creamer is meant to be— and always worth the run.",
+    "heroImage": {
+      "url": "https://www.dunkincreamer.com/wp-content/themes/dunkin/assets/images/home/hero-lg.webp",
+      "alt": "hero image",
+      "source": "img",
+      "domPath": "main#ae-skip-to-content > section.home_header.rel > div.hero_banner > div.hero_img > picture > img",
+      "localPath": "stardust/current/assets/media/hero-lg-e5eb40.webp",
+      "rect": {
+        "x": 778,
+        "y": 109,
+        "width": 662,
+        "height": 578
+      },
+      "naturalWidth": 900,
+      "naturalHeight": 786
+    },
+    "heroMedium": null,
+    "primaryCTALabel": "WHERE TO BUY",
+    "ctaSamples": [
+      "WHERE TO BUY",
+      "START EARNING TODAY!",
+      "CONTACT US"
+    ],
+    "navItems": [
+      "COFFEE CREAMERS (brand label)",
+      "FLAVORS ▾ (Extra Extra 32oz & 48oz · Pumpkin Munchkin® 32oz · Extra Extra Cold Foam Creamer 14oz)",
+      "RECIPES",
+      "WHERE TO BUY"
+    ],
+    "footerHeadings": [
+      "FLAVORS",
+      "MORE",
+      "Where to Buy",
+      "CONTACT US"
+    ],
+    "firstParagraph": "Upload receipts, earn points, get more Dunkin’",
+    "linkSamples": [
+      "Extra Extra",
+      "Pumpkin Munchkin® Creamer",
+      "Extra Extra Cold Foam Creamer",
+      "Recipes",
+      "FAQs",
+      "Pressroom",
+      "About Dunkin’",
+      "More Dunkin’ Products",
+      "Terms",
+      "Privacy Policy",
+      "Cookie Settings"
+    ],
+    "promo": {
+      "headline": "It’s Pumpkin Season!",
+      "body": "Try Dunkin'® Pumpkin MUNCHKIN® Creamer for a limited time only",
+      "tag": "IT’S BACK!",
+      "seasonal": true
+    },
+    "tone": {
+      "guess": "playful-bright",
+      "evidence": "short shouted all-caps pairs ('EXTRA CREAMY. EXTRA SWEET.'), em-dash aside riffing on 'America Runs on Dunkin’' ('always worth the run'), exclamation CTAs ('Start earning today!'), heavy ® product naming; very little prose"
+    }
+  },
+  "voiceTable": {
+    "ctaFrequency": [
+      {
+        "label": "WHERE TO BUY",
+        "total": 3,
+        "pageCount": 1,
+        "pages": [
+          "home"
+        ]
+      },
+      {
+        "label": "START EARNING TODAY!",
+        "total": 1,
+        "pageCount": 1,
+        "pages": [
+          "home"
+        ]
+      },
+      {
+        "label": "CONTACT US",
+        "total": 1,
+        "pageCount": 1,
+        "pages": [
+          "home"
+        ]
+      },
+      {
+        "label": "here",
+        "total": 1,
+        "pageCount": 1,
+        "pages": [
+          "home"
+        ]
+      }
+    ],
+    "headingFrequency": [],
+    "toneMetrics": {
+      "headingsTotal": 2,
+      "headingsUppercasePercent": 50,
+      "distinctHeadings": 2,
+      "distinctCtaLabels": 3,
+      "displayTextUppercasePercent": 78,
+      "note": "only 2 semantic headings; counting visible display text (recipe titles, band title, CTAs, nav) ~78% renders uppercase"
+    }
+  },
+  "crossPromo": {
+    "detected": false,
+    "anchorHeading": null,
+    "cluster": null,
+    "pages": null,
+    "pageCount": null,
+    "totalPages": 1,
+    "note": "needs ≥ 3 pages"
+  },
+  "embedDominatedPages": [],
+  "photography": {
+    "summary": "Two image families: (1) studio packshots on transparent/white (hero-lg.webp 900x786 — Extra Extra bottle + Cold Foam can; mega-menu thumbs 220x330; promo packshot 660x778) — crisp, on-brand, but under-resolved for the 2x render (hero drawn 662x578 CSS px from a 900px source = 1.36x); (2) recipe food photography (latte, tres leches, coconut cream pie) — warm, overhead/three-quarter, cream-and-caramel props, served as 826x430 PNG AEM 'cq5dam.thumbnail.857.430' renditions (450–610 KB each) stretched to 715x412 CSS px (≈1.15x at DPR 2: visibly soft) and set as CSS backgrounds (no alt). Plus brand graphics: Dunkin’ At Home Extras logo raster 453x300, QR code raster 300x360.",
+    "quality": "mixed — packshots clean but low-res; recipe photos soft (thumbnail renditions), heavy PNGs, no srcset/responsive sources",
+    "srcsetUsed": false,
+    "responsive": "<picture> art-direction only on the hero (hero-sm.webp 440x388 for ≤767px); no density srcset anywhere"
+  },
+  "register": "brand",
+  "tensions": [
+    {
+      "id": "T-scale",
+      "badge": "observed",
+      "title": "Type scale is ad-hoc",
+      "body": "Type scale is ad-hoc (76.34 → 31.23 → 28 → 24 → 22 → 18 → 16 → 14 → 10 px; h1→h3 jump 2.44×, no consistent ratio). Direct will need to decide whether the target adopts a modular scale.",
+      "source": "_brand-extraction.json § type.scaleAudit",
+      "mechanical": true
+    },
+    {
+      "id": "T-link-content-free",
+      "badge": "home-only",
+      "title": "Content-free link label in use",
+      "body": "Content-free link label found: \"here\" ×1 (home, retail band: \"Looking for other Dunkin' products? Click here\" → dunkindonuts.com). Screen readers and crawlers cannot tell where it goes.",
+      "source": "pages/home.json § links.external",
+      "mechanical": true
+    },
+    {
+      "id": "T-logo-variants",
+      "badge": "home-only",
+      "title": "Only one logo variant captured",
+      "body": "Only one logo variant captured by the chain (apple-touch-icon \"DNKN\" monogram, 180×180 PNG); the header wordmark is a 221×44 raster webp and no SVG exists. The redesign will need a vector wordmark / inverted / mono set; direct should plan that.",
+      "source": "_brand-extraction.json § logo",
+      "mechanical": true
+    },
+    {
+      "id": "T-color-imbalance",
+      "badge": "home-only",
+      "title": "Dot Grey used as background only",
+      "body": "Color #efefef (surface-alt) appears as background only (inactive carousel dots) — never as text, border or fill. Direct will need to decide: drop, expand, or keep as a utility neutral.",
+      "source": "_brand-extraction.json § palette[].usedAs",
+      "mechanical": true
+    },
+    {
+      "id": "T-tokens-unused",
+      "badge": "home-only",
+      "title": "Design tokens defined but unapplied",
+      "body": "Design tokens defined but unused: --wp--preset--color--primary ships as #000000 and --wp--preset--color--accent as #cd2653 (WordPress Twenty Twenty parent-theme defaults) while the brand's actual primary is #c63663; 66 of 70 :root properties are WP presets, the only brand tokens are 4 font-family vars. The migration target will need a real token layer.",
+      "source": "pages/home.json § cssCustomProperties",
+      "mechanical": true
+    },
+    {
+      "id": "T-seasonal-modal",
+      "badge": "inferred",
+      "title": "Seasonal campaign lives in an auto-open modal",
+      "body": "An \"It's Pumpkin Season!\" modal (#popup.show-modal) opens on every load over the hero, with its own palette (#ff9e1b, #F02290 in popup.min.css) and declared-but-unloaded faces (DunkinSans-Display/Book). Direct must decide: keep the interrupt, fold the seasonal drop into the page, or retire it.",
+      "source": "pages/home.json § promoModal · assets/screenshots/home-first-load.png",
+      "mechanical": false
+    },
+    {
+      "id": "T-orange-contrast",
+      "badge": "inferred",
+      "title": "Brand orange is a large-text-only colour",
+      "body": "Dunkin' Orange #ef6a00 vs white measures 3.12:1 — passes AA for large text only, yet carries the h1 and the white-on-orange retail band copy (24px sub-line at the threshold). Direct must decide how orange may carry text.",
+      "source": "_brand-extraction.json § palette · WCAG 2.x contrast",
+      "mechanical": false
+    },
+    {
+      "id": "T-photo-resolution",
+      "badge": "inferred",
+      "title": "Imagery under-resolved for 2× displays",
+      "body": "Recipe photos are 826×430 PNG AEM thumbnail renditions (450–610 KB each) drawn at 715×412 CSS px (≈1.15× at DPR 2 — soft); the hero packshot is 900 px wide for 662 CSS px; no density srcset. Direct must decide whether to source higher-res masters or re-crop.",
+      "source": "pages/home.json § media · assets/media/",
+      "mechanical": false
+    },
+    {
+      "id": "T-heading-semantics",
+      "badge": "inferred",
+      "title": "Display text is mostly not headings",
+      "body": "Only two semantic headings exist (h1, h3; no h2). Recipe titles, the retail-band title and the Extras line are styled divs/p, and recipe photos are CSS backgrounds with no alt; image alts are filenames or generic (\"Dunkin_4741_AHE\", \"DAHE_Danone_QR\", \"hero image\", \"Nav image\"). Direct should decide the target outline.",
+      "source": "pages/home.json § headings, media.images[].alt",
+      "mechanical": false
+    }
+  ]
+}

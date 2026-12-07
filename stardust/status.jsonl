@@ -1,0 +1,32 @@
+{"ts":"2026-10-15T08:18:38Z","skill":"stardust:extract","phase":"discovery","event":"start","detail":"https://www.dunkincreamer.com/ --single"}
+{"ts":"2026-10-15T08:19:41Z","skill":"stardust:extract","phase":"discovery","event":"end","detail":"single: home only (--single)"}
+{"ts":"2026-10-15T08:19:41Z","skill":"stardust:extract","phase":"per-page-extraction","event":"start"}
+{"ts":"2026-10-15T08:25:38Z","skill":"stardust:extract","phase":"per-page-extraction","event":"end","detail":"home: playwright medium 6607ms HTTP 200; promo modal + consent dismissed"}
+{"ts":"2026-10-15T08:25:38Z","skill":"stardust:extract","phase":"vision-verification","event":"start"}
+{"ts":"2026-10-15T08:27:04Z","skill":"stardust:extract","phase":"vision-verification","event":"end","detail":"home: recaptured (promo modal + consent bar over hero)"}
+{"ts":"2026-10-15T08:27:04Z","skill":"stardust:extract","phase":"brand-surface-extraction","event":"start"}
+{"ts":"2026-10-15T08:28:45Z","skill":"stardust:extract","phase":"brand-surface-extraction","event":"end","detail":"6 palette colours; DunkinSans-ExtraBold/DunkinSerif-Bold/DunkinSans-Medium; cap-probe runs after DESIGN.json","artifact":"stardust/current/_brand-extraction.json"}
+{"ts":"2026-10-15T08:28:45Z","skill":"stardust:extract","phase":"seed","event":"start"}
+{"ts":"2026-10-15T08:32:07Z","skill":"stardust:extract","phase":"seed","event":"end","detail":"PRODUCT.md, DESIGN.md, DESIGN.json (+cap-probe breakpoints: shell 1920px)"}
+{"ts":"2026-10-15T08:32:07Z","skill":"stardust:extract","phase":"brand-review","event":"start"}
+{"ts":"2026-10-15T08:34:46Z","skill":"stardust:extract","phase":"brand-review","event":"end","detail":"9 tensions (5 mechanical, 4 inferred)","artifact":"stardust/current/brand-review.html"}
+{"ts":"2026-10-15T08:34:46Z","skill":"stardust:extract","phase":"state-and-report","event":"start"}
+{"ts":"2026-10-15T08:34:46Z","skill":"stardust:extract","phase":"state-and-report","event":"end","detail":"home extracted (1/16, sitemap.xml); uncaptured first-level targets: none (no locale root captured)","next":"$stardust direct"}
+{"ts":"2026-10-15T08:35:57Z","skill":"stardust:uplift","phase":"tension-and-trait-identification","event":"start"}
+{"ts":"2026-10-15T08:37:52Z","skill":"stardust:uplift","phase":"tension-and-trait-identification","event":"end","detail":"evidence read; artifacts authored after grounding"}
+{"ts":"2026-10-15T08:38:42Z","skill":"stardust:uplift","phase":"reference-grounding","event":"start"}
+{"ts":"2026-10-15T08:40:23Z","skill":"stardust:uplift","phase":"reference-grounding","event":"end","detail":"websearch tier (WebFetch only): 5/5 fetches, 2 retrieved (dunkindonuts.com, drinkpoppi.com); dated-pattern #2 grounded, #3 ungrounded; C register verified; B anchor unresolved","artifact":"stardust/uplift-improvements.md"}
+{"ts":"2026-10-15T08:40:23Z","skill":"stardust:uplift","phase":"pick-three-variant-directions","event":"start"}
+{"ts":"2026-10-15T08:41:00Z","skill":"stardust:uplift","phase":"pick-three-variant-directions","event":"end","detail":"3 variants; C=kinetic-display / display-typography amplification; B=color-ladder re-weighting (coffee brown #3e342f)","artifact":"stardust/direction.md","next":"$stardust direct (Phase 4)"}
+{"ts":"2026-10-15T08:42:53Z","skill":"stardust:direct","phase":"reasoning","event":"start","detail":"uplift presales redesign — three variants per stardust/direction.md"}
+{"ts":"2026-10-15T08:47:54Z","skill":"stardust:direct","phase":"reasoning","event":"end","detail":"signal-strong → Mode A; ia-fidelity reimagined (phrase 'what if' in direction.md); density balanced (default, uplift no-stop); 0 questions"}
+{"ts":"2026-10-15T08:47:54Z","skill":"stardust:direct","phase":"divergence","event":"start"}
+{"ts":"2026-10-15T08:53:01Z","skill":"stardust:direct","phase":"divergence","event":"end","detail":"Mode A; seed 1990s×Embossed leather×Auction catalogue×stark-white rolled → reasoned 2025-now×Enamel sign×Menu board×stark-white; deck brand-inherited"}
+{"ts":"2026-10-15T08:53:01Z","skill":"stardust:direct","phase":"design","event":"start"}
+{"ts":"2026-10-15T08:53:23Z","skill":"stardust:direct","phase":"product","event":"start"}
+{"ts":"2026-10-15T08:54:04Z","skill":"stardust:direct","phase":"product","event":"end","detail":"PRODUCT.md (shared; personality traits display-typography-signature + signage-led)"}
+{"ts":"2026-10-15T08:54:04Z","skill":"stardust:direct","phase":"improvements","event":"start"}
+{"ts":"2026-10-15T08:54:36Z","skill":"stardust:direct","phase":"improvements","event":"end","detail":"stardust/prototypes/home-improvements.md — 10 items adopted from uplift Phase 2a"}
+{"ts":"2026-10-15T08:55:50Z","skill":"stardust:direct","phase":"design","event":"end","detail":"PRODUCT/DESIGN(.json) root + DESIGN-A/B/C; validators 44/44 pass","artifact":"DESIGN-C.json"}
+{"ts":"2026-10-15T08:55:50Z","skill":"stardust:direct","phase":"state-and-report","event":"start"}
+{"ts":"2026-10-15T08:56:59Z","skill":"stardust:direct","phase":"state-and-report","event":"end","detail":"home extracted→directed; 3 variants (A static, B static, C kinetic-display)","next":"$stardust prototype home (A first, then B, C)"}

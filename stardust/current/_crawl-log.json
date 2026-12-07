@@ -1,0 +1,176 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:extract",
+    "writtenAt": "2026-10-15T08:25:37Z",
+    "readArtifacts": [
+      "https://www.dunkincreamer.com/sitemap.xml",
+      "https://www.dunkincreamer.com/robots.txt"
+    ],
+    "synthesizedInputs": [],
+    "stardustVersion": "0.29.1"
+  },
+  "discovery": {
+    "fetchTechnique": "headless",
+    "count": 1,
+    "concurrency": 1,
+    "source": "sitemap.xml",
+    "sitemapUrl": "https://www.dunkincreamer.com/sitemap.xml",
+    "robotsTxt": "User-agent: * / Disallow: (empty) — no Sitemap: directive",
+    "totalDiscovered": 16,
+    "notes": "sitemap lists most URLs as http://; normalised to https (the origin 301s/serves https). Hand-maintained theme sitemap (16 URLs).",
+    "waitMode": "medium (default)",
+    "userChoice": "--single (cap 1: entry URL only)",
+    "filteredAsJunk": [],
+    "selected": [
+      {
+        "url": "https://www.dunkincreamer.com/",
+        "slug": "home",
+        "reason": "entry URL (--single)",
+        "score": 10
+      }
+    ],
+    "cut": [
+      {
+        "url": "https://www.dunkincreamer.com/coffee-creamer/extra-extra-creamer/",
+        "slug": "coffee-creamer__extra-extra-creamer",
+        "reason": "--single (cap 1)"
+      },
+      {
+        "url": "https://www.dunkincreamer.com/coffee-creamer/pumpkin-munchkin/",
+        "slug": "coffee-creamer__pumpkin-munchkin",
+        "reason": "--single (cap 1)"
+      },
+      {
+        "url": "https://www.dunkincreamer.com/cold-foam-creamer/extra-extra-cold-foam-creamer/",
+        "slug": "cold-foam-creamer__extra-extra-cold-foam-creamer",
+        "reason": "--single (cap 1)"
+      },
+      {
+        "url": "https://www.dunkincreamer.com/learn-more/coffee-creamer-recipes/",
+        "slug": "learn-more__coffee-creamer-recipes",
+        "reason": "--single (cap 1)"
+      },
+      {
+        "url": "https://www.dunkincreamer.com/learn-more/coffee-creamer-recipes/ball-game-blender/",
+        "slug": "learn-more__coffee-creamer-recipes__ball-game-blender",
+        "reason": "--single (cap 1)"
+      },
+      {
+        "url": "https://www.dunkincreamer.com/learn-more/coffee-creamer-recipes/blueberry-muffins/",
+        "slug": "learn-more__coffee-creamer-recipes__blueberry-muffins",
+        "reason": "--single (cap 1)"
+      },
+      {
+        "url": "https://www.dunkincreamer.com/learn-more/coffee-creamer-recipes/coconut-cream-pie-blender/",
+        "slug": "learn-more__coffee-creamer-recipes__coconut-cream-pie-blender",
+        "reason": "--single (cap 1)"
+      },
+      {
+        "url": "https://www.dunkincreamer.com/learn-more/coffee-creamer-recipes/easy-tres-leches-cake/",
+        "slug": "learn-more__coffee-creamer-recipes__easy-tres-leches-cake",
+        "reason": "--single (cap 1)"
+      },
+      {
+        "url": "https://www.dunkincreamer.com/learn-more/coffee-creamer-recipes/english-toffee-coffee/",
+        "slug": "learn-more__coffee-creamer-recipes__english-toffee-coffee",
+        "reason": "--single (cap 1)"
+      },
+      {
+        "url": "https://www.dunkincreamer.com/learn-more/coffee-creamer-recipes/latte-maximus/",
+        "slug": "learn-more__coffee-creamer-recipes__latte-maximus",
+        "reason": "--single (cap 1)"
+      },
+      {
+        "url": "https://www.dunkincreamer.com/learn-more/faqs/",
+        "slug": "learn-more__faqs",
+        "reason": "--single (cap 1)"
+      },
+      {
+        "url": "https://www.dunkincreamer.com/learn-more/pressroom/",
+        "slug": "learn-more__pressroom",
+        "reason": "--single (cap 1)"
+      },
+      {
+        "url": "https://www.dunkincreamer.com/learn-more/about-dunkins/",
+        "slug": "learn-more__about-dunkins",
+        "reason": "--single (cap 1)"
+      },
+      {
+        "url": "https://www.dunkincreamer.com/contact-us/",
+        "slug": "contact-us",
+        "reason": "--single (cap 1)"
+      },
+      {
+        "url": "https://www.dunkincreamer.com/where-to-buy-dunkin-creamer/",
+        "slug": "where-to-buy-dunkin-creamer",
+        "reason": "--single (cap 1)"
+      }
+    ]
+  },
+  "consent": {
+    "method": "selector:#footer_tc_privacy_button",
+    "vendor": "TrustCommander (Commanders Act) footer bar — not in the recipe selector chain; crawl.mjs 'auto' left it visible in the first capture",
+    "crawlMjsMethod": "auto"
+  },
+  "promoModal": {
+    "selector": "#popup.popup-wrapper.show-modal",
+    "dismissedBy": "selector:#close-popup",
+    "note": "auto-opening 'It's Pumpkin Season!' promo modal covered the hero in the crawl.mjs screenshot; recaptured with it closed; content preserved in pages/home.json#promoModal"
+  },
+  "favicon": {
+    "url": "https://www.dunkincreamer.com/wp-content/themes/dunkin/assets/images/android-icon-192x192.png",
+    "file": "assets/favicon.png",
+    "alternates": [
+      "https://www.dunkincreamer.com/wp-content/themes/dunkin/assets/images/favicon.ico (16x16)",
+      "favicon-32x32.png",
+      "favicon-96x96.png",
+      "apple-icon-180x180.png"
+    ]
+  },
+  "crawl": {
+    "failures": [],
+    "captures": [
+      {
+        "slug": "home",
+        "url": "https://www.dunkincreamer.com/",
+        "tool": "crawl.mjs (bundled)",
+        "note": "first pass, written as slug 'index' (crawler slug rule) with promo modal + consent bar over the hero; superseded and removed"
+      },
+      {
+        "slug": "home",
+        "url": "https://www.dunkincreamer.com/",
+        "tool": "stardust/.work/capture-home.mjs (Playwright, recipe capture list)",
+        "waitMode": "medium",
+        "waitMs": 6607,
+        "httpStatus": 200,
+        "fetchedAt": "2026-10-15T08:23:07.384Z"
+      }
+    ],
+    "census": "style-census.mjs re-run with --dismiss '#footer_tc_privacy_button,#close-popup'"
+  },
+  "captureGaps": {
+    "roots": [],
+    "detail": "uncaptured first-level targets: none (no locale root captured)"
+  },
+  "siblingCandidates": [
+    {
+      "origin": "https://www.dunkindonuts.com",
+      "confidence": "low",
+      "evidence": "footer link 'More Dunkin’ Products' — parent brand master site, different design system (Danone-licensed creamer line vs Dunkin' corporate)",
+      "decision": "not included (interactive-free single run; not hands-off)"
+    },
+    {
+      "origin": "http://www.dunkinextras.com",
+      "confidence": "low",
+      "evidence": "'Start earning today!' CTA — loyalty-program microsite",
+      "decision": "not included"
+    }
+  ],
+  "visionCheck": [
+    {
+      "slug": "home",
+      "verdict": "recaptured",
+      "notes": "crawl.mjs screenshot showed the auto-open 'It's Pumpkin Season!' promo modal (#popup) and the TrustCommander consent bar covering the hero; recaptured with both dismissed. Recapture verified: hero headline 'EXTRA CREAMY. EXTRA SWEET.' + hero-lg.webp packshot match the pixels; pink #c63663 / orange #ef6a00 / white palette matches; cssBackgrounds (16 entries: recipe-card photos + cream-drip border) consistent with the pink recipe carousel; header wordmark logo visible; page fully rendered (not a wall/shell). Full page read via 320px thumbnail (no crop)."
+    }
+  ]
+}

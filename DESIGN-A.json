@@ -1,0 +1,971 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:direct",
+    "writtenAt": "2026-10-15T08:54:36Z",
+    "againstInput": "uplift presales redesign — three variants per stardust/direction.md",
+    "againstDirection": "stardust/direction.md",
+    "readArtifacts": [
+      "stardust/state.json",
+      "stardust/direction.md",
+      "stardust/uplift-improvements.md",
+      "stardust/uplift-questions.md",
+      "stardust/current/PRODUCT.md",
+      "stardust/current/DESIGN.md",
+      "stardust/current/DESIGN.json",
+      "stardust/current/_brand-extraction.json",
+      "stardust/current/brand-review.html",
+      "stardust/current/pages/home.json"
+    ],
+    "synthesizedInputs": [
+      "tonalRamp arrays copied from stardust/current/DESIGN.json (display-only)",
+      "heading-xl 56px computed step (A/B)"
+    ],
+    "stardustVersion": "0.29.1",
+    "mode": "target (Mode A, brand-faithful)",
+    "variant": "A"
+  },
+  "schemaVersion": 2,
+  "generatedAt": "2026-10-15T08:54:36Z",
+  "title": "Design System: Dunkin' Creamers — Variant A (faithful + improvements)",
+  "extensions": {
+    "variant": {
+      "id": "A",
+      "role": "faithful + improvements",
+      "pitch": "Yes, that's us, fixed.",
+      "capturedTrait": null,
+      "personalityMove": null,
+      "surprise": "low",
+      "densityTier": "balanced",
+      "motion": "static",
+      "improvementsApplied": "uplift-improvements.md #1–#10 (all; floor for B and C)",
+      "compositionDelta": {
+        "vs_B": [
+          "section-presence: loyalty-band + cta-band (two bands in A) → merged into ONE full-bleed coffee band in B (loyalty half first, find-a-store half second — captured order kept)",
+          "layout: loyalty/retail — A stacks a white loyalty row over a centred orange retail band → B is a two-column split band on coffee (white copy, orange display caps ≥ 28px, white pill with coffee label)",
+          "(surface, not counted) cream-drip relocated from recipe cards to the white→coffee seam; seasonal band moves off orange onto white (only the hero stays orange)"
+        ],
+        "vs_C": [
+          "section-presence: C adds one signage marquee row carrying the three captured flavour names (direction.md § Variant C), absent in A",
+          "layout: band-head strategy — A centres a 40px h2 inside each band → C opens each major band (recipes, loyalty, retail) with a full-width, left-anchored 56px display-caps head strip (the wipe target): display caps as the structural voice, C's captured trait",
+          "(motion, not counted) kinetic-display register; A is static"
+        ]
+      }
+    },
+    "colorMeta": {
+      "dunkin-pink": {
+        "role": "Go Pink",
+        "systemRole": "primary",
+        "displayName": "Dunkin' Pink",
+        "hex": "#c63663",
+        "canonical": "oklch(56.1% 0.182 6.7)",
+        "use": "every CTA fill, recipe band ground, serif tagline, recipe titles, lockup rule, nav hover",
+        "tonalRamp": [
+          "#390002",
+          "#5e0015",
+          "#840030",
+          "#aa134c",
+          "#d0406b",
+          "#f7658c",
+          "#ff8cb1",
+          "#ffb7da"
+        ],
+        "tonalRampNote": "display-only ramp synthesized by extract; ramp steps are NOT tokens (Mode A)"
+      },
+      "dunkin-orange": {
+        "role": "Menu-Board Orange",
+        "systemRole": "secondary",
+        "displayName": "Dunkin' Orange",
+        "hex": "#ef6a00",
+        "canonical": "oklch(67.7% 0.186 47.4)",
+        "use": "display caps (>= 28px only), hero lower ground, seasonal and retail band grounds",
+        "tonalRamp": [
+          "#3a0000",
+          "#5f0000",
+          "#840000",
+          "#aa2700",
+          "#d04e00",
+          "#f77115",
+          "#ff994b",
+          "#ffc478"
+        ],
+        "tonalRampNote": "display-only ramp synthesized by extract; ramp steps are NOT tokens (Mode A)"
+      },
+      "coffee-brown": {
+        "role": "Coffee",
+        "systemRole": "neutral-ink",
+        "displayName": "Coffee Brown",
+        "hex": "#3e342f",
+        "canonical": "oklch(33.4% 0.017 48.2)",
+        "use": "running text, nav links, CTA hover; CTA fill on orange grounds (improvement #5)",
+        "tonalRamp": [
+          "#110906",
+          "#2b221d",
+          "#483d38",
+          "#665b56",
+          "#867b75",
+          "#a89c96",
+          "#cec1bb",
+          "#f9ebe5"
+        ],
+        "tonalRampNote": "display-only ramp synthesized by extract; ramp steps are NOT tokens (Mode A)"
+      },
+      "white": {
+        "role": "Cup White",
+        "systemRole": "neutral-ground",
+        "displayName": "White",
+        "hex": "#ffffff",
+        "canonical": "oklch(100% 0 0)",
+        "use": "page ground, header, footer, cards, text on pink / orange / coffee",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#242424",
+          "#404040",
+          "#5d5d5d",
+          "#7d7d7d",
+          "#9e9e9e",
+          "#c4c4c4",
+          "#eeeeee"
+        ],
+        "tonalRampNote": "display-only ramp synthesized by extract; ramp steps are NOT tokens (Mode A)"
+      },
+      "dot-grey": {
+        "role": "Saucer Grey",
+        "systemRole": "utility",
+        "displayName": "Dot Grey",
+        "hex": "#efefef",
+        "canonical": "oklch(95.2% 0 0)",
+        "use": "utility neutral only (hairline dividers, disabled/inactive states); never a text ground (T-color-imbalance)",
+        "tonalRamp": [
+          "#0b0b0b",
+          "#242424",
+          "#404040",
+          "#5d5d5d",
+          "#7d7d7d",
+          "#9e9e9e",
+          "#c4c4c4",
+          "#eeeeee"
+        ],
+        "tonalRampNote": "display-only ramp synthesized by extract; ramp steps are NOT tokens (Mode A)"
+      }
+    },
+    "contrast": [
+      {
+        "pair": "coffee-brown on white",
+        "ratio": 12.09,
+        "allowed": "all text"
+      },
+      {
+        "pair": "white on coffee-brown",
+        "ratio": 12.09,
+        "allowed": "all text"
+      },
+      {
+        "pair": "coffee-brown on dot-grey",
+        "ratio": 10.51,
+        "allowed": "all text (utility surfaces only)"
+      },
+      {
+        "pair": "white on dunkin-pink",
+        "ratio": 5.11,
+        "allowed": "all text (CTA labels, recipe-band copy)"
+      },
+      {
+        "pair": "dunkin-pink on white",
+        "ratio": 5.11,
+        "allowed": "all text (tagline, recipe titles, links)"
+      },
+      {
+        "pair": "dunkin-orange on coffee-brown",
+        "ratio": 3.88,
+        "allowed": "large text only: DunkinSans-ExtraBold >= 28px; UI components (3:1)"
+      },
+      {
+        "pair": "coffee-brown pill on dunkin-orange",
+        "ratio": 3.88,
+        "allowed": "UI component boundary (>= 3:1); label inside is white on coffee 12.09"
+      },
+      {
+        "pair": "dunkin-orange on white",
+        "ratio": 3.12,
+        "allowed": "large text only: DunkinSans-ExtraBold >= 28px (T-orange-contrast)"
+      },
+      {
+        "pair": "white on dunkin-orange",
+        "ratio": 3.12,
+        "allowed": "large text only: white DunkinSans-ExtraBold >= 28px (improvement #5)"
+      },
+      {
+        "pair": "dunkin-pink on coffee-brown",
+        "ratio": 2.37,
+        "allowed": "refused (no pink pill or pink text on coffee grounds)"
+      },
+      {
+        "pair": "dunkin-pink on dunkin-orange",
+        "ratio": 1.64,
+        "allowed": "refused (captured zip-band CTA failure, improvement #5)"
+      }
+    ],
+    "typographyMeta": {
+      "heading-xxl": {
+        "displayName": "Display",
+        "purpose": "Hero h1 only (two-beat caps), orange on white."
+      },
+      "heading-xl": {
+        "displayName": "Display step (computed)",
+        "purpose": "Contract-only computed step √(76×40); not deployed on home in A/B."
+      },
+      "heading-lg": {
+        "displayName": "Headline",
+        "purpose": "One h2 per band, uppercase."
+      },
+      "heading-md": {
+        "displayName": "Title",
+        "purpose": "Recipe titles (h3), flavour names, white-on-orange band line (>= 28px)."
+      },
+      "tagline": {
+        "displayName": "Tagline (serif)",
+        "purpose": "Hero lede paragraph in pink (demoted from h3, improvement #6)."
+      },
+      "label": {
+        "displayName": "Label / CTA",
+        "purpose": "Uppercase pill CTAs, tags, footer column heads."
+      },
+      "nav": {
+        "displayName": "Nav",
+        "purpose": "Header links and nav CTA, uppercase."
+      },
+      "body-lg": {
+        "displayName": "Body large",
+        "purpose": "Band sub-lines and pitches (on white or coffee, never orange)."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Default body copy and links."
+      },
+      "body-sm": {
+        "displayName": "Body small",
+        "purpose": "Footer links."
+      },
+      "meta": {
+        "displayName": "Meta (serif)",
+        "purpose": "Recipe time · serves."
+      },
+      "legal": {
+        "displayName": "Legal",
+        "purpose": "Copyright and legal links (as captured)."
+      }
+    },
+    "typeScale": {
+      "ladder": "76 → 40 → 28px (improvement #9); heading-xl 56px is a contract-only computed step (√(76×40)), not deployed on home",
+      "ratios": [
+        1.9,
+        1.43
+      ]
+    },
+    "spacing": {
+      "base": "4px",
+      "sectionPadding": {
+        "desktop": "64px",
+        "tablet": "48px",
+        "mobile": "32px"
+      },
+      "densityTier": "balanced",
+      "floor": "multi-section hard floor fired (6 captured sections; 8 with improvements #2 and #4): 40px <= desktop <= 64px"
+    },
+    "shadows": [
+      {
+        "name": "card-lift",
+        "value": "rgba(0,0,0,0.16) 25px 25px 40px 0px",
+        "purpose": "Recipe cards only (captured)."
+      }
+    ],
+    "interaction": [
+      {
+        "name": "state-transition",
+        "value": "300ms ease-in-out",
+        "purpose": "Hover/focus colour changes on pills and nav links (captured: nav-underline `all .3s ease-in-out`). Static variants use this only; no entrance motion."
+      }
+    ],
+    "breakpoints": {
+      "containerMaxWidth": "1300px",
+      "shellMaxWidth": "1920px",
+      "list": [
+        {
+          "name": "mobile",
+          "value": "<= 767px",
+          "note": "captured hero art-direction switch (hero-sm.webp)"
+        },
+        {
+          "name": "tablet",
+          "value": "768px - 1020px",
+          "note": "captured vw-sizing / hamburger range; QR code appears from 768px (improvement #10)"
+        },
+        {
+          "name": "desktop",
+          "value": ">= 1021px",
+          "note": "captured theme desktop range (1021-1920px)"
+        }
+      ],
+      "source": "stardust/current/DESIGN.json#extensions.breakpoints (cap-probe: shell 1920, modules 1920/1300/1250)"
+    },
+    "fontFiles": [
+      {
+        "family": "DunkinSans-ExtraBold",
+        "localPath": "stardust/current/assets/fonts/DunkinSans-ExtraBold.woff",
+        "licensingFlag": "private"
+      },
+      {
+        "family": "DunkinSans-Medium",
+        "localPath": "stardust/current/assets/fonts/DunkinSans-Medium.woff",
+        "licensingFlag": "private"
+      },
+      {
+        "family": "DunkinSerif-Bold",
+        "localPath": "stardust/current/assets/fonts/DunkinSerif-Bold.woff",
+        "licensingFlag": "private"
+      }
+    ],
+    "fontNotes": [
+      "Each cut is its own family at weight 400 (no weight axis): never set numeric font-weight; the family name carries the weight.",
+      "DunkinSans-Display and DunkinSans-Book are declared in popup.min.css but never loaded (no @font-face): forbidden — no file exists.",
+      "Schibsted Grotesk belongs to the AudioEye overlay, not the brand: forbidden."
+    ],
+    "componentStyle": {
+      "buttons": {
+        "primary": {
+          "background": "#c63663",
+          "color": "#ffffff",
+          "borderRadius": "40px",
+          "padding": "0 40px",
+          "minHeight": "48px",
+          "fontFamily": "DunkinSans-ExtraBold",
+          "fontSize": "18px",
+          "textTransform": "uppercase",
+          "hoverDelta": "background → #3e342f",
+          "ground": "white"
+        },
+        "nav": {
+          "background": "#c63663",
+          "color": "#ffffff",
+          "borderRadius": "100px",
+          "padding": "10px 24px",
+          "fontFamily": "DunkinSans-ExtraBold",
+          "fontSize": "16px",
+          "hoverDelta": "background → #3e342f"
+        },
+        "onOrange": {
+          "background": "#3e342f",
+          "color": "#ffffff",
+          "borderRadius": "40px",
+          "hoverDelta": "background → #ffffff, color → #3e342f",
+          "basis": "improvement #5"
+        },
+        "focus": "3px solid ring, offset 3px: #3e342f on light grounds, #ffffff on orange / coffee"
+      },
+      "navLinks": {
+        "color": "#3e342f",
+        "hoverColor": "#c63663",
+        "fontFamily": "DunkinSans-ExtraBold",
+        "fontSize": "16px",
+        "textTransform": "uppercase"
+      },
+      "dualCTAPattern": {
+        "primary": "pill (per ground rule)",
+        "secondary": "descriptive underlined text link — never an outlined button (Generic-2026-SaaS guardrail)"
+      },
+      "cards": {
+        "background": "#ffffff",
+        "borderRadius": "0",
+        "padding": "24px 32px 32px",
+        "shadow": "card-lift",
+        "imageTreatment": "<img srcset> with cream-drip edge below",
+        "layout": "static N-up row, no carousel"
+      },
+      "inputs": null
+    },
+    "systemComponentRoles": {
+      "header": {
+        "purpose": "brand lockup (wordmark + pink rule + brand label), primary nav with flavour mega-menu, retail CTA pill",
+        "position": "top, in flow (position: relative as captured — never sticky)",
+        "constraint": "retail CTA pill stays in the header on every page"
+      },
+      "footer": {
+        "purpose": "link columns (flavours, more, where to buy, contact), contact pill, legal row with ® / © lines",
+        "position": "bottom",
+        "constraint": "legal copy reproduced verbatim from capture"
+      },
+      "seasonal-band": {
+        "purpose": "in-page limited-time drop (tag + display caps + packshot)",
+        "position": "directly under the hero",
+        "constraint": "replaces the auto-open modal; never an overlay or interstitial; one per page max (improvement #2)"
+      },
+      "flavour-row": {
+        "purpose": "the product line-up as packshot tiles with name + size, each linking to its product page",
+        "position": "upper page, after hero/seasonal",
+        "constraint": "packshots rendered <= 220 CSS px until masters exist (improvement #4)"
+      },
+      "recipe-row": {
+        "purpose": "static N-up recipe cards (photo, title, time · serves meta)",
+        "position": "mid page",
+        "constraint": "no carousel, no cloned slides; photos as <img srcset> with descriptive alt (improvements #3, #6, #8)"
+      },
+      "loyalty-band": {
+        "purpose": "Extras receipt-programme pitch",
+        "position": "below recipes",
+        "constraint": "CTA + one-line pitch first, Extras logo as mark, QR code only >= 768px (improvement #10)"
+      },
+      "cta-band": {
+        "purpose": "retail locator band (find a store)",
+        "position": "last band before the footer",
+        "constraint": "one per page; WHERE TO BUY verb verbatim; descriptive secondary link (improvement #7)"
+      }
+    },
+    "iaPriorities": [
+      {
+        "signal": "commercial-conversion",
+        "evidence": "pages/home.json#ctas[0] 'WHERE TO BUY' header pill appearsAbove: fold; voiceTable.ctaFrequency WHERE TO BUY total 3 (most repeated CTA); PRODUCT.md principle 1 'Product first, then retail'",
+        "preserveAs": "first-viewport",
+        "verbs": [
+          "WHERE TO BUY"
+        ],
+        "scope": "site-wide",
+        "mutability": "movable"
+      },
+      {
+        "signal": "product-first-hero",
+        "evidence": "pages/home.json#landmarks[main].children[0] section.home_header (hero, h1 'EXTRA CREAMY. EXTRA SWEET.' + packshot hero-lg.webp straddling the white→orange seam)",
+        "preserveAs": "first-viewport",
+        "verbs": [],
+        "scope": "page:home",
+        "mutability": "movable"
+      },
+      {
+        "signal": "location-finder",
+        "evidence": "section.zipcodefinder 'FIND DUNKIN’ CREAMERS AT A STORE NEAR YOU' + WHERE TO BUY → /where-to-buy-dunkin-creamer/ (retail locator, mikmak/swaven widgets on target page)",
+        "preserveAs": "present-before-footer",
+        "verbs": [
+          "WHERE TO BUY"
+        ],
+        "scope": "site-wide",
+        "mutability": "movable"
+      },
+      {
+        "signal": "loyalty-funnel",
+        "evidence": "section.column-grid 'START EARNING TODAY!' → dunkinextras.com (pages/home.json#ctas[1]); PRODUCT.md principle 5",
+        "preserveAs": "present-below-recipes",
+        "verbs": [
+          "START EARNING TODAY!"
+        ],
+        "scope": "page:home",
+        "mutability": "movable"
+      }
+    ],
+    "iaAudience": {
+      "order": [
+        "shopper (product → retail)",
+        "loyalty member (Extras)"
+      ],
+      "rule": "Shopper leads; loyalty is a downstream band. No variant inverts the order (intent-dimensions § 8 Rule 2).",
+      "verbRenames": [
+        {
+          "from": "Click here (zip band → dunkindonuts.com)",
+          "to": "Shop more Dunkin' products",
+          "basis": "uplift-improvements.md #7 (T-link-content-free)"
+        },
+        {
+          "from": "(none — hero had no CTA)",
+          "to": "WHERE TO BUY pill + \"See the flavors\" link in hero",
+          "basis": "uplift-improvements.md #1"
+        }
+      ]
+    },
+    "signaturePreservation": {
+      "heroMedium": null,
+      "signatureMotion": null,
+      "motifs": [
+        {
+          "name": "hero-packshot-straddles-seam",
+          "rule": "The hero packshot (hero-lg.webp) overlaps the white→orange seam in the first viewport in every variant."
+        },
+        {
+          "name": "cream-drip-edge",
+          "rule": "cream-border-bottom-recipe.png (875x66) appears at least once per page; rendered at <= native width, never upscaled."
+        },
+        {
+          "name": "two-tone-colour-band",
+          "rule": "Sections are flat full-bleed colour bands, one message per band; no gradients, no tints."
+        }
+      ],
+      "note": "No captured hero video/canvas/Lottie (voice.heroMedium null) and no captured signature motion (tiny-slider carousel is incidental and retired by improvement #3)."
+    },
+    "voice": {
+      "do": [
+        "Do write display copy as short, shouted, two-beat caps claims in the captured register (the h1 pattern).",
+        "Do borrow the coffee-shop order vocabulary the brand already owns (Extra Extra, Munchkin®, 'worth the run').",
+        "Do keep ® / ™ marks exactly as captured in product names.",
+        "Do keep the captured exclamation CTAs (START EARNING TODAY!) and verbs (WHERE TO BUY, CONTACT US) verbatim.",
+        "Do name link destinations ('Shop more Dunkin' products'), never 'Click here'.",
+        "Do set mixed case only in the serif aside and small body copy (The Shout Rule)."
+      ],
+      "dont": [
+        "Don't invent claims, stats, ratings, testimonials, retailer names, prices or nutrition facts — none were captured; use [data-placeholder] for gaps.",
+        "Don't use editorial-register vocabulary (journal, atelier, the studio, dispatches) — this brand talks like a menu board.",
+        "Don't write new slogans; at most one triplet-cadence line per page (and the captured copy has none).",
+        "Don't use 'Click here' or other content-free link labels."
+      ],
+      "source": "_brand-extraction.json#voice + voiceTable; PRODUCT.md Brand Commitments"
+    },
+    "divergence": {
+      "toolkit_version": "v1.0 (stardust v2)",
+      "mode": "brand-faithful (Mode A) — signal-strong (6 palette colours, 3 named brand families)",
+      "seed": {
+        "input": "Dunkin’® Creamers|2026-10-15",
+        "md5": "882662eb886fad2a0e6cb1d83c0efeec",
+        "rolled": {
+          "decade": "1990s",
+          "craft": "Embossed leather",
+          "register": "Auction catalogue",
+          "ground_family": "stark-white"
+        },
+        "decade": "2025-now",
+        "craft": "Enamel sign",
+        "register": "Menu board (counter signage) — Supermarket-flyer-adjacent",
+        "ground_family": "stark-white",
+        "picked_by": {
+          "decade": "reasoned: drinkpoppi.com + dunkindonuts.com (contemporary bev/CPG homepages, direction.md referencesUsed)",
+          "craft": "reasoned: captured flat full-bleed saturated bands, no texture/gradients (motifs.gradients = []) → enamel shop-sign tradition",
+          "register": "reasoned: PRODUCT.md Brand Personality 'talks like a menu board rather than a magazine'",
+          "ground_family": "deterministic (byte[3] % 6 = 1) — agrees with captured #ffffff ground"
+        },
+        "overrides": [
+          {
+            "dimension": "decade",
+            "from": "1990s",
+            "to": "2025-now",
+            "reason": "researched anchors imply the decade (Mode B precedence)"
+          },
+          {
+            "dimension": "craft",
+            "from": "Embossed leather",
+            "to": "Enamel sign",
+            "reason": "brand-faithful: captured surface is flat colour; embossed texture would be invented"
+          },
+          {
+            "dimension": "register",
+            "from": "Auction catalogue",
+            "to": "Menu board",
+            "reason": "catalogue/editorial register contradicts the captured personality (anti-reference: editorial long-form)"
+          }
+        ],
+        "ground_family_override": {
+          "reason": null,
+          "note": "roll agrees with the brand ground (stark-white #ffffff); Mode C not needed. Alt-section surfaces stay brand bands (pink / orange; coffee in B)."
+        }
+      },
+      "dominantDimension": "craft (flat enamel-sign bands, faithful)",
+      "font_deck": "brand-inherited",
+      "font_deck_picked_by": "user-constraint",
+      "palette": {
+        "source": "inherited from _brand-extraction.json",
+        "picked_by": "user-constraint",
+        "palette_source": null
+      },
+      "brand_faithful_inversions": [
+        "pure-white retention — `#ffffff` retained as page ground (existing brand decision; `#fff` is canonical for Dunkin' Creamers). The 'no pure black/white' impeccable rule is inverted per brand-faithful direction.",
+        "hex format retention — colour tokens retained in hex format (matches the captured brand surface and DESIGN.md Stitch frontmatter convention). OKLCH applies to new authoring; this is inheritance.",
+        "all-uppercase headings retention — all-caps headings retained on H1/H2/H3 display text (existing brand uses uppercase as the visual signature; 50% of semantic headings, 78% of visible display text). The 'use sentence case' reflex is inverted per brand-faithful direction.",
+        "saturated color retention — saturated Dunkin' Orange `#ef6a00` (HSL S 100%) and Dunkin' Pink `#c63663` retained as full-bleed grounds and the CTA colour. The agent-default reflex toward tinted-neutral systems is inverted per brand-faithful direction. (Trigger met via orange; pink measures S≈57%, just under the 60 threshold — recorded for completeness.)"
+      ],
+      "brand_adjacent_refinements": [],
+      "palette_removals": [
+        {
+          "hex": "#6d6d6d",
+          "reason": "icon-grey is the Twenty Twenty parent-theme sprite fill (--wp--preset--color--secondary), not a brand choice; icons take coffee-brown"
+        },
+        {
+          "hex": "#ff9e1b / #F02290 / #512d00 / #814c0f",
+          "reason": "promo-modal and sibling-template colours, never in the captured palette census (T-seasonal-modal); not admitted"
+        }
+      ],
+      "anti_toolbox_count": 1,
+      "anti_toolbox_hits": [
+        {
+          "move": "UPPERCASE condensed sans as the primary display register (near-hit: uppercase heavy sans, not condensed)",
+          "justification": "Captured, not chosen: DunkinSans-ExtraBold is Dunkin's licensed proprietary face and 78% of captured display text renders uppercase (voiceTable.toneMetrics.displayTextUppercasePercent); the h1 is authored in caps. Dropping it would erase the brand's menu-board voice. Not condensed — rounded and wide.",
+          "variants": [
+            "A",
+            "B",
+            "C"
+          ]
+        }
+      ],
+      "anti_toolbox_checked_clear": [
+        "Sticky top navigation — clear: captured header is position: relative; no variant adds sticky.",
+        "Generic-2026-SaaS silhouette — clear: hero CTA pair is a pill + text link (never an outlined secondary button), no sticky nav, no serial footer; C display <= 96px.",
+        "Stat-callout bar — clear: no stats captured; recipe meta numerals stay in-card at meta scale (C flips them in place).",
+        "Oversized display numerals as section markers / numbered eyebrows — clear.",
+        "Hero text on photographic background — clear: hero copy sits on white beside a packshot.",
+        "Hard drop shadow on display headlines — clear: only the captured soft card-lift.",
+        "Palette families (cream ground, dark-mode editorial, brutalist pomodoro) — clear: ground is pure white; B's coffee is one band, not the page ground, with white text + orange caps.",
+        "Editorial-register vocabulary — clear (voice.dont).",
+        "Triplet cadence — clear: captured h1 is two-beat.",
+        "Fabricated content — guarded: placeholders mandatory for any gap."
+      ],
+      "off_toolbox_moves": [
+        {
+          "move": "Coffee-and-cream band sequence (B): coffee brown, captured only as text and hover fill, becomes the one ground the cream-drip pours onto",
+          "variants": [
+            "B"
+          ],
+          "basis": "_brand-extraction.json#palette[3] usedAs text + background(hover); componentStyle.buttons.primary.hoverDelta"
+        },
+        {
+          "move": "Two-beat letter unmask (C): the captured h1 reveals one order-beat at a time (EXTRA CREAMY. → EXTRA SWEET.)",
+          "variants": [
+            "C"
+          ],
+          "basis": "heroHeadline two-beat structure; Extra Extra order vocabulary"
+        }
+      ],
+      "audit_adjustments": [
+        {
+          "from": "off_toolbox_moves",
+          "to": "anti_toolbox_hits",
+          "move": "signage marquee (C)",
+          "reason": "self-audit: a reviewer would call any marquee a marquee regardless of content; kept as a justified hit, not an invention"
+        }
+      ],
+      "references_used": [
+        {
+          "source": "websearch",
+          "title": "poppi homepage",
+          "url": "https://drinkpoppi.com/",
+          "grounds": "C register verification (brand-claim marquee + large display section heads in bev/CPG)",
+          "tag": "off-toolbox"
+        },
+        {
+          "source": "websearch",
+          "title": "Dunkin' (dunkindonuts.com) homepage",
+          "url": "https://www.dunkindonuts.com/en",
+          "grounds": "improvement #2 — seasonal drop as in-page section",
+          "tag": "off-toolbox"
+        }
+      ],
+      "c_cliff_check": {
+        "definedAgainst": "captured trait (DunkinSans-ExtraBold display caps), not against B (B = coffee-brown palette proportion)",
+        "displayMax": "96px (< 120pt refusal line)",
+        "sectionPaddingMax": "48px (< 96px refusal line)",
+        "editorialVocabulary": false,
+        "verdict": "pass"
+      },
+      "prototype_audit": [
+        {
+          "at": "2026-10-15T10:05:00Z",
+          "page": "home",
+          "variant": "A",
+          "file": "stardust/prototypes/home-A-proposed.html",
+          "anti_toolbox_hits_confirmed": [
+            "UPPERCASE heavy display sans (captured DunkinSans-ExtraBold; justified hit, unchanged)"
+          ],
+          "new_hits": [],
+          "amendments": [
+            "3-up recipe row justified as the captured card anatomy (static, no carousel)",
+            "seasonal band ground moved orange → white at Phase 2.5 (critique P1; captured modal ground)",
+            "no eyebrow/kicker labels: the 'IT'S BACK!' tag is pinned on the packshot"
+          ],
+          "detector": "impeccable detect.mjs → [] (CLI); browser overlay findings fixed or dismissed (see prototype _provenance)"
+        }
+      ],
+      "notes": [
+        "pure-white #ffffff ground retained as a brand decision (brand-faithful inversion), confirmed at prototype render of home-A"
+      ],
+      "font_deck_notes": [
+        "DunkinSans-ExtraBold / DunkinSans-Medium / DunkinSerif-Bold are static-only woff (one family per weight, no fvar axes): Discipline 7 exempt; do not re-run the variable-axis check on later pages"
+      ]
+    },
+    "canon": {
+      "sourceSlug": "home",
+      "sourceVariant": "A",
+      "sourcePrototype": "stardust/prototypes/home-A-proposed.html",
+      "status": "frozen-at-prototype (pre-approval). Variant A is the canon-author per uplift Phase 5; B and C inherit this canon. Formal approval of A (prototype Phase 5) re-confirms it; approving B or C instead runs canon diff-mode / fold-back.",
+      "frozenAt": "2026-10-15T10:10:00Z",
+      "approvedAt": null,
+      "files": {
+        "header": {
+          "path": "stardust/canon/header.html",
+          "sha": "b3c0caa43deac4095803c4d5a8faef74988449b4c289de2bcaf309cb1f108ebf"
+        },
+        "footer": {
+          "path": "stardust/canon/footer.html",
+          "sha": "44a9a36b5016a8f086983601a724fcd4fc3140d1791c027544e40340088ad81e"
+        },
+        "css": {
+          "path": "stardust/canon/canon.css",
+          "sha": "a35e2eedb72268a085588d46f7c16d22929c2fa0bc2f83a13d7d792ed16108dd"
+        },
+        "skipLink": {
+          "path": "stardust/canon/skip-link.html",
+          "sha": "b5f18083a1d83037ed0f76f6db32c4e1a362b996b0c4c77d7682838402942a52"
+        },
+        "navScript": {
+          "path": "stardust/canon/nav-script.html",
+          "sha": "4cb8d56b71f8aac14f77ff281be89d2ff46362313a472020251f2406cbd95f2f"
+        }
+      },
+      "pinned": {
+        "sectionPadding.desktop": "64px",
+        "sectionPadding.tablet": "48px (≤ 1020px)",
+        "sectionPadding.mobile": "32px (≤ 640px)",
+        "densityTier": "balanced",
+        "typeScale": "76 → 40 → 28px (ratios 1.9, 1.43); h2 36px ≤ 1020, 32px ≤ 640; h1 clamp(48px, 5.3vw, 76px), clamp(34px, 10.4vw, 48px) ≤ 480",
+        "lineHeights.display": "1.0 (h1), 1.1 (h2), 1.15–1.3 (h3 / 28px lines)",
+        "lineHeights.body": "1.5",
+        "lineHeights.small": "1.3 (serif meta)",
+        "containerMaxWidth": "1300px (+ 24px gutters; 16px ≤ 640)",
+        "shellMaxWidth": "1920px",
+        "breakpoints": [
+          1020,
+          767,
+          640,
+          480
+        ],
+        "legalFontSize": "12px (raised from captured 10px for legibility — recorded deviation from DESIGN-A legal token)",
+        "heroPrimaryPill": "56px tall / 20px label on the hero orange band (outweighs the 28px secondary link)",
+        "seasonalBandGround": "#ffffff Cup White (deviation from DESIGN-A § Seasonal Band 'orange ground': critique P1 — orange seasonal fused with the hero's orange CTA band; captured promoModal.background is white)",
+        "seasonalTag": "pink pill, white label, pinned over the packshot's baked-in promo pill (not an eyebrow above the heading)",
+        "touchTargets": "nav 44px; header pill ≥ 40px (44px ≤ 640); footer/legal ≥ 24px (≈ 40–43px ≤ 640)",
+        "focusRing": "3px solid, offset 3px — coffee on light grounds, white on orange/pink"
+      },
+      "compositionalMoves": [
+        "Every band is one flat full-bleed captured ground (white, orange, pink) carrying one shouted message; consecutive bands of the same ground are avoided, or split by a Saucer Grey hairline inside the container.",
+        "Product packshots straddle a colour seam or sit as stickers-on-product; display copy never sits on photography.",
+        "Each band ends in an action: pink pill on white, coffee pill on orange, never pink on orange; secondary actions are underlined text links, never outlined buttons.",
+        "Band heads are centred uppercase DunkinSans-ExtraBold at the 40px step; the serif is reserved for the hero lede and card meta.",
+        "Repeated items render as a static row of square white cards with the captured card-lift and cream-drip edge — no carousels, no rounded cards.",
+        "The header stays in flow (never sticky) and collapses to the stock hamburger at ≤ 1020px with the WHERE TO BUY pill kept visible beside it."
+      ],
+      "modules": [
+        {
+          "id": "hero-packshot-seam",
+          "canonicalRendering": {
+            "path": "stardust/canon/modules/hero-packshot-seam.html",
+            "sha": "b25a860b46ec188dc14204f30771942cf25b5d75304ff343506bbe5a3cd5ebf0"
+          }
+        },
+        {
+          "id": "seasonal-band",
+          "canonicalRendering": {
+            "path": "stardust/canon/modules/seasonal-band.html",
+            "sha": "1aebeffcf5b2c28213e3a5edffa1da73f66893cec50c1bcf2c7323db53485bb9"
+          }
+        },
+        {
+          "id": "flavour-row",
+          "canonicalRendering": {
+            "path": "stardust/canon/modules/flavour-row.html",
+            "sha": "4f9d8cd1ee580509f2f4c6949be4e79d698e9f0c66055db63bdf08edbd2c9828"
+          }
+        },
+        {
+          "id": "recipe-row",
+          "canonicalRendering": {
+            "path": "stardust/canon/modules/recipe-row.html",
+            "sha": "f3fe6ad186fb9b0904d1c8b1f24c48e2fa4aacc8f83d9fd20d2f0a487ace23b8"
+          }
+        },
+        {
+          "id": "recipe-card",
+          "canonicalRendering": {
+            "path": "stardust/canon/modules/recipe-card.html",
+            "sha": "491926a548e557fec57664f9e19f5f049409a92ddb4cdb2ac4525e4dfa2ac4aa"
+          }
+        },
+        {
+          "id": "loyalty-band",
+          "canonicalRendering": {
+            "path": "stardust/canon/modules/loyalty-band.html",
+            "sha": "e0689a69f6c98848c1e23ebde48865c70f4bf7933667db765ae0097854cf7faa"
+          }
+        },
+        {
+          "id": "cta-band",
+          "canonicalRendering": {
+            "path": "stardust/canon/modules/cta-band.html",
+            "sha": "f3403a0ef0c4dc10f26d04065bd01d8c5c5e993c0d436cfaa08dee877d8d16f3"
+          }
+        }
+      ],
+      "history": [
+        {
+          "at": "2026-10-15T10:10:00Z",
+          "from": "home (variant A)",
+          "kind": "first-freeze (uplift Phase 5 step 1, pre-approval)"
+        }
+      ]
+    },
+    "modules": [
+      {
+        "id": "hero-packshot-seam",
+        "canonicalRendering": {
+          "path": "stardust/canon/modules/hero-packshot-seam.html",
+          "sha": "b25a860b46ec188dc14204f30771942cf25b5d75304ff343506bbe5a3cd5ebf0"
+        }
+      },
+      {
+        "id": "seasonal-band",
+        "canonicalRendering": {
+          "path": "stardust/canon/modules/seasonal-band.html",
+          "sha": "1aebeffcf5b2c28213e3a5edffa1da73f66893cec50c1bcf2c7323db53485bb9"
+        }
+      },
+      {
+        "id": "flavour-row",
+        "canonicalRendering": {
+          "path": "stardust/canon/modules/flavour-row.html",
+          "sha": "4f9d8cd1ee580509f2f4c6949be4e79d698e9f0c66055db63bdf08edbd2c9828"
+        }
+      },
+      {
+        "id": "recipe-row",
+        "canonicalRendering": {
+          "path": "stardust/canon/modules/recipe-row.html",
+          "sha": "f3fe6ad186fb9b0904d1c8b1f24c48e2fa4aacc8f83d9fd20d2f0a487ace23b8"
+        }
+      },
+      {
+        "id": "recipe-card",
+        "canonicalRendering": {
+          "path": "stardust/canon/modules/recipe-card.html",
+          "sha": "491926a548e557fec57664f9e19f5f049409a92ddb4cdb2ac4525e4dfa2ac4aa"
+        }
+      },
+      {
+        "id": "loyalty-band",
+        "canonicalRendering": {
+          "path": "stardust/canon/modules/loyalty-band.html",
+          "sha": "e0689a69f6c98848c1e23ebde48865c70f4bf7933667db765ae0097854cf7faa"
+        }
+      },
+      {
+        "id": "cta-band",
+        "canonicalRendering": {
+          "path": "stardust/canon/modules/cta-band.html",
+          "sha": "f3403a0ef0c4dc10f26d04065bd01d8c5c5e993c0d436cfaa08dee877d8d16f3"
+        }
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Pink uppercase pill — every CTA on white or pink-adjacent white grounds; hover turns coffee (captured hoverDelta).",
+      "html": "<a class=\"ds-btn-primary\" href=\"#\">Button label</a>",
+      "css": ".ds-btn-primary{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 40px;border-radius:40px;background:#c63663;color:#ffffff;font-family:DunkinSans-ExtraBold,Arial,sans-serif;font-size:18px;line-height:24px;text-transform:uppercase;text-decoration:none;border:0;transition:background-color 300ms ease-in-out,color 300ms ease-in-out}.ds-btn-primary:hover{background:#3e342f;color:#ffffff}.ds-btn-primary:focus-visible{outline:3px solid #3e342f;outline-offset:3px}"
+    },
+    {
+      "name": "Nav CTA",
+      "kind": "button",
+      "refersTo": "button-nav",
+      "description": "Header retail pill (100px radius), pink → coffee on hover.",
+      "html": "<a class=\"ds-btn-nav\" href=\"#\">Nav CTA</a>",
+      "css": ".ds-btn-nav{display:inline-block;padding:10px 24px;border-radius:100px;background:#c63663;color:#ffffff;font-family:DunkinSans-ExtraBold,Arial,sans-serif;font-size:16px;line-height:20px;text-transform:uppercase;text-decoration:none;transition:background-color 300ms ease-in-out}.ds-btn-nav:hover{background:#3e342f}.ds-btn-nav:focus-visible{outline:3px solid #3e342f;outline-offset:3px}"
+    },
+    {
+      "name": "Header Navigation",
+      "kind": "nav",
+      "refersTo": "nav-link",
+      "description": "White in-flow bar (never sticky): wordmark | pink rule | brand label; uppercase coffee links, pink on hover; pink pill CTA.",
+      "html": "<nav class=\"ds-nav\"><span class=\"ds-nav-brand\"><b>DUNKIN'</b><i></i>BRAND LABEL</span><a href=\"#\">Menu item ▾</a><a href=\"#\">Menu item</a><a class=\"ds-nav-cta\" href=\"#\">Nav CTA</a></nav>",
+      "css": ".ds-nav{display:flex;align-items:center;gap:32px;padding:18px 40px;background:#ffffff;font-family:DunkinSans-ExtraBold,Arial,sans-serif}.ds-nav-brand{display:flex;align-items:center;gap:12px;margin-right:auto;color:#3e342f;font-size:18px;text-transform:uppercase}.ds-nav-brand b{color:#ef6a00;font-size:24px;font-weight:400}.ds-nav-brand i{width:2px;height:24px;background:#c63663}.ds-nav a{color:#3e342f;font-size:16px;text-decoration:none;text-transform:uppercase;transition:color 300ms ease-in-out}.ds-nav a:hover{color:#c63663}.ds-nav a:focus-visible{outline:3px solid #3e342f;outline-offset:3px}.ds-nav a.ds-nav-cta{background:#c63663;color:#ffffff;padding:10px 24px;border-radius:100px}.ds-nav a.ds-nav-cta:hover{background:#3e342f}"
+    },
+    {
+      "name": "Recipe Card",
+      "kind": "card",
+      "refersTo": "recipe-card",
+      "description": "Square white card in a static N-up row: <img> photo (srcset), cream-drip edge, pink uppercase h3, serif time · serves meta. No carousel.",
+      "html": "<a class=\"ds-recipe\" href=\"#\"><span class=\"ds-recipe-img\" role=\"img\" aria-label=\"Recipe photo\"></span><span class=\"ds-recipe-cap\"><span class=\"ds-recipe-title\">Recipe title</span><span class=\"ds-recipe-meta\">Time · Serves</span></span></a>",
+      "css": ".ds-recipe{display:block;width:360px;background:#ffffff;box-shadow:rgba(0,0,0,.16) 25px 25px 40px 0;text-decoration:none;transition:transform 300ms ease-in-out}.ds-recipe-img{display:block;aspect-ratio:826/430;background:#efefef}.ds-recipe-cap{display:block;padding:24px 32px 32px;text-align:center}.ds-recipe-title{display:block;font-family:DunkinSans-ExtraBold,Arial,sans-serif;font-size:28px;line-height:36px;color:#c63663;text-transform:uppercase;transition:color 300ms ease-in-out}.ds-recipe-meta{display:block;margin-top:8px;font-family:DunkinSerif-Bold,Georgia,serif;font-size:14px;color:#3e342f}.ds-recipe:hover .ds-recipe-title{color:#3e342f}.ds-recipe:focus-visible{outline:3px solid #3e342f;outline-offset:4px}"
+    },
+    {
+      "name": "Seasonal Tag",
+      "kind": "chip",
+      "refersTo": "tag-seasonal",
+      "description": "Pink pill tag for the in-page limited-time drop (replaces the modal's off-palette tag).",
+      "html": "<span class=\"ds-tag\">Tag</span>",
+      "css": ".ds-tag{display:inline-block;padding:6px 20px;border-radius:40px;background:#c63663;color:#ffffff;font-family:DunkinSans-ExtraBold,Arial,sans-serif;font-size:18px;line-height:24px;text-transform:uppercase}"
+    },
+    {
+      "name": "Text Link",
+      "kind": "custom",
+      "refersTo": "link",
+      "description": "Descriptive inline link (never \"Click here\"): pink on white, coffee on hover, always underlined.",
+      "html": "<a class=\"ds-link\" href=\"#\">Descriptive destination</a>",
+      "css": ".ds-link{font-family:DunkinSans-Medium,Arial,sans-serif;font-size:16px;color:#c63663;text-decoration:underline;text-underline-offset:3px;transition:color 300ms ease-in-out}.ds-link:hover{color:#3e342f}.ds-link:focus-visible{outline:3px solid #3e342f;outline-offset:2px}"
+    },
+    {
+      "name": "Retail CTA Band",
+      "kind": "custom",
+      "refersTo": "button-on-orange",
+      "description": "Orange full-bleed band: white display caps ≥ 28px only; the CTA is a coffee pill (3.88:1 to orange, 12.09:1 label) — improvement #5. Sub-line and links move onto white.",
+      "html": "<section class=\"ds-zip\"><h2 class=\"ds-zip-t\">Band title</h2><a class=\"ds-btn-orange\" href=\"#\">Button label</a></section>",
+      "css": ".ds-zip{background:#ef6a00;color:#ffffff;text-align:center;padding:64px 24px}.ds-zip-t{margin:0 0 24px;font-family:DunkinSans-ExtraBold,Arial,sans-serif;font-size:40px;line-height:1.1;font-weight:400;text-transform:uppercase}.ds-btn-orange{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 40px;border-radius:40px;background:#3e342f;color:#ffffff;font-family:DunkinSans-ExtraBold,Arial,sans-serif;font-size:18px;line-height:24px;text-transform:uppercase;text-decoration:none;border:0;transition:background-color 300ms ease-in-out,color 300ms ease-in-out}.ds-btn-orange:hover{background:#ffffff;color:#3e342f}.ds-btn-orange:focus-visible{outline:3px solid #ffffff;outline-offset:3px}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Donut-Shop Menu Board, Fixed",
+    "overview": "The captured system, kept: a Dunkin' counter rendered in flat colour — white, Dunkin' pink and Dunkin' orange bands, each carrying one shouted message in heavy, rounded, all-caps Dunkin' Sans, with a friendly bold serif for the aside. Nothing is re-imagined; the ten listed weaknesses are fixed.\n\nThe fixes are structural hygiene rather than new ideas: the hero ends in an action, the seasonal drop moves from a load-time modal into the page, the carousel becomes a static three-up row, the flavour line-up gets a home-page row, orange stops carrying text it cannot support, the type ladder gets three clear steps (76 → 40 → 28px), and the page gains a real heading outline. Density is balanced: 64px section padding on desktop, under the multi-section floor. Motion is limited to 300ms colour transitions on hover and focus.",
+    "keyCharacteristics": [
+      "Five captured colour roles: Go Pink (CTA), Menu-Board Orange (display caps + grounds), Coffee (ink), Cup White (ground), Saucer Grey (utility only).",
+      "Three Dunkin' families: DunkinSans-ExtraBold (display, labels), DunkinSans-Medium (body), DunkinSerif-Bold (tagline, meta).",
+      "Three-step display ladder: 76px h1 → 40px h2 → 28px h3.",
+      "Pink pills on white; coffee pills on orange (improvement #5).",
+      "Static page; balanced density (64 / 48 / 32px section padding)."
+    ],
+    "rules": [
+      {
+        "name": "The Band Rule",
+        "body": "Sections are flat full-bleed colour bands, one message per band. No gradients, no tints, no ramp steps as fills.",
+        "section": "colors"
+      },
+      {
+        "name": "The Pink-Means-Go Rule",
+        "body": "On white grounds every call to action is a pink pill that turns coffee on hover. Off white, the pill changes to the colour that clears 3:1 against its ground — never pink on orange (1.64:1) or pink on coffee (2.37:1).",
+        "section": "colors"
+      },
+      {
+        "name": "The Large-Orange Rule",
+        "body": "Orange carries text only as DunkinSans-ExtraBold at 28px or larger: orange caps on white (3.12:1) or coffee (3.88:1), or white caps on orange (3.12:1). Body copy and sub-lines never sit on orange or in orange; a link on orange is white ExtraBold ≥ 28px, underlined (improvements #1, #5).",
+        "section": "colors"
+      },
+      {
+        "name": "The Shout Rule",
+        "body": "Display and label text is uppercase DunkinSans-ExtraBold. Mixed case is reserved for the serif aside and small body copy.",
+        "section": "typography"
+      },
+      {
+        "name": "The Family-Is-The-Weight Rule",
+        "body": "Each Dunkin' cut is its own family at 400. Never set numeric font-weight; switch family instead. DunkinSans-Display/Book are not available.",
+        "section": "typography"
+      }
+    ],
+    "dos": [
+      "**Do** set every headline and CTA in DunkinSans-ExtraBold, uppercase.",
+      "**Do** keep a real outline: one h1, one h2 per band, h3 per card; the serif tagline is a lede paragraph.",
+      "**Do** serve recipe photos as `<img srcset>` (WebP/AVIF) with descriptive alt text, at ≈ 400 CSS px in a static row.",
+      "**Do** let the hero packshot straddle the white→orange seam in the first viewport.",
+      "**Do** keep WHERE TO BUY in the header and in the hero on every variant.",
+      "**Do** use a coffee pill for any CTA that sits on orange."
+    ],
+    "donts": [
+      "**Don't** round cards or photos. Only interactive elements are rounded (pills, circles).",
+      "**Don't** introduce gradients, glassmorphism, side stripes or gradient text. None exist in the brand.",
+      "**Don't** open modals or interstitials on load; seasonal drops live in the page.",
+      "**Don't** make the header sticky; the captured header scrolls away.",
+      "**Don't** use any colour outside the five captured roles or any face outside the three Dunkin' families.",
+      "**Don't** invent stats, claims, quotes or retailer names; mark gaps `[data-placeholder]`.",
+      "**Don't** put a pink pill on orange (1.64:1) or body-size text on orange (3.12:1)."
+    ]
+  }
+}

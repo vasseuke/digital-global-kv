@@ -1,0 +1,155 @@
+{
+  "_provenance": {
+    "writtenBy": "stardust:prototype",
+    "writtenAt": "2026-10-15T10:45:00Z",
+    "stardustVersion": "0.29.1"
+  },
+  "site": {
+    "originUrl": "https://www.dunkincreamer.com",
+    "deployUrl": null,
+    "extractedAt": "2026-10-15T08:25:37Z",
+    "pageCap": 1,
+    "totalDiscovered": 16,
+    "crawled": 1
+  },
+  "direction": {
+    "resolvedAt": "2026-10-15T08:55:50Z",
+    "phrase": "uplift presales redesign — three variants per stardust/direction.md",
+    "directionFile": "stardust/direction.md",
+    "iaFidelity": "reimagined",
+    "mode": "brand-faithful (Mode A)",
+    "variantMode": "role-differentiated (A+B+C)",
+    "variants": [
+      {
+        "id": "A",
+        "role": "faithful + improvements",
+        "designFile": "DESIGN-A.md",
+        "designJson": "DESIGN-A.json",
+        "motionRegister": null,
+        "surprise": "low"
+      },
+      {
+        "id": "B",
+        "role": "captured trait amplified: coffee brown #3e342f as ground",
+        "designFile": "DESIGN-B.md",
+        "designJson": "DESIGN-B.json",
+        "motionRegister": null,
+        "surprise": "medium"
+      },
+      {
+        "id": "C",
+        "role": "captured trait amplified: DunkinSans-ExtraBold display caps (cinematic)",
+        "designFile": "DESIGN-C.md",
+        "designJson": "DESIGN-C.json",
+        "motionRegister": "kinetic-display",
+        "surprise": "high"
+      }
+    ]
+  },
+  "pages": [
+    {
+      "slug": "home",
+      "url": "https://www.dunkincreamer.com/",
+      "title": "Dunkin’® Creamers",
+      "type": null,
+      "status": "prototyped",
+      "history": [
+        {
+          "status": "extracted",
+          "at": "2026-10-15T08:25:37Z"
+        },
+        {
+          "status": "directed",
+          "at": "2026-10-15T08:56:39Z"
+        },
+        {
+          "status": "prototyped",
+          "at": "2026-10-15T09:31:14Z",
+          "variant": "A"
+        },
+        {
+          "status": "prototyped",
+          "at": "2026-10-15T09:53:54Z",
+          "variant": "B"
+        },
+        {
+          "status": "prototyped",
+          "at": "2026-10-15T10:45:00Z",
+          "variant": "C"
+        }
+      ],
+      "stale": false,
+      "staleReason": null,
+      "currentStatePath": "stardust/current/pages/home.json",
+      "prototypePath": "stardust/prototypes/home-A-proposed.html",
+      "migratedPath": null,
+      "variants": {
+        "A": {
+          "status": "prototyped",
+          "at": "2026-10-15T09:31:14Z",
+          "prototypePath": "stardust/prototypes/home-A-proposed.html",
+          "shapePath": "stardust/prototypes/home-A-shape.md",
+          "designFile": "DESIGN-A.json",
+          "canonAuthor": true,
+          "gates": {
+            "critique": "27/32 (P0/P1 open: 0)",
+            "audit": "17/20 (P0/P1 open: 0)",
+            "adapt": "pass (1920/1440/1280/800/414/375/360 + 844×390)",
+            "motion": "skipped (static)"
+          }
+        },
+        "B": {
+          "status": "prototyped",
+          "at": "2026-10-15T09:53:54Z",
+          "prototypePath": "stardust/prototypes/home-B-proposed.html",
+          "shapePath": "stardust/prototypes/home-B-shape.md",
+          "designFile": "DESIGN-B.json",
+          "inheritsCanonFrom": "A",
+          "gates": {
+            "critique": "25/32 (P0/P1 open: 0)",
+            "audit": "16/20 (P0/P1 open: 0)",
+            "adapt": "pass (1920/1440/1280/800/414/375/360 + 844×390)",
+            "motion": "skipped (static)"
+          },
+          "compositionDelta_vs_A": [
+            "section-presence: loyalty + retail merged into one coffee band",
+            "layout: two-column split on coffee",
+            "section-order: flavours under hero, seasonal above the coffee seam"
+          ]
+        },
+        "C": {
+          "status": "prototyped",
+          "at": "2026-10-15T10:45:00Z",
+          "prototypePath": "stardust/prototypes/home-C-proposed.html",
+          "cinematicPath": "stardust/prototypes/home-C-cinematic.html",
+          "shapePath": "stardust/prototypes/home-C-shape.md",
+          "designFile": "DESIGN-C.json",
+          "inheritsCanonFrom": "A",
+          "motionRegister": "kinetic-display",
+          "motionRegisterSource": "direct (DESIGN-C.json#extensions.motion.register; no --cinematic flag)",
+          "motionAssets": [
+            "stardust/prototypes/lenis.min.js",
+            "stardust/prototypes/lenis.min.css"
+          ],
+          "gates": {
+            "critique": "finish-reviewer design review + detector (P0/P1 open: 0; 3 fixed, 2 declined with accepted reasons)",
+            "audit": "contrast 0 failures at 8 viewports, no overflow, LCP eager+high (P0/P1 open: 0)",
+            "adapt": "pass (1920/1440/1280/800/414/390/375/360 + 844×390); mobile-nav audit clean @360",
+            "motion": "Pass 1–5 clean at 1440/1920/2560 (+390); Pass 6 6a–6f pass"
+          },
+          "compositionDelta_vs_A": [
+            "section-presence: signage marquee row under the hero",
+            "layout: full-width left-anchored 56px band-head strips (flavors, recipes, loyalty, retail)"
+          ],
+          "compositionDelta_vs_B": [
+            "section-presence: loyalty + retail kept as two bands (B merges)",
+            "section-presence: marquee row (B has none)",
+            "section-order: A sequence (B re-sequences flavours/seasonal)",
+            "layout: band-head strips vs B split coffee band"
+          ]
+        }
+      },
+      "variantNote": "Page status 'prototyped' reflects variants A, B and C (all three rendered; uplift Phase 5 complete). prototypePath stays on A (canon-author); per-variant paths live in variants.<id>; C also carries cinematicPath."
+    }
+  ]
+}

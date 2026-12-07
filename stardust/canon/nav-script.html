@@ -1,0 +1,21 @@
+<!-- stardust:canon
+  writtenBy:        stardust:prototype (variant A canon-author; uplift Phase 5 step 1)
+  writtenAt:        2026-10-15T10:10:00Z
+  sourceSlug:       home
+  sourceVariant:    A
+  sourcePrototype:  stardust/prototypes/home-A-proposed.html
+  region:           nav-script (mobile-nav a11y + FLAVORS disclosure close; the only inline script permitted)
+  status:           frozen-at-prototype (pre-approval) — variants B and C inherit; re-approval of A re-freezes
+  stardustVersion:  0.29.1
+-->
+<script>
+(() => {
+  const t = document.getElementById('ds-nav-toggle'), b = document.querySelector('.ds-nav-burger');
+  if (!t || !b) return;
+  const sync = () => b.setAttribute('aria-expanded', t.checked);
+  t.addEventListener('change', sync); sync();
+  document.querySelectorAll('details.mega').forEach(d => { d.addEventListener('focusout', e => { if (!d.contains(e.relatedTarget)) d.open = false; }); document.addEventListener('click', e => { if (!d.contains(e.target)) d.open = false; }); });
+  b.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); t.checked = !t.checked; sync(); } });
+  addEventListener('keydown', e => { if (e.key === 'Escape') { document.querySelectorAll('details[open]').forEach(d => d.open = false); if (t.checked) { t.checked = false; sync(); b.focus(); } } });
+})();
+</script>
